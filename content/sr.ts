@@ -241,8 +241,6 @@ export const sr: Content = {
         desc:
           'Jedan definisan problem, jedna fiksna cena, jedan rok isporuke. Migracija koja je pokvarila sajt, stranice koje su prestale da se indeksiraju, međunarodna postavka koja nikada nije radila — ili migracija koju tek treba da uradite i ne želite da pogrešite.',
         chips: ['Fiksni obim', 'Fiksna cena', 'Fiksni rok', 'Sa dokazima'],
-        price: 'od 2.000 €',
-        unit: 'cena nakon procene obima',
       },
       {
         title: 'Vodimo ceo SEO',
@@ -256,8 +254,6 @@ export const sr: Content = {
         desc:
           'Preuzimamo organsku pretragu i nastavljamo da je vodimo — strategija, tehnički posao, pravac sadržaja i sama implementacija, iz meseca u mesec. Nema predaje, jer nema ni kraja.',
         chips: ['Blokovi 01–03', 'Noćno praćenje', 'Više tržišta', 'Izveštaj o prihodu'],
-        price: '1.300–1.800 €',
-        unit: 'mesečno · minimum dvanaest meseci',
       },
       {
         title: 'Vodimo vaš tim',
@@ -273,9 +269,6 @@ export const sr: Content = {
         descEmphasis:
           'Košta više od opcije u kojoj radim sve, jer se savetovanje ne može automatizovati ni delegirati — to je jedina stvar koja ograničava koliko klijenata mogu da primim.',
         chips: ['Prioriteti plana', 'Pregled pre migracije', 'Nezavisni audit', 'Direktan pristup'],
-        price: '2.500 €',
-        unit: 'mesečno · 16 konsultantskih sati',
-        unitPlaceholder: true,
       },
     ],
     laneCta: 'Više o konsaltingu',

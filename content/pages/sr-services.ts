@@ -308,8 +308,7 @@ const seoAgencijaBeograd: ServicePage = {
       },
       {
         q: 'Koliko košta i koliko traje?',
-        a: 'Tri oblika saradnje: jedna konkretna stvar koja se reši i predaje, od 2.000 evra sa rokom; vođenje celog SEO-a, 1.300–1.800 evra mesečno sa minimumom od dvanaest meseci; i vođenje vašeg tima, 2.500 evra mesečno. Većina počne od prvog oblika, jer ima kraj i vidi se šta je dalo.',
-      },
+        a: 'Tri oblika saradnje: jedna konkretna stvar koja se reši i predaje, sa fiksnim obimom i rokom; vođenje celog SEO-a, mesečno, sa minimumom od dvanaest meseci; i vođenje vašeg tima, mesečno. Cena se određuje nakon procene obima. Većina počne od prvog oblika, jer ima kraj i vidi se šta je dalo.',      },
       {
         q: 'Garantujete li prvu stranu?',
         a: 'Ne, i nijedna agencija to ne može iskreno. Pozicija zavisi od konkurencije, Google-ovih promena i vašeg sajta — od toga kontrolišem samo treće. Ono što garantujem jeste da će izmene biti sprovedene, da će svaka imati način da se proveri, i da će poređenje pre i posle koristiti periode iste dužine.',

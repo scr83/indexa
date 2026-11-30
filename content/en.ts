@@ -236,8 +236,6 @@ export const en: Content = {
         desc:
           "One defined problem, one fixed price, one delivery date. A migration that broke the site, pages that stopped being indexed, an international setup that never worked — or a migration you haven't done yet and don't want to get wrong.",
         chips: ['Fixed scope', 'Fixed fee', 'Fixed date', 'Evidence attached'],
-        price: 'from €2,000',
-        unit: "quoted once we've sized it",
       },
       {
         title: 'We run it',
@@ -251,8 +249,6 @@ export const en: Content = {
         desc:
           "We own organic search and keep owning it — strategy, technical work, content direction and the implementation itself, month after month. No handover, because there's no end.",
         chips: ['Blocks 01–03', 'Nightly monitoring', 'Multi-market', 'Revenue reporting'],
-        price: '€1,300–1,800',
-        unit: 'per month · twelve-month minimum',
       },
       {
         title: 'We guide your team',
@@ -268,9 +264,6 @@ export const en: Content = {
         descEmphasis:
           "It costs more than the lane where I do everything, because advisory can't be automated or delegated — it's the one thing that caps how many clients I can take.",
         chips: ['Roadmap priorities', 'Pre-migration review', 'Independent audit', 'Direct access'],
-        price: '€2,500',
-        unit: 'per month · 16 consulting hours',
-        unitPlaceholder: true,
       },
     ],
     laneCta: 'More on consulting',

@@ -77,12 +77,19 @@ export default function Engagements({ c }: { c: Content }) {
                 ) : null;
               })()}
 
-              <div className="pricing">
-                <span className="fig">{lane.price}</span>
-                <span className="unit mono">
-                  {lane.unitPlaceholder ? <span className="ph">{lane.unit}</span> : lane.unit}
-                </span>
-              </div>
+              {/* The priced footer was removed on 2026-11-30. Kept as a
+                  conditional rather than deleted, so restoring a figure is a
+                  content change and not a component change. */}
+              {lane.price ? (
+                <div className="pricing">
+                  <span className="fig">{lane.price}</span>
+                  {lane.unit ? (
+                    <span className="unit mono">
+                      {lane.unitPlaceholder ? <span className="ph">{lane.unit}</span> : lane.unit}
+                    </span>
+                  ) : null}
+                </div>
+              ) : null}
             </div>
           ))}
         </div>

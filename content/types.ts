@@ -42,8 +42,10 @@ export interface Lane {
   desc: string;
   descEmphasis?: string;
   chips: string[];
-  price: string;
-  unit: string;
+  /* Prices were removed from the site on 2026-11-30. The fields stay
+     optional so a lane can carry one again without a schema change. */
+  price?: string;
+  unit?: string;
   unitPlaceholder?: boolean;
   /** PageId of the service page this lane maps onto, when one exists. */
   pageId?: string;

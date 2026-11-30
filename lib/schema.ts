@@ -92,39 +92,14 @@ export function buildGraph(c: Content) {
             itemOffered: { '@type': 'Service', name },
           })),
         },
-        /* The three engagement lanes, priced. These are the figures already
-           printed on the page, so putting them in the markup only makes
-           machine-readable what a visitor can already read. The scoped
-           project is a one-off minimum; the other two are monthly. */
-        makesOffer: c.work.lanes.map((lane, i) => ({
+        /* The three engagement lanes, named but not priced. The prices came
+           out of the page on 2026-11-30, and a price left in the markup that
+           a visitor cannot see on the page is a structured-data violation as
+           well as a promise nobody made. */
+        makesOffer: c.work.lanes.map((lane) => ({
           '@type': 'Offer',
           name: lane.title,
           itemOffered: { '@type': 'Service', name: lane.title, provider: { '@id': orgId } },
-          priceSpecification:
-            i === 0
-              ? {
-                  '@type': 'PriceSpecification',
-                  price: 2000,
-                  priceCurrency: 'EUR',
-                  minPrice: 2000,
-                  valueAddedTaxIncluded: false,
-                }
-              : i === 1
-                ? {
-                    '@type': 'UnitPriceSpecification',
-                    priceCurrency: 'EUR',
-                    minPrice: 1300,
-                    maxPrice: 1800,
-                    unitCode: 'MON',
-                    valueAddedTaxIncluded: false,
-                  }
-                : {
-                    '@type': 'UnitPriceSpecification',
-                    price: 2500,
-                    priceCurrency: 'EUR',
-                    unitCode: 'MON',
-                    valueAddedTaxIncluded: false,
-                  },
         })),
       },
       {
