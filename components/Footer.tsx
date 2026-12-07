@@ -30,12 +30,26 @@ export default function Footer({ c }: { c: Content }) {
       const href = pathFor(it.id as PageId, c.locale);
       return href ? [{ ...it, href }] : [];
     });
+  const services = c.nav.menuItems.services.flatMap((it) => {
+    const href = pathFor(it.id as PageId, c.locale);
+    return href ? [{ id: it.id, label: it.title, href }] : [];
+  });
   const industries = live(c.footer.industries);
   const company = live(c.footer.company);
 
   return (
     <footer>
       <div className="wrap foot-cols">
+        <div>
+          <p className="h mono">{c.nav.menuServices}</p>
+          <ul>
+            {services.map((it) => (
+              <li key={it.id}>
+                <Link href={it.href}>{it.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
         <div>
           <p className="h mono">{c.footer.industriesLabel}</p>
           <ul>
