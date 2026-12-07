@@ -125,14 +125,14 @@ const internationalSeo: ServicePage = {
   meta: {
     title: 'International and Multilingual SEO Consultant | Indexa',
     description:
-      'International and multilingual SEO across English and Spanish: hreflang architecture, per-market intent research, cannibalisation and migrations.',
+      'International and multilingual SEO across English, Spanish and Serbian, handled directly rather than translated and hoped for. hreflang architecture, per-market intent research, cross-market cannibalisation and locale migrations.',
     ogTitle: 'International SEO Consultant — Multilingual SEO',
     ogDescription:
-      'hreflang architecture, per-market intent, cannibalisation audits and locale migrations across both languages.',
+      'hreflang architecture, per-market intent, cannibalisation audits and locale migrations across three languages.',
   },
   kicker: '02 · international SEO',
   name: 'International SEO',
-  h1: 'International SEO across English and Spanish.',
+  h1: 'International SEO across English, Spanish and Serbian.',
   sub: 'hreflang architecture, per-market intent, cannibalisation and locale migrations — in languages that are read, not run through a translator.',
   lede: 'Most multilingual SEO fails in one of two places: an hreflang set that does not validate, or market research done in one language and assumed to transfer.',
   ledeEmphasis: 'Both are avoidable, and both are extremely common.',
@@ -159,8 +159,8 @@ const internationalSeo: ServicePage = {
     h2: 'Three languages, read by someone who reads them.',
     paras: [
       'International SEO is two problems wearing one name. The first is technical: URL and domain strategy, an hreflang cluster that validates in both directions, canonicals that do not fight the locale, and migrations that do not strand a market. That part is engineering and it either holds or it does not.',
-      'The second is that search intent does not translate. The highest-volume Spanish term for a product is frequently not the translation of the English one, and Spain and Latin America often use different words for the same thing. Research done in one language and translated outward produces pages that are grammatically correct and commercially pointless.',
-      'English and Spanish are handled here directly. Beyond those two the work is still possible, with a native reviewer in the loop for the copy — but the limit is stated rather than hidden, because an agency claiming twelve languages is claiming a translation vendor.',
+      'The second is that search intent does not translate. The highest-volume Spanish term for a product is frequently not the translation of the English one, and in Serbian the commercial term and the informational term are often the same word with a different modifier. Research done in one language and translated outward produces pages that are grammatically correct and commercially pointless.',
+      'English, Spanish and Serbian are handled here directly. Beyond those three the work is still possible, with a native reviewer in the loop for the copy — but the limit is stated rather than hidden, because an agency claiming twelve languages is claiming a translation vendor.',
     ],
   },
   does: {
@@ -176,7 +176,7 @@ const internationalSeo: ServicePage = {
       { ix: '02.5', label: 'Cross-market cannibalisation audits' },
       { ix: '02.6', label: 'Per-market SERP and competitor mapping' },
       { ix: '02.7', label: 'Migration across locales' },
-      { ix: '02.8', label: 'Native review beyond the two languages' },
+      { ix: '02.8', label: 'Native review beyond the three languages' },
     ],
   },
   deliver: {
@@ -185,7 +185,7 @@ const internationalSeo: ServicePage = {
     paras: [
       'The technical half is delivered the same way as any other technical work: a pull request per change, or a documented change set if there is no repository. The hreflang cluster is verified after the change, not assumed — which means fetching every page in the cluster and confirming the set is complete and reciprocal.',
       'The research half is delivered per market, not per keyword list. Each market gets the terms that carry commercial intent in that language, the pages that should own them, and the places where two of your own locales are already competing for the same query.',
-      'Where a market is outside the two languages, the structure and research are still ours; the copy goes through a native reviewer before it ships. That is slower and it is said upfront.',
+      'Where a market is outside the three languages, the structure and research are still ours; the copy goes through a native reviewer before it ships. That is slower and it is said upfront.',
     ],
   },
   proof: {
@@ -207,7 +207,7 @@ const internationalSeo: ServicePage = {
         a: 'No, and symmetry for its own sake is a common mistake. hreflang describes a cluster of equivalents; a page with no equivalent simply has no cluster and a self-referencing canonical. Mirroring a page into a market with no search demand produces a near-duplicate and crawl waste rather than traffic. This site does exactly that — several pages here exist in one language only.',
       },
       {
-        q: 'Can you work in languages beyond those two?',
+        q: 'Can you work in languages beyond those three?',
         a: 'Yes, with a native reviewer on the copy. The architecture, research and implementation are the same work in any language; what changes is that nuance in the copy has to be checked by someone who speaks it. We say which part of the work was reviewed by whom.',
       },
     ],

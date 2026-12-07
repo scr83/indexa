@@ -228,13 +228,13 @@ const industryEducation: BlockPage = {
 const industryLegal: BlockPage = {
   locale: 'en',
   meta: {
-    title: 'SEO for lawyers in Chile | Indexa',
+    title: 'SEO for lawyers and law firms | Indexa',
     description:
-      'SEO for lawyers and law firms in Chile: one page per practice area, a regulated category and a published case with a baseline.',
+      'SEO for lawyers and law firms: one page per practice area, a regulated category and a published case with a baseline.',
   },
   kicker: 'Industry · Law firms',
   name: 'Law firms',
-  h1: 'SEO for lawyers and law firms in Chile.',
+  h1: 'SEO for lawyers and law firms.',
   sub: 'People searching for a lawyer compare few options and decide fast. My job is to get your firm to appear in those searches, with one page per practice area and without depending on paying for every click.',
   schema: 'service',
   blocks: [
@@ -441,7 +441,7 @@ const industryFood: BlockPage = {
       paras: [
         'An exporter with six markets serves its demand entirely through channels other than the website. That is the situation where search work has the clearest argument: the buyers exist and they are searching.',
         'In the published case, the company had never done SEO. The site had been online for ten years, was indexed and had not produced a single enquiry from search. The baseline was not low: it was zero.',
-        'The six markets are Chile, Thailand, South Korea, Australia, Italy and Brazil. Spanish and English I work directly; the rest, with a native reviewer for the text.',
+        'The six markets are Chile, Thailand, South Korea, Australia, Italy and Brazil. English, Spanish and Serbian I work directly; the rest, with a native reviewer for the text.',
       ],
     },
     {
@@ -524,7 +524,7 @@ const about: BlockPage = {
   meta: {
     title: 'About me: Sebastián Contreras, technical SEO | Indexa',
     description:
-      'Sebastián Contreras, a civil engineer, does technical and international SEO in Spanish and English. One person diagnoses, implements and reports.',
+      'Sebastián Contreras, a civil engineer, does technical and international SEO in English, Spanish and Serbian. One person diagnoses, implements and reports.',
   },
   kicker: 'About me',
   name: 'About',
@@ -538,7 +538,7 @@ const about: BlockPage = {
       h2: 'Who does the work.',
       paras: [
         'My training is in civil engineering, at the University of Valparaíso. I work with clients in several markets, mostly in technical and regulated sectors: law, SaaS, nutrition and export.',
-        'I work in Spanish and English directly. The clients I have worked with are in Chile, Denmark and Australia.',
+        'I work in English, Spanish and Serbian directly. The clients I have worked with are in Chile, Denmark and Australia.',
         'I have six years of SEO experience. I am certified in SEMrush and HubSpot, in on-page and technical SEO, and by Google in Google Ads.',
         'I have run more than ten recurring clients in international markets.',
       ],
@@ -593,8 +593,9 @@ const about: BlockPage = {
         'Chile',
         'Denmark',
         'Australia',
-        'Spanish',
         'English',
+        'Spanish',
+        'Serbian',
       ],
     },
     {
@@ -623,13 +624,13 @@ const about: BlockPage = {
 const pricing: BlockPage = {
   locale: 'en',
   meta: {
-    title: 'What an SEO agency costs in Chile | Indexa',
+    title: 'What an SEO agency costs in Serbia | Indexa',
     description:
-      'What the price of an SEO service in Chile depends on, and how I quote after a free diagnosis.',
+      'What the price of an SEO service in Serbia depends on, and how I quote after a free diagnosis.',
   },
   kicker: 'Quote',
   name: 'What it costs',
-  h1: 'What an SEO agency costs in Chile: what the price depends on.',
+  h1: 'What an SEO agency costs in Serbia: what the price depends on.',
   sub: 'The price depends on the site, not on a list. This is what moves it and how I quote.',
   schema: 'page',
   blocks: [
@@ -813,7 +814,7 @@ const fieldNotes: BlockPage = {
         },
         {
           tag: 'Quote',
-          title: 'What an SEO agency costs in Chile',
+          title: 'What an SEO agency costs in Serbia',
           blurb: 'What the price depends on and how it is quoted.',
           id: 'pricing',
         },

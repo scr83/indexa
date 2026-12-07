@@ -1,6 +1,6 @@
 import type { ServicePage } from '../types';
 
-/* Serbian counterparts of the audit, local SEO, AI visibility and Santiago
+/* Serbian counterparts of the audit, local SEO, AI visibility
    pages. Same shape as the English files, so ServicePageView renders both.
    Drafted for launch without a native review pass; the brand voice document
    asks for one before these are treated as final. */
@@ -8,13 +8,13 @@ import type { ServicePage } from '../types';
 const seoAudit: ServicePage = {
   locale: 'sr',
   meta: {
-    title: 'SEO audit u Čileu: dijagnoza koja se završava izmenama | Indexa',
+    title: 'SEO audit u Srbiji: dijagnoza koja se završava izmenama | Indexa',
     description:
-      'SEO audit u Čileu: crawl, Search Console, logovi i renderovanje, sa izmenama poređanim po prioritetu, a ne samo spiskom nalaza.',
+      'SEO audit u Srbiji: crawl, Search Console, logovi i renderovanje, sa izmenama poređanim po prioritetu, a ne samo spiskom nalaza.',
   },
   kicker: '01 · SEO audit',
   name: 'SEO audit',
-  h1: 'SEO audit u Čileu: dijagnoza koja se završava izmenama.',
+  h1: 'SEO audit u Srbiji: dijagnoza koja se završava izmenama.',
   sub: 'Crawl, Search Console, logovi i renderovani sajt, pročitani za nedelju dana. Rezultat je niz izmena po prioritetu, a ne tabela nalaza.',
   ctaPrimary: 'Besplatna dijagnostika',
   ctaSecondary: 'Šta uključuje',
@@ -110,13 +110,13 @@ const seoAudit: ServicePage = {
 const lokalniSeo: ServicePage = {
   locale: 'sr',
   meta: {
-    title: 'Lokalni SEO u Čileu: Google Business Profile i stranice po gradovima | Indexa',
+    title: 'Lokalni SEO u Srbiji: Google Business Profile i stranice po gradovima | Indexa',
     description:
-      'Lokalni SEO u Čileu: Google Business Profile, recenzije, usklađenost podataka i stranice po usluzi i gradu sa stvarnom potražnjom.',
+      'Lokalni SEO u Srbiji: Google Business Profile, recenzije, usklađenost podataka i stranice po usluzi i gradu sa stvarnom potražnjom.',
   },
   kicker: '03 · Lokalni SEO',
   name: 'Lokalni SEO',
-  h1: 'Lokalni SEO u Čileu: biti vidljiv kada ljudi traže u blizini.',
+  h1: 'Lokalni SEO u Srbiji: biti vidljiv kada ljudi traže u blizini.',
   sub: 'Google Business Profile, recenzije, usklađeni podaci i stranice po usluzi i gradu. Osnova je ista kao u ostatku SEO-a: sajt može da se crawl-uje i svaka stranica odgovara na jednu nameru.',
   ctaPrimary: 'Besplatna dijagnostika',
   ctaSecondary: 'Šta uključuje',
@@ -128,8 +128,8 @@ const lokalniSeo: ServicePage = {
     foot: 'Lokalna oznaka pomaže samo ako se slaže sa onim što piše na stranici i u Business Profile-u. Naziv, adresa i telefon moraju biti identični svuda.',
     lines: [
       { n: '01', g: ' ', t: '"@type": "LocalBusiness",' },
-      { n: '02', g: '−', t: '"areaServed": "Chile",', k: 'del' },
-      { n: '02', g: '+', t: '"areaServed": ["Santiago", "Valparaíso", "Concepción"],', k: 'add' },
+      { n: '02', g: '−', t: '"areaServed": "Serbia",', k: 'del' },
+      { n: '02', g: '+', t: '"areaServed": ["Beograd", "Novi Sad", "Niš"],', k: 'add' },
       { n: '03', g: '+', t: '"sameAs": ["Google profile", "LinkedIn"],', k: 'add' },
       { n: '04', g: ' ', t: '"telephone": "+56 …"' },
     ],
@@ -138,7 +138,7 @@ const lokalniSeo: ServicePage = {
     label: 'šta je to',
     h2: 'Dve polovine: ono što je van sajta i ono što je na njemu.',
     paras: [
-      'Lokalni SEO je rad na pojavljivanju u pretragama sa geografskom namerom: „advokat u Providencii“, „mehaničar u Concepciónu“, rezultati na mapi i stranice na vašem sajtu koje odgovaraju za grad ili oblast.',
+      'Lokalni SEO je rad na pojavljivanju u pretragama sa geografskom namerom: „advokat na Vračaru“, „automehaničar u Nišu“, rezultati na mapi i stranice na vašem sajtu koje odgovaraju za grad ili oblast.',
       'Jedna polovina je van sajta: Google Business Profile, recenzije i naziv, adresa i telefon identični u svakom direktorijumu. Druga je na sajtu: jedna stranica po usluzi i po gradu gde postoji stvarna potražnja, sa sopstvenim sadržajem, a ne šablon u kome je zamenjen naziv grada.',
       'Ta poslednja rečenica je važna. Dupliranje stranice za svaki kraj daje skoro-duplikate i uzaludan crawl, a ne rangiranje. Ako grad nema potražnju, nema ni stranicu.',
     ],
@@ -169,7 +169,7 @@ const lokalniSeo: ServicePage = {
   proof: {
     label: 'dokazi',
     h2: 'Gde je ovo urađeno.',
-    intro: 'Angažman u Čileu, u regulisanoj kategoriji.',
+    intro: 'Angažman u regulisanoj kategoriji, sa advokatskom kancelarijom.',
     caseIds: ['case-legal'],
   },
   faq: {
@@ -177,7 +177,7 @@ const lokalniSeo: ServicePage = {
     h2: 'Pitanja koja se prva postavljaju.',
     items: [
       {
-        q: 'Da li lokalni SEO radi ako prodajem u celom Čileu?',
+        q: 'Da li lokalni SEO radi ako prodajem u celoj Srbiji?',
         a: 'Zavisi od toga gde je potražnja. Ako pretraga ima geografsku nameru, da. Ako kupac traži proizvod bez grada, rad je na stranicama proizvoda ili usluga, a ne na mapi.',
       },
       {
@@ -300,109 +300,8 @@ const aiVidljivost: ServicePage = {
   },
 };
 
-const seoAgencijaSantiago: ServicePage = {
-  locale: 'sr',
-  meta: {
-    title: 'SEO agencija u Santiagu: tehnička, a ne izveštajna | Indexa',
-    description:
-      'SEO agencija u Santiagu za čileanske kompanije koje prodaju u zemlji i van nje. Tehnički rad sproveden u kodu, sa proverljivim slučajevima.',
-    ogTitle: 'SEO agencija u Santiagu — tehnička, a ne izveštajna',
-    ogDescription:
-      'Tehnički SEO sproveden za čileanske kompanije, sa podacima iz Search Console-a i deklarisanim periodima poređenja.',
-  },
-  kicker: '05 · Santiago',
-  name: 'SEO agencija u Santiagu',
-  h1: 'SEO agencija u Santiagu, sa uključenim tehničkim radom.',
-  sub: 'Za čileanske kompanije koje prodaju ovde, u inostranstvu ili i jedno i drugo — sa primenjenom ispravkom, a ne samo opisanom.',
-  lede: 'Čileansko SEO tržište uglavnom prodaje izveštaje i mesečne preglede. To je jeftinije proizvesti nego sprovesti, i objašnjava zašto mnoge kompanije godinama plaćaju SEO a da se na njihovom sajtu ništa strukturalno ne menja.',
-  ledeEmphasis: 'Ovde je isporuka izmena, a ne dokument koji je opisuje.',
-  ctaPrimary: 'Pregledajte svoj sajt',
-  ctaSecondary: 'Pogledajte slučajeve',
-  ctaSecondaryTo: '#results',
-  panel: {
-    file: 'app/[region]/[comuna]/page.tsx',
-    fileNote: '· 346 stranica po opštinama, 41 sa sopstvenim sadržajem',
-    chip: 'dijagnostikovano',
-    foot: 'Generisanje jedne stranice po opštini je najčešći šablon u čileanskom lokalnom SEO-u, i onaj koji se najčešće završi tako što se 88% sajta takmiči samo sa sobom bez ikakve koristi.',
-    lines: [
-      { n: '04', g: ' ', t: 'const comunas = await db.comunas.findMany();' },
-      { n: '05', g: '−', t: '  return comunas.map((c) => ({ comuna: c.slug }));', k: 'del' },
-      { n: '06', g: '+', t: "  // 305 of 346 districts don't have a single registered", k: 'add' },
-      { n: '07', g: '+', t: "  // professional: the page exists, the content doesn't.", k: 'add' },
-      { n: '08', g: '+', t: '  return comunas.filter((c) => c._count.profesionales > 0)', k: 'add' },
-      { n: '09', g: '+', t: '    .map((c) => ({ comuna: c.slug }));', k: 'add' },
-      { n: '10', g: ' ', t: '}' },
-    ],
-  },
-  what: {
-    label: 'šta je to',
-    h2: 'Isti rad, sa lokalnim tržištem na umu.',
-    paras: [
-      'Veliki deo čileanskih kompanija koje traže SEO ima isti problem: sajt koji je napravila dizajnerska agencija, migraciju koju niko nije proverio sa stanovišta pretrage i stranice koje Google indeksira napola. Ništa od toga se ne rešava objavljivanjem više članaka.',
-      'Rad je isti kao što je opisano na ostatku ovog sajta — indeksiranje, canonical oznake, arhitektura, Core Web Vitals, migracije — sa dve praktične razlike: vremenska zona se poklapa, a razgovor o budžetima i rokovima vodi se u kontekstu lokalnog tržišta umesto da se preračunava iz evra.',
-      'Za kompanije koje izvoze, a u Čileu ih je mnogo, problem pretrage obično nije na španskom. Tada se rad prebacuje na međunarodni SEO, i vredi to znati pre nego što se šest meseci uloži u optimizaciju pogrešnog tržišta.',
-    ],
-  },
-  does: {
-    label: 'obim',
-    h2: 'Šta posao zaista obuhvata.',
-    intro: 'Isto kao na svakom drugom tržištu, plus ono što je lokalnom tržištu najčešće potrebno.',
-    tiles: [
-      { ix: '05.1', label: 'Dijagnoza indeksiranja i pokrivenosti' },
-      { ix: '05.2', label: 'Spasavanje loše izvedenih migracija' },
-      { ix: '05.3', label: 'Lokalni SEO i Google Business Profile' },
-      { ix: '05.4', label: 'Kanibalizacija između stranica opština i regiona' },
-      { ix: '05.5', label: 'Arhitektura i interno linkovanje' },
-      { ix: '05.6', label: 'Core Web Vitals na lokalnom hostingu' },
-      { ix: '05.7', label: 'Strukturirani podaci za lokalno poslovanje' },
-      { ix: '05.8', label: 'Izlazak na izvozna tržišta kada je primenljivo' },
-    ],
-  },
-  deliver: {
-    label: 'šta dobijate',
-    h2: 'Primenjena izmena i način da se proveri.',
-    paras: [
-      'Ako postoji repozitorijum, rad stiže kao pull request po ispravci. Ako je sajt na WordPress-u, a održavanje vodi agencija, stiže kao skup izmena napisan dovoljno precizno da ga ta agencija primeni bez tumačenja.',
-      'U oba slučaja postoji merenje pre i posle u Search Console-u, sa periodima jednake dužine. Ako vam neko pokaže procenat a ne kaže sa kojim je periodom upoređen, to je prvo pitanje koje vredi postaviti.',
-    ],
-  },
-  proof: {
-    label: 'dokazi',
-    h2: 'Gde je ovo urađeno.',
-    intro: 'Čileanska advokatska kancelarija i izvoznik koji prodaje na šest tržišta.',
-    caseIds: ['case-legal', 'case-food'],
-  },
-  faq: {
-    label: 'pitanja',
-    h2: 'Pitanja koja se prva postavljaju.',
-    items: [
-      {
-        q: 'Radite li samo sa kompanijama iz Santiaga?',
-        a: 'Ne. Većina posla je na daljinu, a sajt ne zna gde vam je kancelarija. Ova stranica postoji jer je „SEO agencija Santiago“ izraz koji ljudi traže, a ne zato što lokacija menja rad. Ima klijenata u regionima i van Čilea.',
-      },
-      {
-        q: 'Koliko košta i koliko traje?',
-        a: 'Tri načina rada: jedna konkretna stvar koja se reši i isporuči, sa fiksnim obimom i rokom; vođenje celokupnog SEO-a, mesečno, sa minimumom od dvanaest meseci; i vođenje vašeg tima, mesečno. Cena se određuje nakon procene obima, jer zavisi od stanja sajta i broja tržišta. Većina počinje sa prvim, jer ima kraj i može se videti šta je dao.',
-      },
-      {
-        q: 'Već imamo agenciju. Da li i dalje ima smisla?',
-        a: 'Da, i to je obično angažman konsaltinga. Drugo mišljenje o onome što vaša agencija predlaže, ili nezavisan audit pre migracije, košta mnogo manje nego otkriti problem šest meseci kasnije. Ne morate menjati dobavljača da bi neko pregledao rad.',
-      },
-    ],
-  },
-  related: {
-    h2: 'Povezano',
-    items: [
-      { id: 'technical-seo', title: 'Tehnički SEO', blurb: 'Detalji o tome šta tehnički rad obuhvata i kojim se redom radi.' },
-      { id: 'international-seo', title: 'Međunarodni SEO', blurb: 'Kada kompanija izvozi, a problem pretrage nije na španskom.' },
-      { id: 'seo-consulting', title: 'SEO konsultant', blurb: 'Kada već postoji tim ili agencija, a nedostaje smer.' },
-    ],
-  },
-};
-
 export const srMoreServices = {
   'audit-seo': seoAudit,
   'local-seo': lokalniSeo,
   'ai-visibility': aiVidljivost,
-  'agencia-seo-santiago': seoAgencijaSantiago,
 } as const;

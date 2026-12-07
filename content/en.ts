@@ -12,10 +12,10 @@ export const en: Content = {
   meta: {
     title: 'Technical SEO Consulting, Implemented | Indexa',
     description:
-      'Technical SEO consulting that ends in applied changes, not a list of findings. Indexation, canonicals, Core Web Vitals and migrations.',
+      'Technical SEO consulting that ends in applied changes rather than a list of findings. Indexation, canonicals, Core Web Vitals and migrations, across English, Spanish and Serbian.',
     ogTitle: 'Technical SEO Consulting — Implemented, Not Recommended',
     ogDescription:
-      'Technical and multilingual SEO across English and Spanish, implemented in your codebase.',
+      'Technical and multilingual SEO across English, Spanish and Serbian, implemented in your codebase.',
     ogLocale: 'en',
     ogLocaleAlt: 'sr_RS',
   },
@@ -56,16 +56,16 @@ export const en: Content = {
   },
 
   hero: {
-    kicker: 'EN / ES · Santiago',
+    kicker: 'EN / ES / SR · Belgrade',
     h1: 'Technical SEO, implemented — not recommended.',
-    sub: 'International and multilingual SEO, in English and Spanish.',
+    sub: 'International and multilingual SEO, in English, Spanish and Serbian.',
     lede:
       "Most search problems don't get solved by publishing more. They sit in how a site is built, how it handles different languages, and what Google and AI assistants can actually read from it. I find those problems with tools I built myself, and then I fix them — rather than sending you a report and wishing you luck.",
     ledeEmphasis: 'You deal with the person doing the work, start to finish.',
     ctaPrimary: 'Book a technical review',
     ctaSecondary: "What's included",
-    metaLineBold: 'Santiago',
-    metaLine: ' · working across Latin America and Europe',
+    metaLineBold: 'Belgrade',
+    metaLine: ' · working across Europe and Latin America',
     credentialsBold: '6 years',
     credentials: ' of experience · SEMrush and HubSpot certified (on-page and technical SEO) · Google-certified in Google Ads',
     panelFile: 'app/layout.tsx',
@@ -129,7 +129,7 @@ export const en: Content = {
         pageId: 'international-seo',
         title: 'Search across language markets',
         note:
-          'English and Spanish handled directly — not translated and hoped for. The part most agencies quietly decline.',
+          'English, Spanish and Serbian handled directly — not translated and hoped for. The part most agencies quietly decline.',
         tiles: [
           { ix: '02.1', label: 'hreflang architecture and integrity' },
           { ix: '02.2', label: 'Market-by-market intent research' },
@@ -138,7 +138,7 @@ export const en: Content = {
           { ix: '02.5', label: 'Cross-market cannibalisation audits' },
           { ix: '02.6', label: 'Per-market SERP and competitor mapping' },
           { ix: '02.7', label: 'Migration across locales' },
-          { ix: '02.8', label: 'Native review beyond the two languages' },
+          { ix: '02.8', label: 'Native review beyond the three languages' },
         ],
       },
       {
@@ -167,19 +167,19 @@ export const en: Content = {
     h2: 'Multilingual SEO, run by one person who speaks the languages.',
     paras: [
       "International SEO fails in the plumbing, not the prose. Return links that don't reciprocate, region codes that aren't valid, two locales competing for the same query, a migration that quietly orphans half a market. These are engineering faults, and they're invisible in a rankings report.",
-      "I work in English and Spanish directly, which means market research and localisation decisions don't pass through a translator who has never seen a SERP.",
+      "I work in English, Spanish and Serbian directly, which means market research and localisation decisions don't pass through a translator who has never seen a SERP.",
     ],
     matrixBar: 'hreflang return-link matrix — ',
     legend: ['return link valid', 'missing or invalid', 'self'],
-    langs: ['English — direct', 'Español — direct', 'Português — native review'],
+    langs: ['English — direct', 'Español — direct', 'Srpski — direct'],
     langsSecondary: 'German, French, Nordics — native review',
     directions: [
       {
-        from: 'CL',
-        to: 'EU / US',
-        title: 'Chilean companies selling abroad',
+        from: 'SR',
+        to: 'EU',
+        title: 'Serbian companies selling into Europe',
         body:
-          'Export manufacturing, IT services, specialised equipment. The search problem is in English and German — not in Spanish.',
+          'Export manufacturing, IT services, regional ecommerce. The search problem is in German, English and French — not in Serbian.',
       },
       {
         from: 'EU',
@@ -189,9 +189,9 @@ export const en: Content = {
           'Spain and Latin America are not one market. Treating them as one is the single most common way this breaks.',
       },
       {
-        from: 'EU',
-        to: 'LATAM',
-        title: 'European companies entering Spanish-speaking markets',
+        from: 'ES / LATAM',
+        to: 'EU',
+        title: 'Spanish-speaking companies entering Europe',
         body: "The direction I've worked most, across law, heavy machinery, education and nutrition.",
       },
     ],
@@ -406,7 +406,7 @@ export const en: Content = {
       ['In your pipeline', 'Scheduled crawls, schema validation, regression checks on every deploy.'],
       [
         'In your markets',
-        'English and Spanish directly. Everything else through native review, never machine translation alone.',
+        'English, Spanish and Serbian directly. Everything else through native review, never machine translation alone.',
       ],
     ],
   },

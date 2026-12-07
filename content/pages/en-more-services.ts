@@ -1,20 +1,20 @@
 import type { ServicePage } from '../types';
 
 /* English pages added from the site copy deck: the SEO audit, local SEO, AI
-   visibility and the Santiago city page. They use the same ServicePage shape
+   visibility and the Belgrade agency page. They use the same ServicePage shape
    as the four service pages in en-services.ts, so ServicePageView renders them
    without a new component. */
 
 const auditSeo: ServicePage = {
   locale: 'en',
   meta: {
-    title: 'SEO audit in Chile: a diagnosis that ends in changes | Indexa',
+    title: 'SEO audit in Serbia: a diagnosis that ends in changes | Indexa',
     description:
-      'SEO audit in Chile: crawl, Search Console, logs and rendering, with the changes in priority order and not just a list of findings.',
+      'SEO audit in Serbia: crawl, Search Console, logs and rendering, with the changes in priority order and not just a list of findings.',
   },
   kicker: '01 · SEO audit',
   name: 'SEO audit',
-  h1: 'SEO audit in Chile: a diagnosis that ends in changes.',
+  h1: 'SEO audit in Serbia: a diagnosis that ends in changes.',
   sub: 'Crawl, Search Console, logs and the rendered site, read in a week. What comes out is a sequence of changes in priority order, not a spreadsheet of findings.',
   ctaPrimary: 'Free diagnosis',
   ctaSecondary: 'What it includes',
@@ -165,13 +165,13 @@ const auditSeo: ServicePage = {
 const localSeo: ServicePage = {
   locale: 'en',
   meta: {
-    title: 'Local SEO in Chile: Google Business Profile and city pages | Indexa',
+    title: 'Local SEO in Serbia: Google Business Profile and city pages | Indexa',
     description:
-      'Local SEO in Chile: Google Business Profile, reviews, data consistency, and pages per service and city with real demand.',
+      'Local SEO in Serbia: Google Business Profile, reviews, data consistency, and pages per service and city with real demand.',
   },
   kicker: '03 · Local SEO',
   name: 'Local SEO',
-  h1: 'Local SEO in Chile: showing up when people search nearby.',
+  h1: 'Local SEO in Serbia: showing up when people search nearby.',
   sub: 'Google Business Profile, reviews, consistent data, and pages per service and city. The base is the same as in the rest of SEO: the site can be crawled and every page answers one intent.',
   ctaPrimary: 'Free diagnosis',
   ctaSecondary: 'What it includes',
@@ -189,13 +189,13 @@ const localSeo: ServicePage = {
       {
         n: '02',
         g: '−',
-        t: '"areaServed": "Chile",',
+        t: '"areaServed": "Serbia",',
         k: 'del',
       },
       {
         n: '02',
         g: '+',
-        t: '"areaServed": ["Santiago", "Valparaíso", "Concepción"],',
+        t: '"areaServed": ["Beograd", "Novi Sad", "Niš"],',
         k: 'add',
       },
       {
@@ -215,7 +215,7 @@ const localSeo: ServicePage = {
     label: 'what it is',
     h2: 'Two halves: what lives off the site and what lives on it.',
     paras: [
-      'Local SEO is the work of appearing in searches with geographic intent: "lawyer in Providencia", "mechanic in Concepción", the map results, and the pages on your site that answer for a city or an area.',
+      'Local SEO is the work of appearing in searches with geographic intent: "lawyer in Vračar", "car mechanic in Niš", the map results, and the pages on your site that answer for a city or an area.',
       'One half lives off the site: the Google Business Profile, reviews, and your name, address and phone being identical in every directory. The other half lives on the site: one page per service and per city where there is real demand, with its own content and not a template with the city name swapped.',
       'That last sentence matters. Duplicating a page for every district produces near-duplicates and wasted crawling, not rankings. If a city has no demand, it gets no page.',
     ],
@@ -271,7 +271,7 @@ const localSeo: ServicePage = {
   proof: {
     label: 'evidence',
     h2: 'Where this has been done.',
-    intro: 'Two engagements in Chile, one of them in a regulated category.',
+    intro: 'An engagement in a regulated category, with a law firm.',
     caseIds: ['case-legal'],
   },
   faq: {
@@ -279,7 +279,7 @@ const localSeo: ServicePage = {
     h2: 'The questions that come up first.',
     items: [
       {
-        q: 'Does local SEO work if I sell across all of Chile?',
+        q: 'Does local SEO work if I sell across all of Serbia?',
         a: 'It depends on where the demand is. If the search has geographic intent, yes. If the buyer searches for the product without a city, the work is in the product or service pages, not in the map.',
       },
       {
@@ -480,178 +480,110 @@ const aiVisibility: ServicePage = {
   ctaPrimaryTo: 'diagnosis',
 };
 
-const agenciaSeoSantiago: ServicePage = {
+const seoAgencyBelgrade: ServicePage = {
   locale: 'en',
   meta: {
-    title: 'SEO agency in Santiago: technical, not report-based | Indexa',
+    title: 'SEO agency in Belgrade: engineering-led, not report-based | Indexa',
     description:
-      'SEO agency in Santiago for Chilean companies that sell inside and outside the country. Technical work implemented in the code, with verifiable cases.',
-    ogTitle: 'SEO agency in Santiago — technical, not report-based',
+      'SEO agency in Belgrade that works through code, not reports. Technical SEO, multilingual SEO and automation for companies where search traffic carries sales. Registration no. 68602106.',
+    ogTitle: 'SEO agency in Belgrade — engineering-led',
     ogDescription:
-      'Technical SEO implemented for Chilean companies, with Search Console figures and declared comparison periods.',
+      'Technical and multilingual SEO from Belgrade, implemented in code and not handed over as a list of recommendations.',
   },
-  kicker: '05 · Santiago',
-  name: 'SEO agency in Santiago',
-  h1: 'SEO agency in Santiago, with the technical work included.',
-  sub: 'For Chilean companies that sell here, abroad, or both — with the fix applied and not just described.',
-  lede: 'The Chilean SEO market mostly sells reports and monthly summaries. That is cheaper to produce than to implement, and it explains why so many companies have been paying for SEO for years without anything structural changing on their site.',
-  ledeEmphasis: 'Here the deliverable is the change, not the document that describes it.',
-  ctaPrimary: 'Review your site',
-  ctaSecondary: 'See the cases',
+  kicker: '02 · Belgrade',
+  name: 'SEO agency in Belgrade',
+  h1: 'SEO agency in Belgrade that works through code.',
+  sub: 'Registered in Serbia, working in English, Spanish and Serbian. Fixes arrive as changes in the code, not as a list of recommendations.',
+  lede: 'In this market most offers look the same: a package, a monthly report and a promise about rankings.',
+  ledeEmphasis: 'Here the difference shows in what comes out at the end.',
+  ctaPrimary: 'Free diagnosis',
+  ctaSecondary: 'See the results',
+  ctaPrimaryTo: 'diagnosis',
+  ctaSecondaryTo: '#results',
   panel: {
-    file: 'app/[region]/[comuna]/page.tsx',
-    fileNote: '· 346 district pages, 41 with their own content',
-    chip: 'diagnosed',
-    foot: 'Generating one page per district is the most common template in Chilean local SEO, and the one that most often ends with 88% of the site competing against itself for nothing.',
+    file: 'app/layout.tsx',
+    fileNote: ' — a Serbian site with no language tag',
+    chip: 'implemented',
+    foot: 'A finding that repeats on sites built from foreign templates: the content is in Serbian and the document itself claims to be in English.',
     lines: [
-      {
-        n: '04',
-        g: ' ',
-        t: 'const comunas = await db.comunas.findMany();',
-      },
-      {
-        n: '05',
-        g: '−',
-        t: '  return comunas.map((c) => ({ comuna: c.slug }));',
-        k: 'del',
-      },
-      {
-        n: '06',
-        g: '+',
-        t: "  // 305 of 346 districts don't have a single registered",
-        k: 'add',
-      },
-      {
-        n: '07',
-        g: '+',
-        t: "  // professional: the page exists, the content doesn't.",
-        k: 'add',
-      },
-      {
-        n: '08',
-        g: '+',
-        t: '  return comunas.filter((c) => c._count.profesionales > 0)',
-        k: 'add',
-      },
-      {
-        n: '09',
-        g: '+',
-        t: '    .map((c) => ({ comuna: c.slug }));',
-        k: 'add',
-      },
-      {
-        n: '10',
-        g: ' ',
-        t: '}',
-      },
+      { n: '06', g: ' ', t: 'export default function Layout({ children }) {' },
+      { n: '07', g: '−', t: '  return <html lang="en">{children}</html>;', k: 'del' },
+      { n: '08', g: '+', t: '  // The site is in Serbian and was reporting itself as English.', k: 'add' },
+      { n: '09', g: '+', t: '  // The language tag matters to search and to screen readers.', k: 'add' },
+      { n: '10', g: '+', t: '  return <html lang="sr-Latn">{children}</html>;', k: 'add' },
+      { n: '11', g: ' ', t: '}' },
     ],
   },
   what: {
-    label: 'what it is',
-    h2: 'The same work, with the local market in mind.',
+    label: 'what is different',
+    h2: 'Three things that are not billed separately.',
     paras: [
-      'An important share of Chilean companies looking for SEO have the same problem: a site built by a design agency, a migration nobody checked from a search point of view, and pages that Google indexes halfway. None of that is fixed by publishing more articles.',
-      'The work is the same as described in the rest of this site — indexing, canonicals, architecture, Core Web Vitals, migrations — with two practical differences: the time zone matches, and the conversation about budgets and timelines happens in the context of the local market instead of being converted from euros.',
-      'For companies that export, and in Chile there are many, the search problem is normally not in Spanish. There the work moves to international SEO, and it is worth knowing that before investing six months optimising the wrong market.',
+      'First, the fix is applied. A technical review that ends in a spreadsheet of findings is not finished work: the findings wait, because nobody owns the implementation. Here the change arrives as code in your repository or as a documented set of changes your developer applies and verifies.',
+      'Second, the languages are read directly. I work in English, Spanish and Serbian without a translation agency in the middle. That matters because search intent does not carry from one language to another: the highest-volume term in Spanish is rarely a translation of the English one, and in Serbian the commercial and the informational query are often the same word with a different modifier.',
+      'Third, the numbers can be checked. Every figure in the case studies comes from exported Search Console data and compares periods of equal length. Six months compared with five is how a percentage gets manufactured, and it is the first thing to check in any proposal, including this one.',
     ],
   },
   does: {
     label: 'scope',
-    h2: 'What the work actually covers.',
-    intro: 'The same as in any other market, plus what the local market needs most often.',
+    h2: 'What goes into every engagement.',
+    intro:
+      'The basics are standard and included. They are not a reason to hire anyone, but nothing else works without them.',
     tiles: [
-      {
-        ix: '05.1',
-        label: 'Indexing and coverage diagnosis',
-      },
-      {
-        ix: '05.2',
-        label: 'Rescue of badly executed migrations',
-      },
-      {
-        ix: '05.3',
-        label: 'Local SEO and Google Business Profile',
-      },
-      {
-        ix: '05.4',
-        label: 'Cannibalisation between district and region pages',
-      },
-      {
-        ix: '05.5',
-        label: 'Architecture and internal linking',
-      },
-      {
-        ix: '05.6',
-        label: 'Core Web Vitals on local hosting',
-      },
-      {
-        ix: '05.7',
-        label: 'Structured data for local business',
-      },
-      {
-        ix: '05.8',
-        label: 'Move into export markets when it applies',
-      },
+      { ix: '02.1', label: 'Technical review and crawl diagnostics' },
+      { ix: '02.2', label: 'Keyword research and search intent' },
+      { ix: '02.3', label: 'On-page: titles, structure, internal links' },
+      { ix: '02.4', label: 'Content guidelines and editorial direction' },
+      { ix: '02.5', label: 'Link profile and digital PR' },
+      { ix: '02.6', label: 'Local SEO and Google Business Profile' },
+      { ix: '02.7', label: 'Site speed and Core Web Vitals' },
+      { ix: '02.8', label: 'Reporting and attribution' },
     ],
   },
   deliver: {
-    label: 'what you receive',
-    h2: 'The change applied, and the way to verify it.',
+    label: 'who it is for',
+    h2: 'And who it is not for.',
     paras: [
-      'If there is a repository, the work arrives as a pull request per fix. If the site is on WordPress with an agency in charge of maintenance, it arrives as a set of changes written precisely enough for that agency to apply without interpreting.',
-      'In both cases there is a before-and-after measurement in Search Console, with periods of equal length. If someone shows you a percentage without telling you which period it is compared against, that is the first question worth asking.',
+      'It suits a company where search traffic carries sales, that already pays for Google Ads to cover what organic search does not capture, and whose pages sit on the third page of results or further back. That is the situation where demand exists and the site does not take it.',
+      'It does not suit someone looking for a 299-euro package with a guaranteed top ten in ninety days. No such guarantee is possible — Google does not sell positions and nobody can promise an outcome they do not control — and the amount of work that price can cover changes nothing measurable.',
+      'Nor does it suit a company where nobody will implement the changes and nobody wants to. In that case even the best review ends up in a folder, and it is better to say so upfront.',
     ],
   },
   proof: {
     label: 'evidence',
-    h2: 'Where this has been done.',
-    intro: 'A Chilean law firm, and an exporter selling to six markets.',
-    caseIds: ['case-legal', 'case-food'],
+    h2: 'Three engagements with checkable numbers.',
+    intro: 'Every figure comes from Search Console, over periods of equal length.',
+    caseIds: ['case-saas', 'case-legal', 'case-food'],
   },
   faq: {
     label: 'questions',
     h2: 'The questions that come up first.',
     items: [
       {
-        q: 'Do you only work with companies in Santiago?',
-        a: 'No. Most of the work is remote and the site doesn\'t know where your office is. This page exists because "SEO agency Santiago" is the term people search for, not because location changes the work. There are clients in the regions and outside Chile.',
+        q: 'Do you only work with companies in Serbia?',
+        a: 'No. Indexa is registered in Belgrade, registration number 68602106, and works for domestic and foreign markets alike. Most of the work is in English, for clients outside Serbia, and that multi-market experience goes into the local projects too.',
       },
       {
         q: 'How much does it cost and how long does it take?',
-        a: 'Three ways of working: one specific thing that gets solved and delivered, with fixed scope and deadline; running all of the SEO, monthly, with a twelve-month minimum; and guiding your team, monthly. The price is set after assessing the scope, because it depends on the state of the site and how many markets there are. Most start with the first, because it has an end and you can see what it produced.',
+        a: 'Three ways of working: one specific thing that gets solved and delivered, with fixed scope and deadline; running all of the SEO, monthly, with a twelve-month minimum; and guiding your team, monthly. The price is set after assessing the scope. Most start with the first, because it has an end and you can see what it produced.',
       },
       {
-        q: 'We already have an agency. Does this still help?',
-        a: "Yes, and it is usually the consulting engagement. A second opinion on what your current agency proposes, or an independent audit before a migration, costs far less than discovering the problem six months later. You don't need to change provider for someone to review the work.",
+        q: 'Do you guarantee the first page?',
+        a: "No, and no agency can honestly do so. Position depends on competition, on Google's changes and on your site, and I only control the third. What I do guarantee is that the changes get applied, that each one has a way to be verified, and that the before-and-after comparison uses periods of equal length.",
       },
     ],
   },
   related: {
     h2: 'Related',
     items: [
-      {
-        id: 'technical-seo',
-        title: 'Technical SEO',
-        blurb: 'The detail of what the technical work covers and in what order it is done.',
-      },
-      {
-        id: 'international-seo',
-        title: 'International SEO',
-        blurb: 'When the company exports and the search problem is not in Spanish.',
-      },
-      {
-        id: 'seo-consulting',
-        title: 'SEO consulting',
-        blurb: 'When there is already a team or agency and what is missing is direction.',
-      },
+      { id: 'technical-seo', title: 'Technical SEO', blurb: 'Indexing, canonicals, Core Web Vitals and migrations.' },
+      { id: 'seo-consulting', title: 'SEO consulting', blurb: 'When you have developers and need the direction.' },
     ],
   },
-  ctaSecondaryTo: '#results',
 };
 
 export const enMoreServices = {
   'audit-seo': auditSeo,
   'local-seo': localSeo,
   'ai-visibility': aiVisibility,
-  'agencia-seo-santiago': agenciaSeoSantiago,
+  'seo-agencija-beograd': seoAgencyBelgrade,
 } as const;

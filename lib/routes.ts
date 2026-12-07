@@ -33,7 +33,6 @@ export type PageId =
   | 'audit-seo'
   | 'local-seo'
   | 'ai-visibility'
-  | 'agencia-seo-santiago'
   // industries
   | 'industry-ecommerce'
   | 'industry-machinery'
@@ -108,11 +107,11 @@ export const ROUTES: Record<PageId, RouteDef> = {
     lastModified: '2026-12-07',
   },
   'seo-agencija-beograd': {
-    // Serbian only, and deliberately NOT a page for "SEO optimizacija":
+    // Deliberately NOT a page for "SEO optimizacija":
     // the Serbian home page's own H1 and title target that term, so a
     // second page chasing it would cannibalise the stronger page. This one
     // takes the local commercial term instead, with local-intent content.
-    path: { sr: '/sr/seo-agencija-beograd' },
+    path: { en: '/seo-agency-belgrade', sr: '/sr/seo-agencija-beograd' },
     priority: 0.7,
     changeFrequency: 'monthly',
     lastModified: '2026-12-07',
@@ -133,12 +132,6 @@ export const ROUTES: Record<PageId, RouteDef> = {
   'ai-visibility': {
     path: { en: '/ai-visibility', sr: '/sr/ai-vidljivost' },
     priority: 0.8,
-    changeFrequency: 'monthly',
-    lastModified: '2026-12-07',
-  },
-  'agencia-seo-santiago': {
-    path: { en: '/seo-agency-santiago', sr: '/sr/seo-agencija-santiago' },
-    priority: 0.7,
     changeFrequency: 'monthly',
     lastModified: '2026-12-07',
   },

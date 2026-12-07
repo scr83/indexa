@@ -4,7 +4,7 @@ import { enServices } from '@/content/pages/en-services';
 import { buildMetadata } from '@/lib/meta';
 import ServicePageView from '@/components/ServicePageView';
 
-const PAGE_ID = 'agencia-seo-santiago' as const;
+const PAGE_ID = 'seo-agencija-beograd' as const;
 const p = enServices[PAGE_ID];
 
 export const metadata: Metadata = buildMetadata(PAGE_ID, 'en', p.meta);

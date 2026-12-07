@@ -44,7 +44,7 @@ const ROUTES = [
   ['/seo-audit', 'en'],
   ['/local-seo', 'en'],
   ['/ai-visibility', 'en'],
-  ['/seo-agency-santiago', 'en'],
+  ['/seo-agency-belgrade', 'en'],
   ['/industries/ecommerce', 'en'],
   ['/industries/industrial-machinery', 'en'],
   ['/industries/education', 'en'],
@@ -68,7 +68,6 @@ const ROUTES = [
   ['/sr/seo-audit', 'sr-Latn'],
   ['/sr/lokalni-seo', 'sr-Latn'],
   ['/sr/ai-vidljivost', 'sr-Latn'],
-  ['/sr/seo-agencija-santiago', 'sr-Latn'],
   ['/sr/industrije/e-trgovina', 'sr-Latn'],
   ['/sr/industrije/industrijske-masine', 'sr-Latn'],
   ['/sr/industrije/obrazovanje', 'sr-Latn'],
@@ -84,7 +83,7 @@ const ROUTES = [
 ];
 
 // pages that must have NO hreflang alternates (single-locale)
-const SINGLE = new Set(['/international-seo', '/programmatic-seo', '/sr/seo-agencija-beograd']);
+const SINGLE = new Set(['/international-seo', '/programmatic-seo']);
 
 const fail = [];
 const note = (ok, msg) => { if (!ok) fail.push(msg); };

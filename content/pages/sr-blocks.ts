@@ -166,13 +166,13 @@ const industryEducation: BlockPage = {
 const industryLegal: BlockPage = {
   locale: 'sr',
   meta: {
-    title: 'SEO za advokate u Čileu | Indexa',
+    title: 'SEO za advokate i advokatske kancelarije | Indexa',
     description:
-      'SEO za advokate i advokatske kancelarije u Čileu: jedna stranica po oblasti prakse, regulisana kategorija i objavljen slučaj sa polaznom osnovom.',
+      'SEO za advokate i advokatske kancelarije: jedna stranica po oblasti prakse, regulisana kategorija i objavljen slučaj sa polaznom osnovom.',
   },
   kicker: 'Industrija · Advokatske kancelarije',
   name: 'Advokatske kancelarije',
-  h1: 'SEO za advokate i advokatske kancelarije u Čileu.',
+  h1: 'SEO za advokate i advokatske kancelarije.',
   sub: 'Ljudi koji traže advokata upoređuju malo opcija i odlučuju brzo. Moj posao je da se vaša kancelarija pojavi u tim pretragama, sa jednom stranicom po oblasti prakse i bez zavisnosti od plaćanja svakog klika.',
   schema: 'service',
   blocks: [
@@ -343,7 +343,7 @@ const industryFood: BlockPage = {
       paras: [
         'Izvoznik sa šest tržišta opslužuje svoju potražnju u potpunosti kanalima koji nisu web sajt. To je situacija u kojoj rad na pretrazi ima najjasniji argument: kupci postoje i traže.',
         'U objavljenom slučaju kompanija nikada nije radila SEO. Sajt je bio na mreži deset godina, bio je indeksiran i nije doneo nijedan upit iz pretrage. Polazna osnova nije bila niska: bila je nula.',
-        'Šest tržišta su Čile, Tajland, Južna Koreja, Australija, Italija i Brazil. Španski i engleski radim direktno; ostalo, sa izvornim recenzentom za tekst.',
+        'Šest tržišta su Čile, Tajland, Južna Koreja, Australija, Italija i Brazil. Srpski, engleski i španski radim direktno; ostalo, sa izvornim recenzentom za tekst.',
       ],
     },
     {
@@ -408,7 +408,7 @@ const about: BlockPage = {
   meta: {
     title: 'O meni: Sebastián Contreras, tehnički SEO | Indexa',
     description:
-      'Sebastián Contreras, građevinski inženjer, radi tehnički i međunarodni SEO na španskom i engleskom. Jedna osoba dijagnostikuje, sprovodi i izveštava.',
+      'Sebastián Contreras, građevinski inženjer, radi tehnički i međunarodni SEO na srpskom, engleskom i španskom. Jedna osoba dijagnostikuje, sprovodi i izveštava.',
   },
   kicker: 'O meni',
   name: 'O meni',
@@ -422,7 +422,7 @@ const about: BlockPage = {
       h2: 'Ko radi posao.',
       paras: [
         'Obrazovanje imam iz građevinarstva, na Univerzitetu u Valparaísu. Radim sa klijentima na više tržišta, uglavnom u tehničkim i regulisanim sektorima: pravo, SaaS, nutricionizam i izvoz.',
-        'Radim direktno na španskom i engleskom. Klijenti sa kojima sam radio su u Čileu, Danskoj i Australiji.',
+        'Radim direktno na srpskom, engleskom i španskom. Klijenti sa kojima sam radio su u Čileu, Danskoj i Australiji.',
         'Imam šest godina iskustva u SEO-u. Sertifikovan sam u SEMrush-u i HubSpot-u, u on-page i tehničkom SEO-u, i od Google-a za Google Ads.',
         'Vodio sam više od deset stalnih klijenata na međunarodnim tržištima.',
       ],
@@ -474,8 +474,9 @@ const about: BlockPage = {
         'Čile',
         'Danska',
         'Australija',
-        'Španski',
+        'Srpski',
         'Engleski',
+        'Španski',
       ],
     },
     {
@@ -498,13 +499,13 @@ const about: BlockPage = {
 const pricing: BlockPage = {
   locale: 'sr',
   meta: {
-    title: 'Koliko košta SEO agencija u Čileu | Indexa',
+    title: 'Koliko košta SEO agencija u Srbiji | Indexa',
     description:
-      'Od čega zavisi cena SEO usluge u Čileu i kako dajem ponudu nakon besplatne dijagnostike.',
+      'Od čega zavisi cena SEO usluge u Srbiji i kako dajem ponudu nakon besplatne dijagnostike.',
   },
   kicker: 'Ponuda',
   name: 'Koliko košta',
-  h1: 'Koliko košta SEO agencija u Čileu: od čega zavisi cena.',
+  h1: 'Koliko košta SEO agencija u Srbiji: od čega zavisi cena.',
   sub: 'Cena zavisi od sajta, a ne od cenovnika. Ovo je ono što je pomera i kako dajem ponudu.',
   schema: 'page',
   blocks: [
@@ -670,7 +671,7 @@ const fieldNotes: BlockPage = {
         },
         {
           tag: 'Ponuda',
-          title: 'Koliko košta SEO agencija u Čileu',
+          title: 'Koliko košta SEO agencija u Srbiji',
           blurb: 'Od čega zavisi cena i kako se daje ponuda.',
           id: 'pricing',
         },
