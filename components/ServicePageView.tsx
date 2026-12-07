@@ -1,11 +1,12 @@
 import type { Content, ServicePage } from '@/content/types';
-import type { PageId } from '@/lib/routes';
+import { pathFor, type PageId } from '@/lib/routes';
 import { buildServiceGraph } from '@/lib/schema';
 import Nav from './Nav';
 import SubpageHero from './SubpageHero';
 import ProseBand from './ProseBand';
 import CaseCards from './CaseCards';
 import Faq from './Faq';
+import AiPanel from './AiPanel';
 import Related from './Related';
 import Contact from './Contact';
 import Footer from './Footer';
@@ -23,6 +24,10 @@ export default function ServicePageView({
   c: Content;
   p: ServicePage;
 }) {
+  /* A button target is an anchor ('#scope'), a page id, or absent. A page id
+     with no route in this locale falls back to the anchor default. */
+  const target = (to: string | undefined, fallback: string) =>
+    !to ? fallback : to.startsWith('#') ? to : (pathFor(to as PageId, c.locale) ?? fallback);
   const proofCases = c.results.cases.filter((cs) => p.proof.caseIds.includes(cs.id));
 
   return (
@@ -35,9 +40,8 @@ export default function ServicePageView({
         sub={p.sub}
         lede={p.lede}
         ledeEmphasis={p.ledeEmphasis}
-        ctaPrimary={p.ctaPrimary}
-        ctaSecondary={p.ctaSecondary}
-        secondaryHref="#scope"
+        ctaPrimary={{ label: p.ctaPrimary, href: target(p.ctaPrimaryTo, '#contact') }}
+        ctaSecondary={{ label: p.ctaSecondary, href: target(p.ctaSecondaryTo, '#scope') }}
         panel={p.panel}
       />
 
@@ -71,7 +75,22 @@ export default function ServicePageView({
 
       <ProseBand p={p.deliver} tone="ivory" id="deliver" />
 
-      {proofCases.length > 0 && (
+      {p.proof.aiPanel && (
+        <section id="results" className="dark dotted">
+          <div className="wrap pad">
+            <div className="sec-head">
+              <div className="sec-label">{p.proof.label}</div>
+              <div>
+                <h2>{p.proof.h2}</h2>
+                <p className="sub">{p.proof.intro}</p>
+              </div>
+            </div>
+            <AiPanel ai={c.results.ai} />
+          </div>
+        </section>
+      )}
+
+      {!p.proof.aiPanel && proofCases.length > 0 && (
         <section id="results" className="dark dotted">
           <div className="wrap pad">
             <div className="sec-head">

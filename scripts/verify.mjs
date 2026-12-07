@@ -41,6 +41,22 @@ const ROUTES = [
   ['/results/b2b-saas-multi-market', 'en'],
   ['/results/dui-defence-law-firm', 'en'],
   ['/results/food-and-nutrition-export', 'en'],
+  ['/seo-audit', 'en'],
+  ['/local-seo', 'en'],
+  ['/ai-visibility', 'en'],
+  ['/seo-agency-santiago', 'en'],
+  ['/industries/ecommerce', 'en'],
+  ['/industries/industrial-machinery', 'en'],
+  ['/industries/education', 'en'],
+  ['/industries/law-firms', 'en'],
+  ['/industries/b2b-saas', 'en'],
+  ['/industries/food-and-nutrition', 'en'],
+  ['/about', 'en'],
+  ['/pricing', 'en'],
+  ['/free-diagnosis', 'en'],
+  ['/field-notes', 'en'],
+  ['/field-notes/when-ctr-falls', 'en'],
+  ['/glossary', 'en'],
   ['/sr', 'sr-Latn'],
   ['/sr/tehnicki-seo', 'sr-Latn'],
   ['/sr/seo-konsultant', 'sr-Latn'],
@@ -49,6 +65,22 @@ const ROUTES = [
   ['/sr/rezultati/b2b-saas-vise-trzista', 'sr-Latn'],
   ['/sr/rezultati/advokatska-kancelarija', 'sr-Latn'],
   ['/sr/rezultati/hrana-i-nutricija', 'sr-Latn'],
+  ['/sr/seo-audit', 'sr-Latn'],
+  ['/sr/lokalni-seo', 'sr-Latn'],
+  ['/sr/ai-vidljivost', 'sr-Latn'],
+  ['/sr/seo-agencija-santiago', 'sr-Latn'],
+  ['/sr/industrije/e-trgovina', 'sr-Latn'],
+  ['/sr/industrije/industrijske-masine', 'sr-Latn'],
+  ['/sr/industrije/obrazovanje', 'sr-Latn'],
+  ['/sr/industrije/advokatske-kancelarije', 'sr-Latn'],
+  ['/sr/industrije/b2b-saas', 'sr-Latn'],
+  ['/sr/industrije/hrana-i-nutricija', 'sr-Latn'],
+  ['/sr/o-meni', 'sr-Latn'],
+  ['/sr/cena', 'sr-Latn'],
+  ['/sr/besplatna-dijagnostika', 'sr-Latn'],
+  ['/sr/beleske', 'sr-Latn'],
+  ['/sr/beleske/kada-ctr-pada', 'sr-Latn'],
+  ['/sr/recnik', 'sr-Latn'],
 ];
 
 // pages that must have NO hreflang alternates (single-locale)
@@ -229,14 +261,14 @@ const note = (ok, msg) => { if (!ok) fail.push(msg); };
   }
 
   // ---- AI panel figures static and exact ----
-  for (const [route, want] of [['/', ['74,202', '180 → 858', '94.7%']], ['/sr', ['74.202', '180 → 858', '94,7%']]]) {
+  for (const [route, want] of [['/', ['84,951', '168 → 908', '94.8%']], ['/sr', ['84.951', '168 → 908', '94,8%']]]) {
     const page = await ctx.newPage();
     await page.goto(BASE + route, { waitUntil: 'networkidle' });
     const got = await page.$$eval('.ai-stat .big', (ns) => ns.map((n) => n.textContent.trim()));
     note(JSON.stringify(got) === JSON.stringify(want),
       `${route}: ai stats = ${JSON.stringify(got)}, expected ${JSON.stringify(want)}`);
     const pts = await page.$eval('.ai-chart path.trace', (p) => p.getAttribute('d').split('L').length);
-    note(pts === 184, `${route}: AI chart has ${pts} points, expected 184`);
+    note(pts === 201, `${route}: AI chart has ${pts} points, expected 201`);
     await page.close();
   }
 

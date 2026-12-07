@@ -38,6 +38,10 @@ export default function Hero({ c }: { c: Content }) {
                 <b>{c.hero.metaLineBold}</b>
                 {c.hero.metaLine}
               </span>
+              <span>
+                <b>{c.hero.credentialsBold}</b>
+                {c.hero.credentials}
+              </span>
             </div>
           </div>
 

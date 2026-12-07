@@ -6,9 +6,11 @@ import Approach from './Approach';
 import Services from './Services';
 import Multilingual from './Multilingual';
 import Machine from './Machine';
+import Engineering from './Engineering';
 import Engagements from './Engagements';
 import Results from './Results';
 import Tooling from './Tooling';
+import Limits from './Limits';
 import Contact from './Contact';
 import Footer from './Footer';
 
@@ -22,9 +24,11 @@ export default function Page({ c }: { c: Content }) {
       <Services c={c} />
       <Multilingual c={c} />
       <Machine c={c} />
+      <Engineering c={c} />
       <Engagements c={c} />
       <Results c={c} />
       <Tooling c={c} />
+      <Limits c={c} />
       <Contact c={c} />
       <Footer c={c} />
       <script

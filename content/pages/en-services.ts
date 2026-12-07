@@ -1,4 +1,5 @@
 import type { ServicePage } from '../types';
+import { enMoreServices } from './en-more-services';
 
 /* English service pages. Each one owns a distinct commercial term and
    argues it with the same voice as the home page: declarative, specific,
@@ -10,9 +11,9 @@ import type { ServicePage } from '../types';
 const technicalSeo: ServicePage = {
   locale: 'en',
   meta: {
-    title: 'Technical SEO Audit — Findings That Get Implemented | Indexa',
+    title: 'Technical SEO Audit That Gets Implemented | Indexa',
     description:
-      'A technical SEO audit whose findings get implemented, not filed. Crawl and indexation diagnostics, canonical integrity, architecture, Core Web Vitals and migrations — applied in your codebase or handed over as a reviewed change set.',
+      'A technical SEO audit whose findings get implemented, not filed: crawl, indexation, canonicals, Core Web Vitals and migrations, applied in your code.',
     ogTitle: 'Technical SEO Audit — Findings That Get Implemented',
     ogDescription:
       'Indexation, canonicals, Core Web Vitals and migrations — diagnosed and then actually implemented.',
@@ -122,16 +123,16 @@ const technicalSeo: ServicePage = {
 const internationalSeo: ServicePage = {
   locale: 'en',
   meta: {
-    title: 'International SEO Consultant — Multilingual SEO | Indexa',
+    title: 'International and Multilingual SEO Consultant | Indexa',
     description:
-      'International and multilingual SEO across English, Spanish and Serbian, handled directly rather than translated and hoped for. hreflang architecture, per-market intent research, cross-market cannibalisation and locale migrations.',
+      'International and multilingual SEO across English and Spanish: hreflang architecture, per-market intent research, cannibalisation and migrations.',
     ogTitle: 'International SEO Consultant — Multilingual SEO',
     ogDescription:
-      'hreflang architecture, per-market intent, cannibalisation audits and locale migrations across three languages.',
+      'hreflang architecture, per-market intent, cannibalisation audits and locale migrations across both languages.',
   },
   kicker: '02 · international SEO',
   name: 'International SEO',
-  h1: 'International SEO across English, Spanish and Serbian.',
+  h1: 'International SEO across English and Spanish.',
   sub: 'hreflang architecture, per-market intent, cannibalisation and locale migrations — in languages that are read, not run through a translator.',
   lede: 'Most multilingual SEO fails in one of two places: an hreflang set that does not validate, or market research done in one language and assumed to transfer.',
   ledeEmphasis: 'Both are avoidable, and both are extremely common.',
@@ -158,8 +159,8 @@ const internationalSeo: ServicePage = {
     h2: 'Three languages, read by someone who reads them.',
     paras: [
       'International SEO is two problems wearing one name. The first is technical: URL and domain strategy, an hreflang cluster that validates in both directions, canonicals that do not fight the locale, and migrations that do not strand a market. That part is engineering and it either holds or it does not.',
-      'The second is that search intent does not translate. The highest-volume Spanish term for a product is frequently not the translation of the English one, and in Serbian the commercial term and the informational term are often the same word with a different modifier. Research done in one language and translated outward produces pages that are grammatically correct and commercially pointless.',
-      'English, Spanish and Serbian are handled here directly. Beyond those three the work is still possible, with a native reviewer in the loop for the copy — but the limit is stated rather than hidden, because an agency claiming twelve languages is claiming a translation vendor.',
+      'The second is that search intent does not translate. The highest-volume Spanish term for a product is frequently not the translation of the English one, and Spain and Latin America often use different words for the same thing. Research done in one language and translated outward produces pages that are grammatically correct and commercially pointless.',
+      'English and Spanish are handled here directly. Beyond those two the work is still possible, with a native reviewer in the loop for the copy — but the limit is stated rather than hidden, because an agency claiming twelve languages is claiming a translation vendor.',
     ],
   },
   does: {
@@ -175,7 +176,7 @@ const internationalSeo: ServicePage = {
       { ix: '02.5', label: 'Cross-market cannibalisation audits' },
       { ix: '02.6', label: 'Per-market SERP and competitor mapping' },
       { ix: '02.7', label: 'Migration across locales' },
-      { ix: '02.8', label: 'Native review beyond the three languages' },
+      { ix: '02.8', label: 'Native review beyond the two languages' },
     ],
   },
   deliver: {
@@ -184,7 +185,7 @@ const internationalSeo: ServicePage = {
     paras: [
       'The technical half is delivered the same way as any other technical work: a pull request per change, or a documented change set if there is no repository. The hreflang cluster is verified after the change, not assumed — which means fetching every page in the cluster and confirming the set is complete and reciprocal.',
       'The research half is delivered per market, not per keyword list. Each market gets the terms that carry commercial intent in that language, the pages that should own them, and the places where two of your own locales are already competing for the same query.',
-      'Where a market is outside the three languages, the structure and research are still ours; the copy goes through a native reviewer before it ships. That is slower and it is said upfront.',
+      'Where a market is outside the two languages, the structure and research are still ours; the copy goes through a native reviewer before it ships. That is slower and it is said upfront.',
     ],
   },
   proof: {
@@ -206,7 +207,7 @@ const internationalSeo: ServicePage = {
         a: 'No, and symmetry for its own sake is a common mistake. hreflang describes a cluster of equivalents; a page with no equivalent simply has no cluster and a self-referencing canonical. Mirroring a page into a market with no search demand produces a near-duplicate and crawl waste rather than traffic. This site does exactly that — several pages here exist in one language only.',
       },
       {
-        q: 'Can you work in languages beyond those three?',
+        q: 'Can you work in languages beyond those two?',
         a: 'Yes, with a native reviewer on the copy. The architecture, research and implementation are the same work in any language; what changes is that nuance in the copy has to be checked by someone who speaks it. We say which part of the work was reviewed by whom.',
       },
     ],
@@ -236,9 +237,9 @@ const internationalSeo: ServicePage = {
 const seoConsulting: ServicePage = {
   locale: 'en',
   meta: {
-    title: 'SEO Consulting — Direction for Teams With Developers | Indexa',
+    title: 'SEO Consulting for Teams With Developers | Indexa',
     description:
-      'SEO consulting for companies that already have engineers and need the direction rather than the hands. Prioritised roadmap, reviewed specifications, and sitting in on the implementation until it ships correctly.',
+      'SEO consulting for companies that already have engineers: prioritised roadmap, reviewed specifications, and support until implementation ships.',
     ogTitle: 'SEO Consulting — Direction for Teams With Developers',
     ogDescription:
       'A prioritised roadmap, reviewed specs, and someone in the room while your own team implements it.',
@@ -348,9 +349,9 @@ const seoConsulting: ServicePage = {
 const programmaticSeo: ServicePage = {
   locale: 'en',
   meta: {
-    title: 'Programmatic SEO — Pages Generated From Your Own Data | Indexa',
+    title: 'Programmatic SEO From Your Own Data | Indexa',
     description:
-      'Programmatic SEO built from a dataset you already own, where real search demand exists for it. Template and data model design, indexation control at volume, and an honest answer about when it does not apply.',
+      'Programmatic SEO built from a dataset you already own: template and data model design, indexation control at volume, and when it does not apply.',
     ogTitle: 'Programmatic SEO — Pages Generated From Your Own Data',
     ogDescription:
       'Template and data model design, indexation control at volume, and when not to do it at all.',
@@ -473,4 +474,5 @@ export const enServices = {
   'international-seo': internationalSeo,
   'seo-consulting': seoConsulting,
   'programmatic-seo': programmaticSeo,
+  ...enMoreServices,
 } as const;

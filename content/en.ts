@@ -10,37 +10,64 @@ export const en: Content = {
   altPath: '/sr',
 
   meta: {
-    title: 'Technical SEO Consulting — Implemented, Not Recommended | Indexa',
+    title: 'Technical SEO Consulting, Implemented | Indexa',
     description:
-      'Technical SEO consulting that ends in applied changes rather than a list of findings. Indexation, canonicals, Core Web Vitals and migrations, across English, Spanish and Serbian.',
+      'Technical SEO consulting that ends in applied changes, not a list of findings. Indexation, canonicals, Core Web Vitals and migrations.',
     ogTitle: 'Technical SEO Consulting — Implemented, Not Recommended',
     ogDescription:
-      'Technical and multilingual SEO across English, Spanish and Serbian, implemented in your codebase.',
+      'Technical and multilingual SEO across English and Spanish, implemented in your codebase.',
     ogLocale: 'en',
     ogLocaleAlt: 'sr_RS',
   },
 
 
   nav: {
-    services: 'Services',
-    multilingual: 'Multilingual',
-    machine: 'The machine',
-    work: 'Engagements',
-    results: 'Results',
-    cta: 'Get in touch',
+    cta: 'Free diagnosis',
+    ctaId: 'diagnosis',
+    menuServices: 'Services',
+    menuIndustries: 'Industries',
+    menuItems: {
+      services: [
+        { id: 'audit-seo', title: 'SEO audit', blurb: 'The diagnosis that sets what gets fixed first.' },
+        { id: 'technical-seo', title: 'Technical SEO', blurb: 'Crawling, indexing, canonicals and Core Web Vitals.' },
+        { id: 'local-seo', title: 'Local SEO', blurb: 'Google Business Profile and city pages.' },
+        { id: 'international-seo', title: 'International SEO', blurb: 'hreflang, intent per market and migrations.' },
+        { id: 'ai-visibility', title: 'AI visibility', blurb: 'What Google and the assistants read before they cite you.' },
+        { id: 'programmatic-seo', title: 'Programmatic SEO', blurb: 'Pages built from your data, only where there is demand.' },
+        { id: 'seo-consulting', title: 'SEO consulting', blurb: 'Roadmap and review for teams that implement.' },
+      ],
+      industries: [
+        { id: 'industry-legal', title: 'Law firms', blurb: 'One page per practice area, in a regulated category.' },
+        { id: 'industry-saas', title: 'B2B SaaS', blurb: 'Several markets, hreflang and AI visibility.' },
+        { id: 'industry-food', title: 'Food and nutrition', blurb: 'Exporters looking for buyers abroad.' },
+        { id: 'industry-ecommerce', title: 'E-commerce', blurb: 'Facets, variants and crawl budget.' },
+        { id: 'industry-machinery', title: 'Industrial machinery', blurb: 'Technical data sheets and buyers who decide slowly.' },
+        { id: 'industry-education', title: 'Educational institutions', blurb: 'Programs, admissions and demand peaks.' },
+      ],
+    },
+    links: [
+      { id: 'results', label: 'Case studies' },
+      { id: 'field-notes', label: 'Field notes' },
+      { id: 'about', label: 'About me' },
+      { id: 'pricing', label: 'What it costs' },
+    ],
+    menuOpen: 'Menu',
+    menuClose: 'Close',
   },
 
   hero: {
-    kicker: 'EN / ES / SR · Belgrade',
+    kicker: 'EN / ES · Santiago',
     h1: 'Technical SEO, implemented — not recommended.',
-    sub: 'International and multilingual SEO, in English, Spanish and Serbian.',
+    sub: 'International and multilingual SEO, in English and Spanish.',
     lede:
       "Most search problems don't get solved by publishing more. They sit in how a site is built, how it handles different languages, and what Google and AI assistants can actually read from it. I find those problems with tools I built myself, and then I fix them — rather than sending you a report and wishing you luck.",
     ledeEmphasis: 'You deal with the person doing the work, start to finish.',
     ctaPrimary: 'Book a technical review',
     ctaSecondary: "What's included",
-    metaLineBold: 'Belgrade',
-    metaLine: ' · working across Europe and Latin America',
+    metaLineBold: 'Santiago',
+    metaLine: ' · working across Latin America and Europe',
+    credentialsBold: '6 years',
+    credentials: ' of experience · SEMrush and HubSpot certified (on-page and technical SEO) · Google-certified in Google Ads',
     panelFile: 'app/layout.tsx',
     panelFileNote: ' — hreflang cluster',
     panelChip: '8 markets',
@@ -102,7 +129,7 @@ export const en: Content = {
         pageId: 'international-seo',
         title: 'Search across language markets',
         note:
-          'English, Spanish and Serbian handled directly — not translated and hoped for. The part most agencies quietly decline.',
+          'English and Spanish handled directly — not translated and hoped for. The part most agencies quietly decline.',
         tiles: [
           { ix: '02.1', label: 'hreflang architecture and integrity' },
           { ix: '02.2', label: 'Market-by-market intent research' },
@@ -111,7 +138,7 @@ export const en: Content = {
           { ix: '02.5', label: 'Cross-market cannibalisation audits' },
           { ix: '02.6', label: 'Per-market SERP and competitor mapping' },
           { ix: '02.7', label: 'Migration across locales' },
-          { ix: '02.8', label: 'Native review beyond the three languages' },
+          { ix: '02.8', label: 'Native review beyond the two languages' },
         ],
       },
       {
@@ -140,19 +167,19 @@ export const en: Content = {
     h2: 'Multilingual SEO, run by one person who speaks the languages.',
     paras: [
       "International SEO fails in the plumbing, not the prose. Return links that don't reciprocate, region codes that aren't valid, two locales competing for the same query, a migration that quietly orphans half a market. These are engineering faults, and they're invisible in a rankings report.",
-      "I work in English, Spanish and Serbian directly, which means market research and localisation decisions don't pass through a translator who has never seen a SERP.",
+      "I work in English and Spanish directly, which means market research and localisation decisions don't pass through a translator who has never seen a SERP.",
     ],
     matrixBar: 'hreflang return-link matrix — ',
     legend: ['return link valid', 'missing or invalid', 'self'],
-    langs: ['English — direct', 'Español — direct', 'Srpski — direct'],
+    langs: ['English — direct', 'Español — direct', 'Português — native review'],
     langsSecondary: 'German, French, Nordics — native review',
     directions: [
       {
-        from: 'SR',
-        to: 'EU',
-        title: 'Serbian companies selling into Europe',
+        from: 'CL',
+        to: 'EU / US',
+        title: 'Chilean companies selling abroad',
         body:
-          'Export manufacturing, IT services, regional ecommerce. The search problem is in German, English and French — not in Serbian.',
+          'Export manufacturing, IT services, specialised equipment. The search problem is in English and German — not in Spanish.',
       },
       {
         from: 'EU',
@@ -162,9 +189,9 @@ export const en: Content = {
           'Spain and Latin America are not one market. Treating them as one is the single most common way this breaks.',
       },
       {
-        from: 'ES / LATAM',
-        to: 'EU',
-        title: 'Spanish-speaking companies entering Europe',
+        from: 'EU',
+        to: 'LATAM',
+        title: 'European companies entering Spanish-speaking markets',
         body: "The direction I've worked most, across law, heavy machinery, education and nutrition.",
       },
     ],
@@ -213,6 +240,30 @@ export const en: Content = {
       { ts: '03:07:40', text: 'draft patch <ok>ready</ok>' },
       { ts: '08:12:05', text: 'review by <v>sebastian</v> <ok>approved</ok>' },
       { ts: '08:12:31', text: 'opened PR <v>#412</v> → <ok>awaiting merge</ok>' },
+    ],
+  },
+
+  engineering: {
+    label: 'Engineering',
+    h2: 'When SEO needs engineering.',
+    intro:
+      'Web development, software and automation: I do those for SEO too. Everything I build is measured against the same baseline as the rest of the work.',
+    cards: [
+      {
+        tag: 'Changes to the site',
+        title: 'Web development',
+        body: 'If the fix lives in the site\'s code, I write it and leave it ready for review, or apply it on your platform.',
+      },
+      {
+        tag: 'Monitoring and scripts',
+        title: 'Automation',
+        body: 'Scheduled crawls, regression checks, migration scripts and bulk-change scripts, so the repetitive work does not depend on anyone\'s memory.',
+      },
+      {
+        tag: 'Custom tools',
+        title: 'Software',
+        body: 'Reports and analyses built around the questions that matter in your case, instead of whatever the tool exports.',
+      },
     ],
   },
 
@@ -308,22 +359,31 @@ export const en: Content = {
       },
     ],
     caseCta: 'Read the full case',
+    featured: {
+      sector: 'Heavy-machinery accessories retailer · Chile',
+      title: 'Average position with Google Ads switched off and sales sustained',
+      from: '10.8',
+      to: '5.9',
+      label: 'Average position, with the ads switched off completely and sales sustained.',
+      note: 'Clicks \u221214% over the same period: traffic fell and ended up better qualified, and the ad budget was stopped.',
+      basis: '6 months against the previous 6 · Search Console',
+    },
     ai: {
       sourceBold: 'Google Search Console',
       source: ' — generative AI features',
       beta: 'BETA',
       who: 'same engagement as case 01 · client anonymised',
       stats: [
-        { big: '74,202', unit: "impressions inside Google's AI answers, 25 May – 24 Nov 2026" },
-        { big: '180 \u2192 858', unit: 'per day, first thirty days against the last thirty' },
+        { big: '84,951', unit: "impressions inside Google's AI answers, 18 May – 4 Dec 2026" },
+        { big: '168 → 908', unit: 'per day, first thirty days against the last thirty' },
         {
-          big: '94.7%',
-          unit: "of those appearances outside the client's home market, across 207 countries",
+          big: '94.8%',
+          unit: "of those appearances outside the client's home market, across 210 countries",
         },
       ],
       chartLabel:
-        "Daily impressions in Google's generative AI features across 184 days: around 180 a day through the summer, rising from late September to around 858 a day by late November.",
-      axis: ['25 May', 'late Sept \u2014 the shift', '24 Nov 2026'],
+        "Daily impressions in Google's generative AI features across 201 days: around 168 a day through the first month, rising from late September to around 908 a day by late November and early December.",
+      axis: ['18 May', 'late Sept — the shift', '4 Dec 2026'],
       foot: "Search Console reports appearances in Google's AI Overviews and AI Mode only \u2014 it says nothing about ChatGPT or Perplexity, and neither does this chart. Every point above is one day of exported Search Console data, not an estimate.",
     },
   },
@@ -346,8 +406,20 @@ export const en: Content = {
       ['In your pipeline', 'Scheduled crawls, schema validation, regression checks on every deploy.'],
       [
         'In your markets',
-        'English, Spanish and Serbian directly. Everything else through native review, never machine translation alone.',
+        'English and Spanish directly. Everything else through native review, never machine translation alone.',
       ],
+    ],
+  },
+
+  limits: {
+    label: 'Limits',
+    h2: "What I don't do.",
+    items: [
+      "I don't guarantee rankings. Nobody can.",
+      "I don't promise timelines shorter than a crawl cycle: indexing changes move in weeks and ranking changes in quarters.",
+      "I don't publish a result without its baseline, or hide the metrics that went down.",
+      "If a service doesn't apply to your case (programmatic SEO with no demand behind it, for example), I tell you instead of selling it.",
+      'I work with few clients at a time, so that I do the work myself: in general I take no more than six at once.',
     ],
   },
 
@@ -356,7 +428,7 @@ export const en: Content = {
     h2: 'Send me the site and the problem.',
     body:
       "You'll get an honest read on whether it's a technical problem, a content problem, a competitive problem, or not a problem worth solving. If it's the last one I'll say so — that answer costs you nothing and saves us both a proposal.",
-    email: 'hello@indexaseo.dev',
+    email: 'sebastian@indexaseo.dev',
     linkedin: 'LinkedIn',
     copied: 'Address copied',
   },
@@ -364,6 +436,24 @@ export const en: Content = {
   footer: {
     left: 'Indexa · Beograd, RS · ',
     regNumber: 'Matični broj 68602106',
-    email: 'hello@indexaseo.dev',
+    email: 'sebastian@indexaseo.dev',
+    industriesLabel: 'Industries',
+    industries: [
+      { id: 'case-saas', label: 'B2B SaaS' },
+      { id: 'case-legal', label: 'Law firms' },
+      { id: 'case-food', label: 'Food & nutrition' },
+      { id: 'industry-ecommerce', label: 'E-commerce' },
+      { id: 'industry-machinery', label: 'Industrial machinery' },
+      { id: 'industry-education', label: 'Education institutions' },
+    ],
+    allResults: 'All results',
+    companyLabel: 'Indexa',
+    company: [
+      { id: 'about', label: 'About me' },
+      { id: 'pricing', label: 'What it costs' },
+      { id: 'field-notes', label: 'Field notes' },
+      { id: 'glossary', label: 'SEO glossary' },
+      { id: 'diagnosis', label: 'Free diagnosis' },
+    ],
   },
 };

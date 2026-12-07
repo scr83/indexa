@@ -4,6 +4,8 @@ import { en } from '@/content/en';
 import { sr } from '@/content/sr';
 import { enServices } from '@/content/pages/en-services';
 import { srServices } from '@/content/pages/sr-services';
+import { enBlocks } from '@/content/pages/en-blocks';
+import { srBlocks } from '@/content/pages/sr-blocks';
 import { enCases } from '@/content/pages/en-cases';
 import { srCases } from '@/content/pages/sr-cases';
 
@@ -21,10 +23,11 @@ export const dynamic = 'force-static';
 function describe(id: PageId, locale: Locale): string | null {
   const svc = (locale === 'en' ? enServices : srServices) as Record<string, { meta: { description: string } }>;
   const cas = (locale === 'en' ? enCases : srCases) as Record<string, { meta: { description: string } }>;
+  const blk = (locale === 'en' ? enBlocks : srBlocks) as Record<string, { meta: { description: string } }>;
   const c = locale === 'en' ? en : sr;
   if (id === 'home') return c.meta.description;
   if (id === 'results') return locale === 'en' ? enResultsDesc : srResultsDesc;
-  return svc[id]?.meta.description ?? cas[id]?.meta.description ?? null;
+  return svc[id]?.meta.description ?? blk[id]?.meta.description ?? cas[id]?.meta.description ?? null;
 }
 
 const enResultsDesc =

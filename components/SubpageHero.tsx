@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { CodePanel } from '@/content/types';
 import Scramble from './Scramble';
 
@@ -5,14 +6,26 @@ interface Props {
   kicker: string;
   h1: string;
   sub: string;
-  lede: string;
-  ledeEmphasis: string;
-  ctaPrimary: string;
-  ctaSecondary: string;
-  secondaryHref: string;
-  panel: CodePanel;
+  lede?: string;
+  ledeEmphasis?: string;
+  ctaPrimary?: { label: string; href: string };
+  ctaSecondary?: { label: string; href: string };
+  /** Pages without a panel (industries, company pages) get a single-column hero. */
+  panel?: CodePanel;
   /** Rendered above the kicker when the page sits under an index. */
   crumb?: { label: string; href: string };
+}
+
+function HeroLink({ cta, cls }: { cta: { label: string; href: string }; cls: string }) {
+  return cta.href.startsWith('#') ? (
+    <a className={cls} href={cta.href}>
+      {cta.label}
+    </a>
+  ) : (
+    <Link className={cls} href={cta.href}>
+      {cta.label}
+    </Link>
+  );
 }
 
 /* The same petrol band and code panel as the home hero, at a smaller
@@ -23,7 +36,7 @@ export default function SubpageHero(p: Props) {
   return (
     <div className="phero dotted">
       <div className="wrap">
-        <div className="phero-grid">
+        <div className={`phero-grid${p.panel ? '' : ' solo'}`}>
           <div>
             {p.crumb && (
               <a className="crumb mono" href={p.crumb.href}>
@@ -33,19 +46,18 @@ export default function SubpageHero(p: Props) {
             <span className="kicker">{p.kicker}</span>
             <Scramble text={p.h1} />
             <p className="h1-sub">{p.sub}</p>
-            <p className="lede">
-              {p.lede} <b>{p.ledeEmphasis}</b>
-            </p>
+            {p.lede && (
+              <p className="lede">
+                {p.lede} {p.ledeEmphasis && <b>{p.ledeEmphasis}</b>}
+              </p>
+            )}
             <div className="cta-row">
-              <a className="btn btn-amber" href="#contact">
-                {p.ctaPrimary}
-              </a>
-              <a className="btn btn-oncream" href={p.secondaryHref}>
-                {p.ctaSecondary}
-              </a>
+              {p.ctaPrimary && <HeroLink cta={p.ctaPrimary} cls="btn btn-amber" />}
+              {p.ctaSecondary && <HeroLink cta={p.ctaSecondary} cls="btn btn-oncream" />}
             </div>
           </div>
 
+          {p.panel && (
           <div className="panel">
             <div className="panel-bar">
               <span className="file mono">
@@ -64,13 +76,16 @@ export default function SubpageHero(p: Props) {
               ))}
             </div>
           </div>
+          )}
 
           {/* The note sits under the panel it explains rather than spanning
               the band, which also fills the right column instead of leaving
               it empty below a short panel. */}
-          <p className="phero-foot mono" style={{ gridColumn: 2, marginTop: 20 }}>
-            {p.panel.foot}
-          </p>
+          {p.panel && (
+            <p className="phero-foot mono" style={{ gridColumn: 2, marginTop: 20 }}>
+              {p.panel.foot}
+            </p>
+          )}
         </div>
       </div>
     </div>

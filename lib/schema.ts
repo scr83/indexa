@@ -1,4 +1,4 @@
-import type { CasePage, Content, ServicePage } from '@/content/types';
+import type { BlockPage, CasePage, Content, ServicePage } from '@/content/types';
 import { SITE, url } from './site';
 import { requirePath, type Locale, type PageId } from './routes';
 
@@ -279,6 +279,83 @@ export function buildResultsIndexGraph(c: Content, title: string, description: s
           url: url(requirePath(cs.id as PageId, c.locale)),
         })),
       },
+    ],
+  };
+}
+
+/* Graph for the industry and company pages. The page type comes from the
+   content (an industry is a Service, a field note is an Article), and any FAQ
+   block is marked up as a FAQPage because its answers are in the DOM. */
+export function buildBlockGraph(c: Content, p: BlockPage, pageId: PageId) {
+  const pageUrl = url(requirePath(pageId, c.locale));
+  const faqs = p.blocks.flatMap((b) => (b.kind === 'faq' ? b.items : []));
+  const pageType =
+    p.schema === 'about' ? 'AboutPage' : p.schema === 'collection' ? 'CollectionPage' : 'WebPage';
+
+  const crumbs = [
+    { name: SITE.name, id: 'home' as PageId },
+    ...(p.crumb ? [{ name: p.crumb.label, id: p.crumb.id as PageId }] : []),
+    { name: p.name, id: pageId },
+  ];
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': pageType,
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: p.meta.title,
+        description: p.meta.description,
+        inLanguage: c.htmlLang,
+        isPartOf: { '@id': `${url(requirePath('home', c.locale))}#website` },
+        publisher: orgRef,
+      },
+      ...(p.schema === 'service'
+        ? [
+            {
+              '@type': 'Service',
+              '@id': `${pageUrl}#service`,
+              name: p.h1,
+              description: p.meta.description,
+              serviceType: p.name,
+              provider: orgRef,
+              areaServed: [
+                { '@type': 'Place', name: 'Europe' },
+                { '@type': 'Place', name: 'Latin America' },
+              ],
+              availableLanguage: ['en', 'es', 'sr'],
+            },
+          ]
+        : []),
+      ...(p.schema === 'article'
+        ? [
+            {
+              '@type': 'Article',
+              '@id': `${pageUrl}#article`,
+              headline: p.h1,
+              description: p.meta.description,
+              inLanguage: c.htmlLang,
+              mainEntityOfPage: { '@id': `${pageUrl}#webpage` },
+              author: { '@id': PERSON_ID },
+              publisher: orgRef,
+            },
+          ]
+        : []),
+      ...(faqs.length > 0
+        ? [
+            {
+              '@type': 'FAQPage',
+              '@id': `${pageUrl}#faq`,
+              mainEntity: faqs.map((it) => ({
+                '@type': 'Question',
+                name: it.q,
+                acceptedAnswer: { '@type': 'Answer', text: it.a },
+              })),
+            },
+          ]
+        : []),
+      breadcrumb(c.locale, crumbs),
     ],
   };
 }

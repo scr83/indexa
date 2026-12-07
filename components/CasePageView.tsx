@@ -48,9 +48,9 @@ export default function CasePageView({
               <h1>{p.h1}</h1>
               <p className="lede">{p.lede}</p>
               <div className="cta-row">
-                <a className="btn btn-amber" href="#contact">
+                <Link className="btn btn-amber" href={requirePath(c.nav.ctaId as PageId, c.locale)}>
                   {c.nav.cta}
-                </a>
+                </Link>
               </div>
             </div>
 

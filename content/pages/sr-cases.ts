@@ -56,7 +56,7 @@ const saas: CasePage = {
       paras: [
         'Kroz šestomesečne periode iste dužine, impresije su otišle sa 584K na 885K, a klikovi sa 7,79K na 9,72K. Prosečna pozicija popravljena je sa 18,7 na 15,2 — što je na većini upita još uvek druga strana rezultata, i to je iskreno čitanje: ovo je sajt pomerilo sa nevidljivog na konkurentan, ne na vrh rezultata.',
         'CTR je pao sa 1,3% na 1,1%. To stoji u tabeli, a ne izvan nje, jer objašnjenje ima značaj: impresije su porasle 52% a klikovi 25%, pa se sajt sada pojavljuje na daleko širem skupu upita, uključujući i šire upite na nižim pozicijama gde niko ne klikne. Rast CTR-a uz nepromenjene impresije bio bi drugačiji i manji rezultat.',
-        'Ista saradnja je izvor panela o vidljivosti u AI odgovorima na početnoj strani: 74.202 impresije unutar Google AI odgovora između 25. maja i 24. novembra 2026., uz rast sa oko 180 dnevno u prvih trideset dana na oko 858 dnevno u poslednjih trideset, pri čemu je 94,7% tih pojavljivanja izvan domaćeg tržišta klijenta, u 207 zemalja.',
+        'Ista saradnja je izvor panela o vidljivosti u AI odgovorima na početnoj strani: 84.951 impresija unutar Google AI odgovora između 18. maja i 4. decembra 2026., uz rast sa oko 168 dnevno u prvih trideset dana na oko 908 dnevno u poslednjih trideset, pri čemu je 94,8% tih pojavljivanja izvan domaćeg tržišta klijenta, u 210 zemalja.',
       ],
     },
     {

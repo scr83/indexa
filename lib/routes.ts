@@ -30,6 +30,24 @@ export type PageId =
   | 'seo-consulting'
   | 'programmatic-seo'
   | 'seo-agencija-beograd'
+  | 'audit-seo'
+  | 'local-seo'
+  | 'ai-visibility'
+  | 'agencia-seo-santiago'
+  // industries
+  | 'industry-ecommerce'
+  | 'industry-machinery'
+  | 'industry-education'
+  | 'industry-legal'
+  | 'industry-saas'
+  | 'industry-food'
+  // company and editorial
+  | 'about'
+  | 'pricing'
+  | 'diagnosis'
+  | 'field-notes'
+  | 'note-ctr'
+  | 'glossary'
   // case studies
   | 'results'
   | 'case-saas'
@@ -60,34 +78,34 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { en: '/', sr: '/sr' },
     priority: 1,
     changeFrequency: 'monthly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
 
   'technical-seo': {
     path: { en: '/technical-seo', sr: '/sr/tehnicki-seo' },
     priority: 0.8,
     changeFrequency: 'monthly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
   'seo-consulting': {
     path: { en: '/seo-consulting', sr: '/sr/seo-konsultant' },
     priority: 0.8,
     changeFrequency: 'monthly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
   'international-seo': {
     // English only: there is no Serbian demand for international SEO.
     path: { en: '/international-seo' },
     priority: 0.8,
     changeFrequency: 'monthly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
   'programmatic-seo': {
     // English only, same reason.
     path: { en: '/programmatic-seo' },
     priority: 0.7,
     changeFrequency: 'monthly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
   'seo-agencija-beograd': {
     // Serbian only, and deliberately NOT a page for "SEO optimizacija":
@@ -97,32 +115,131 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { sr: '/sr/seo-agencija-beograd' },
     priority: 0.7,
     changeFrequency: 'monthly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
+  },
+
+  'audit-seo': {
+    path: { en: '/seo-audit', sr: '/sr/seo-audit' },
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'local-seo': {
+    path: { en: '/local-seo', sr: '/sr/lokalni-seo' },
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'ai-visibility': {
+    path: { en: '/ai-visibility', sr: '/sr/ai-vidljivost' },
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'agencia-seo-santiago': {
+    path: { en: '/seo-agency-santiago', sr: '/sr/seo-agencija-santiago' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+
+  'industry-ecommerce': {
+    path: { en: '/industries/ecommerce', sr: '/sr/industrije/e-trgovina' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'industry-machinery': {
+    path: { en: '/industries/industrial-machinery', sr: '/sr/industrije/industrijske-masine' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'industry-education': {
+    path: { en: '/industries/education', sr: '/sr/industrije/obrazovanje' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'industry-legal': {
+    path: { en: '/industries/law-firms', sr: '/sr/industrije/advokatske-kancelarije' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'industry-saas': {
+    path: { en: '/industries/b2b-saas', sr: '/sr/industrije/b2b-saas' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'industry-food': {
+    path: { en: '/industries/food-and-nutrition', sr: '/sr/industrije/hrana-i-nutricija' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+
+  about: {
+    path: { en: '/about', sr: '/sr/o-meni' },
+    priority: 0.6,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  pricing: {
+    path: { en: '/pricing', sr: '/sr/cena' },
+    priority: 0.6,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  diagnosis: {
+    path: { en: '/free-diagnosis', sr: '/sr/besplatna-dijagnostika' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'field-notes': {
+    path: { en: '/field-notes', sr: '/sr/beleske' },
+    priority: 0.5,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'note-ctr': {
+    path: { en: '/field-notes/when-ctr-falls', sr: '/sr/beleske/kada-ctr-pada' },
+    priority: 0.5,
+    changeFrequency: 'yearly',
+    lastModified: '2026-12-07',
+  },
+  glossary: {
+    path: { en: '/glossary', sr: '/sr/recnik' },
+    priority: 0.5,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
   },
 
   results: {
     path: { en: '/results', sr: '/sr/rezultati' },
     priority: 0.7,
     changeFrequency: 'monthly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
   'case-saas': {
     path: { en: '/results/b2b-saas-multi-market', sr: '/sr/rezultati/b2b-saas-vise-trzista' },
     priority: 0.6,
     changeFrequency: 'yearly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
   'case-legal': {
     path: { en: '/results/dui-defence-law-firm', sr: '/sr/rezultati/advokatska-kancelarija' },
     priority: 0.6,
     changeFrequency: 'yearly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
   'case-food': {
     path: { en: '/results/food-and-nutrition-export', sr: '/sr/rezultati/hrana-i-nutricija' },
     priority: 0.6,
     changeFrequency: 'yearly',
-    lastModified: '2026-11-26',
+    lastModified: '2026-12-07',
   },
 };
 
@@ -209,3 +326,13 @@ export const CASE_IDS: readonly PageId[] = ['case-saas', 'case-legal', 'case-foo
 
 export const servicesFor = (locale: Locale): PageId[] =>
   SERVICE_IDS.filter((id) => pathFor(id, locale) !== null);
+
+/** Industry pages in menu order. */
+export const INDUSTRY_IDS: readonly PageId[] = [
+  'industry-legal',
+  'industry-saas',
+  'industry-food',
+  'industry-ecommerce',
+  'industry-machinery',
+  'industry-education',
+] as const;

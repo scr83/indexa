@@ -1,67 +1,42 @@
-import Link from 'next/link';
-import type { Content } from '@/content/types';
-import { requirePath, toggleTarget, type PageId } from '@/lib/routes';
+import type { Content, MenuItem } from '@/content/types';
+import { pathFor, requirePath, toggleTarget, type PageId } from '@/lib/routes';
+import NavMenu, { type ResolvedItem } from './NavMenu';
 
-/* The nav structure is unchanged from the approved design. What changed is
-   that its links are now absolute, so the same bar works on every page:
-   the section links point back at the home page's sections, Results points
-   at the real index page, and #contact resolves on-page because every
-   template ends with the contact section.
+/* Resolves every menu entry against this locale's route table before it
+   reaches the client component. A page that has no equivalent in the locale
+   (international and programmatic SEO exist in English only) drops out of the
+   menu rather than rendering as a dead link — the same rule the sibling
+   links at the foot of each page follow. */
+function resolve(items: MenuItem[], locale: 'en' | 'sr'): ResolvedItem[] {
+  return items.flatMap((it) => {
+    const href = pathFor(it.id as PageId, locale);
+    return href ? [{ id: it.id, title: it.title, blurb: it.blurb, href }] : [];
+  });
+}
 
-   The service pages are deliberately not in this bar. Five items is what
-   was designed, and a crowded nav is worth less than the in-body links from
-   the Services section and the sibling links at the foot of each service
-   page. */
 export default function Nav({ c, pageId }: { c: Content; pageId: PageId }) {
-  const isEn = c.locale === 'en';
   const home = requirePath('home', c.locale);
-  const at = (hash: string) => (pageId === 'home' ? hash : `${home}${hash}`);
   const toggle = toggleTarget(pageId, c.locale);
 
+  const links: ResolvedItem[] = c.nav.links.flatMap((l) => {
+    const href = pathFor(l.id as PageId, c.locale);
+    return href ? [{ id: l.id, title: l.label, href }] : [];
+  });
+
   return (
-    <div className="nav">
-      <div className="wrap nav-in">
-        <Link className="logo" href={home}>
-          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
-            <rect x="0" y="12" width="3.6" height="7" fill="#4E6B6C" />
-            <rect x="5.6" y="8" width="3.6" height="11" fill="#8FB6A4" />
-            <rect x="11.2" y="3.5" width="3.6" height="15.5" fill="#DDA34A" />
-            <circle cx="17.9" cy="2.1" r="2.1" fill="#DDA34A" />
-          </svg>
-          indexa
-        </Link>
-        <nav className="nav-links">
-          <Link href={at('#services')}>{c.nav.services}</Link>
-          <Link href={at('#multilingual')}>{c.nav.multilingual}</Link>
-          <Link href={at('#machine')}>{c.nav.machine}</Link>
-          <Link href={at('#work')}>{c.nav.work}</Link>
-          <Link href={requirePath('results', c.locale)}>{c.nav.results}</Link>
-        </nav>
-        <div className="nav-right">
-          <span className="lang mono">
-            {isEn ? (
-              <>
-                <span className="on">EN</span>
-                {' / '}
-                <Link href={toggle.path} hrefLang="sr">
-                  SR
-                </Link>
-              </>
-            ) : (
-              <>
-                <Link href={toggle.path} hrefLang="en">
-                  EN
-                </Link>
-                {' / '}
-                <span className="on">SR</span>
-              </>
-            )}
-          </span>
-          <a className="btn btn-oncream btn-sm" href="#contact">
-            {c.nav.cta}
-          </a>
-        </div>
-      </div>
-    </div>
+    <NavMenu
+      home={home}
+      lang={{
+        current: c.locale,
+        en: c.locale === 'en' ? home : toggle.path,
+        sr: c.locale === 'sr' ? home : toggle.path,
+      }}
+      services={{ label: c.nav.menuServices, items: resolve(c.nav.menuItems.services, c.locale) }}
+      industries={{ label: c.nav.menuIndustries, items: resolve(c.nav.menuItems.industries, c.locale) }}
+      links={links}
+      cta={{ label: c.nav.cta, href: requirePath(c.nav.ctaId as PageId, c.locale) }}
+      menuOpen={c.nav.menuOpen}
+      menuClose={c.nav.menuClose}
+    />
   );
 }

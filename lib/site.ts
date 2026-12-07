@@ -4,7 +4,7 @@ export const SITE = {
   /** No trailing slash. Override per environment if the domain changes. */
   origin: process.env.NEXT_PUBLIC_SITE_ORIGIN ?? 'https://indexaseo.dev',
   name: 'Indexa',
-  email: 'hello@indexaseo.dev',
+  email: 'sebastian@indexaseo.dev',
   reportrUrl: 'https://reportr.agency',
   linkedinUrl: 'https://www.linkedin.com/in/scr-seo/',
   githubUrl: 'https://github.com/scr83',

@@ -18,9 +18,9 @@ const FIG_HEAD: [string, string, string] = ['Metric', 'Before', 'After'];
 const saas: CasePage = {
   locale: 'en',
   meta: {
-    title: 'B2B SaaS, multi-market — search visibility rebuilt | Indexa case',
+    title: 'Multi-market SaaS: search visibility rebuilt | Indexa',
     description:
-      'Impressions 584K to 885K over matched six-month periods on a multi-market B2B SaaS site, after an hreflang cluster rebuild. Every figure exported from Google Search Console.',
+      'Impressions 584K to 885K over matched periods on a multi-market B2B SaaS site, after an hreflang cluster rebuild. Figures from Search Console.',
     ogTitle: 'B2B SaaS, multi-market — search visibility rebuilt',
     ogDescription:
       'Impressions 584K → 885K over matched six-month periods, with the hreflang cluster rebuilt.',
@@ -61,7 +61,7 @@ const saas: CasePage = {
       paras: [
         'Over matched six-month periods, impressions went from 584K to 885K and clicks from 7.79K to 9.72K. Average position improved from 18.7 to 15.2 — which is still page two on most query sets, and that is the honest reading: this moved the site from invisible to competitive, not to the top of the results.',
         'CTR fell from 1.3% to 1.1%. That is in the table above rather than left out, because the explanation matters: impressions grew 52% while clicks grew 25%, so the site is now appearing for a far wider set of queries, including broader ones at lower positions where nobody clicks. A rising CTR alongside flat impressions would be a different and smaller result.',
-        'The same engagement is the source of the AI-visibility panel on the home page: 74,202 impressions inside Google\'s AI answers between 25 May and 24 November 2026, rising from around 180 a day in the first thirty days to around 858 a day in the last thirty, with 94.7% of those appearances outside the client\'s home market across 207 countries.',
+        'The same engagement is the source of the AI-visibility panel on the home page: 84,951 impressions inside Google\'s AI answers between 18 May and 4 December 2026, rising from around 168 a day in the first thirty days to around 908 a day in the last thirty, with 94.8% of those appearances outside the client\'s home market across 210 countries.',
       ],
     },
     {
@@ -86,9 +86,9 @@ const saas: CasePage = {
 const legal: CasePage = {
   locale: 'en',
   meta: {
-    title: 'DUI defence law firm — off page two, 90% of ad spend cut | Indexa case',
+    title: 'DUI law firm: off page two, onto page one | Indexa',
     description:
-      'Average position 19.8 to 8.5 over matched six-month periods for a regulated legal practice, with Google Ads spend cut by 90% while client volume held. Figures exported from Search Console.',
+      'Average position 19.8 to 8.5 over matched periods for a regulated legal practice, with Google Ads spend cut 90% while client volume held.',
     ogTitle: 'DUI defence law firm — off page two, 90% of ad spend cut',
     ogDescription:
       'Average position 19.8 → 8.5, impressions nearly doubled, and 90% of the ad budget no longer needed.',
@@ -154,9 +154,9 @@ const legal: CasePage = {
 const food: CasePage = {
   locale: 'en',
   meta: {
-    title: 'Food & nutrition exporter — first leads from search in ten years | Indexa case',
+    title: 'Food exporter: first leads from search | Indexa',
     description:
-      'A site live for ten years with zero enquiries from search produced its first four in three months after a rebuild. Average position 13.4 to 4.7, monthly impressions 1,472 to 2,330.',
+      'A site live for ten years with zero enquiries from search produced its first four in three months after a rebuild. Average position 13.4 to 4.7.',
     ogTitle: 'Food & nutrition exporter — first leads from search in ten years',
     ogDescription:
       'Zero enquiries in ten years online, then four in three months. Average position 13.4 → 4.7.',
@@ -227,9 +227,9 @@ export const enCases = {
 export const enResultsIndex = {
   locale: 'en' as const,
   meta: {
-    title: 'SEO Case Studies — Every Number From a Stated Baseline | Indexa',
+    title: 'SEO Case Studies With a Stated Baseline | Indexa',
     description:
-      'Three engagements with figures exported from Google Search Console and matched comparison periods: a multi-market B2B SaaS rebuild, a regulated legal practice, and an exporter with no search leads in ten years.',
+      'Three engagements with figures exported from Search Console and matched periods: a multi-market SaaS rebuild, a law practice, and a food exporter.',
     ogTitle: 'SEO Case Studies — Every Number From a Stated Baseline',
     ogDescription:
       'Three engagements, exported Search Console data, matched comparison periods, limits stated.',

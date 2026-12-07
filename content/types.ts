@@ -64,6 +64,23 @@ export interface CaseStudy {
   spark: string;
 }
 
+export interface MenuItem {
+  id: string;
+  title: string;
+  blurb: string;
+}
+
+export interface FeaturedResult {
+  sector: string;
+  title: string;
+  from: string;
+  to: string;
+  label: string;
+  /** The metric that fell, published with its reason. */
+  note: string;
+  basis: string;
+}
+
 /* The AI-visibility panel reports exported Search Console data for one
    engagement. It deliberately states what it does not measure — Search
    Console sees Google's AI Overviews and AI Mode and nothing else — which
@@ -100,7 +117,18 @@ export interface Content {
   };
 
 
-  nav: { services: string; multilingual: string; machine: string; work: string; results: string; cta: string };
+  /* The header: two dropdowns, a run of plain links and one button. Every
+     target is a page id, so each locale's own route table decides the URL. */
+  nav: {
+    cta: string;
+    ctaId: string;
+    menuServices: string;
+    menuIndustries: string;
+    menuItems: { services: MenuItem[]; industries: MenuItem[] };
+    links: { id: string; label: string }[];
+    menuOpen: string;
+    menuClose: string;
+  };
 
   hero: {
     kicker: string;
@@ -112,6 +140,9 @@ export interface Content {
     ctaSecondary: string;
     metaLine: string;
     metaLineBold: string;
+    /** Second meta line under the hero: experience and certifications. */
+    credentialsBold: string;
+    credentials: string;
     panelFile: string;
     panelFileNote: string;
     panelChip: string;
@@ -173,8 +204,16 @@ export interface Content {
     cases: CaseStudy[];
     /** Link text on each case card through to its full case page. */
     caseCta: string;
+    /** A shorter published result with no case page of its own. */
+    featured: FeaturedResult;
     ai: AiPanel;
   };
+
+  /** "When SEO needs engineering" — sits between the machine and the lanes. */
+  engineering: { label: string; h2: string; intro: string; cards: { tag: string; title: string; body: string }[] };
+
+  /** "What I don't do" — sits between the tooling band and the contact band. */
+  limits: { label: string; h2: string; items: string[] };
 
   tools: {
     label: string;
@@ -187,7 +226,16 @@ export interface Content {
 
   contact: { label: string; h2: string; body: string; email: string; linkedin: string; copied: string };
 
-  footer: { left: string; regNumber: string; email: string };
+  footer: {
+    left: string;
+    regNumber: string;
+    email: string;
+    industriesLabel: string;
+    industries: { id: string; label: string }[];
+    allResults: string;
+    companyLabel: string;
+    company: { id: string; label: string }[];
+  };
 }
 
 /* ───────────────────────── subpages ─────────────────────────
@@ -245,15 +293,26 @@ export interface ServicePage {
   name: string;
   h1: string;
   sub: string;
-  lede: string;
-  ledeEmphasis: string;
+  lede?: string;
+  ledeEmphasis?: string;
   ctaPrimary: string;
+  /** Where the primary button goes: '#contact' (default) or a page id. */
+  ctaPrimaryTo?: string;
   ctaSecondary: string;
+  /** Where the secondary button goes: '#scope' (default), an anchor or a page id. */
+  ctaSecondaryTo?: string;
   panel: CodePanel;
   what: Prose;
   does: { label: string; h2: string; intro: string; tiles: Tile[] };
   deliver: Prose;
-  proof: { label: string; h2: string; intro: string; caseIds: string[] };
+  proof: {
+    label: string;
+    h2: string;
+    intro: string;
+    caseIds: string[];
+    /** Render the Search Console AI-visibility panel in place of case cards. */
+    aiPanel?: boolean;
+  };
   faq: { label: string; h2: string; items: Faq[] };
   related: { h2: string; items: RelatedItem[] };
 }
@@ -296,4 +355,62 @@ export interface ResultsIndexPage {
   lede: string;
   cardCta: string;
   note: string;
+}
+
+
+/* ───────────────────── block pages ─────────────────────
+   Industry pages and the company and editorial pages (About, Pricing,
+   Diagnosis, Field notes, the CTR note, the Glossary) share one composition:
+   a hero without a code panel, then a run of typed blocks. Content decides
+   the order, so a page that needs a table before its prose says so in data
+   rather than in a new component. */
+
+export interface BlockHead {
+  label?: string;
+  h2: string;
+  intro?: string;
+}
+
+export type Block =
+  | ({ kind: 'prose'; paras: string[] } & BlockHead)
+  | ({ kind: 'list'; items: string[] } & BlockHead)
+  | ({ kind: 'steps'; items: { t: string; b: string }[] } & BlockHead)
+  | ({ kind: 'chips'; items: string[] } & BlockHead)
+  | ({
+      kind: 'cards';
+      items: { tag: string; title: string; blurb: string; id: string }[];
+    } & BlockHead)
+  | ({ kind: 'table'; head: string[]; rows: string[][]; basis: string } & BlockHead)
+  | ({ kind: 'glossary'; items: { term: string; def: string }[] } & BlockHead)
+  | ({
+      kind: 'proof';
+      caseIds: string[];
+      /** Shown instead of case cards when there is nothing to show yet. */
+      empty?: string;
+    } & BlockHead)
+  | ({ kind: 'faq'; items: Faq[] } & BlockHead)
+  | { kind: 'related'; h2: string; items: RelatedItem[] };
+
+export interface HeroCta {
+  label: string;
+  /** A page id, or '#contact' / '#questions' for an anchor on the page. */
+  to: string;
+}
+
+export interface BlockPage {
+  locale: Locale;
+  meta: PageMetaCopy;
+  kicker: string;
+  /** Short name for breadcrumbs and the footer columns. */
+  name: string;
+  h1: string;
+  sub: string;
+  ctaPrimary?: HeroCta;
+  ctaSecondary?: HeroCta;
+  /** Breadcrumb parent, as a page id with its label in this locale. */
+  crumb?: { id: string; label: string };
+  /** Schema.org type for the page: industry pages are services, notes are
+      articles, the rest are plain web pages. */
+  schema: 'service' | 'article' | 'about' | 'page' | 'collection';
+  blocks: Block[];
 }

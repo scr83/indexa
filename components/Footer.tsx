@@ -1,4 +1,6 @@
+import Link from 'next/link';
 import type { Content } from '@/content/types';
+import { pathFor, requirePath, type PageId } from '@/lib/routes';
 import { SITE } from '@/lib/site';
 import EmailLink from './EmailLink';
 
@@ -23,8 +25,41 @@ function GitHubMark() {
 }
 
 export default function Footer({ c }: { c: Content }) {
+  const live = (items: { id: string; label: string }[]) =>
+    items.flatMap((it) => {
+      const href = pathFor(it.id as PageId, c.locale);
+      return href ? [{ ...it, href }] : [];
+    });
+  const industries = live(c.footer.industries);
+  const company = live(c.footer.company);
+
   return (
     <footer>
+      <div className="wrap foot-cols">
+        <div>
+          <p className="h mono">{c.footer.industriesLabel}</p>
+          <ul>
+            {industries.map((it) => (
+              <li key={it.id}>
+                <Link href={it.href}>{it.label}</Link>
+              </li>
+            ))}
+            <li>
+              <Link href={requirePath('results', c.locale)}>{c.footer.allResults}</Link>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p className="h mono">{c.footer.companyLabel}</p>
+          <ul>
+            {company.map((it) => (
+              <li key={it.id}>
+                <Link href={it.href}>{it.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
       <div className="wrap foot">
         <span>
           {c.footer.left}

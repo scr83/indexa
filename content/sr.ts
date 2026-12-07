@@ -22,12 +22,37 @@ export const sr: Content = {
 
 
   nav: {
-    services: 'Usluge',
-    multilingual: 'Višejezični SEO',
-    machine: 'Automatizacija',
-    work: 'Saradnja',
-    results: 'Rezultati',
-    cta: 'Kontakt',
+    cta: 'Besplatna dijagnostika',
+    ctaId: 'diagnosis',
+    menuServices: 'Usluge',
+    menuIndustries: 'Industrije',
+    menuItems: {
+      services: [
+        { id: 'audit-seo', title: 'SEO audit', blurb: 'Dijagnoza koja određuje šta se popravlja prvo.' },
+        { id: 'technical-seo', title: 'Tehnički SEO', blurb: 'Obilazak sajta, indeksiranje, canonical oznake i Core Web Vitals.' },
+        { id: 'local-seo', title: 'Lokalni SEO', blurb: 'Google Business Profile i stranice po gradovima.' },
+        { id: 'international-seo', title: 'Međunarodni SEO', blurb: 'hreflang, namera po tržištu i migracije.' },
+        { id: 'ai-visibility', title: 'AI vidljivost', blurb: 'Šta Google i asistenti čitaju pre nego što vas citiraju.' },
+        { id: 'programmatic-seo', title: 'Programatski SEO', blurb: 'Stranice iz vaših podataka, samo tamo gde postoji potražnja.' },
+        { id: 'seo-consulting', title: 'SEO konsultant', blurb: 'Plan i pregled za timove koji sami sprovode izmene.' },
+      ],
+      industries: [
+        { id: 'industry-legal', title: 'Advokatske kancelarije', blurb: 'Jedna stranica po oblasti prakse, u regulisanoj delatnosti.' },
+        { id: 'industry-saas', title: 'B2B SaaS', blurb: 'Više tržišta, hreflang i AI vidljivost.' },
+        { id: 'industry-food', title: 'Hrana i nutricionizam', blurb: 'Izvoznici koji traže kupce u inostranstvu.' },
+        { id: 'industry-ecommerce', title: 'E-trgovina', blurb: 'Filteri, varijante i budžet obilaska.' },
+        { id: 'industry-machinery', title: 'Industrijske mašine', blurb: 'Tehnički listovi i kupci koji sporo odlučuju.' },
+        { id: 'industry-education', title: 'Obrazovne ustanove', blurb: 'Programi, upisi i vrhunci potražnje.' },
+      ],
+    },
+    links: [
+      { id: 'results', label: 'Rezultati' },
+      { id: 'field-notes', label: 'Beleške sa terena' },
+      { id: 'about', label: 'O meni' },
+      { id: 'pricing', label: 'Koliko košta' },
+    ],
+    menuOpen: 'Meni',
+    menuClose: 'Zatvori',
   },
 
   hero: {
@@ -41,6 +66,8 @@ export const sr: Content = {
     ctaSecondary: 'Šta je uključeno',
     metaLineBold: 'Beograd',
     metaLine: ' · radimo za Evropu i Latinsku Ameriku',
+    credentialsBold: '6 godina',
+    credentials: ' iskustva · SEMrush i HubSpot sertifikati (on-page i tehnički SEO) · Google sertifikat za Google Ads',
     panelFile: 'app/layout.tsx',
     panelFileNote: ' — hreflang cluster',
     panelChip: '8 tržišta',
@@ -221,6 +248,30 @@ export const sr: Content = {
     ],
   },
 
+  engineering: {
+    label: 'Inženjering',
+    h2: 'Kada SEO traži inženjering.',
+    intro:
+      'Web razvoj, softver i automatizacija: radim i to, za potrebe SEO-a. Sve što napravim meri se prema istoj početnoj vrednosti kao i ostatak posla.',
+    cards: [
+      {
+        tag: 'Izmene na sajtu',
+        title: 'Web razvoj',
+        body: 'Ako ispravka živi u kodu sajta, ja je napišem i ostavim spremnu za pregled, ili je primenim na vašoj platformi.',
+      },
+      {
+        tag: 'Praćenje i skripte',
+        title: 'Automatizacija',
+        body: 'Zakazani obilasci, provere regresija, skripte za migraciju i masovne izmene, da ponavljajući posao ne zavisi ni od čijeg pamćenja.',
+      },
+      {
+        tag: 'Alati po meri',
+        title: 'Softver',
+        body: 'Izveštaji i analize napravljeni oko pitanja koja su važna u vašem slučaju, umesto onoga što alat izveze.',
+      },
+    ],
+  },
+
   work: {
     label: 'Kako sarađujemo',
     h2: 'Tri načina da počnemo. Prvim kreće većina.',
@@ -313,19 +364,28 @@ export const sr: Content = {
       },
     ],
     caseCta: 'Pročitajte ceo slučaj',
+    featured: {
+      sector: 'Prodavac dodataka za tešku mehanizaciju · Čile',
+      title: 'Prosečna pozicija uz potpuno isključene Google oglase i očuvanu prodaju',
+      from: '10,8',
+      to: '5,9',
+      label: 'Prosečna pozicija, uz potpuno isključene oglase i očuvanu prodaju.',
+      note: 'Klikovi \u221214% u istom periodu: saobraćaj je opao i postao kvalifikovaniji, a budžet za oglase je ukinut.',
+      basis: '6 meseci naspram prethodnih 6 · Search Console',
+    },
     ai: {
       sourceBold: 'Google Search Console',
       source: ' \u2014 funkcije generativne veštačke inteligencije',
       beta: 'BETA',
       who: 'ista saradnja kao slučaj 01 · klijent anonimizovan',
       stats: [
-        { big: '74.202', unit: 'impresije unutar Google AI odgovora, 25. maj \u2013 24. nov 2026.' },
-        { big: '180 \u2192 858', unit: 'dnevno, prvih trideset dana naspram poslednjih trideset' },
-        { big: '94,7%', unit: 'tih pojavljivanja izvan domaćeg tržišta klijenta, u 207 zemalja' },
+        { big: '84.951', unit: 'impresije unutar Google AI odgovora, 18. maj \u2013 4. dec 2026.' },
+        { big: '168 \u2192 908', unit: 'dnevno, prvih trideset dana naspram poslednjih trideset' },
+        { big: '94,8%', unit: 'tih pojavljivanja izvan domaćeg tržišta klijenta, u 210 zemalja' },
       ],
       chartLabel:
-        'Dnevne impresije u Google funkcijama generativne veštačke inteligencije kroz 184 dana: oko 180 dnevno tokom leta, uz rast od kraja septembra do oko 858 dnevno krajem novembra.',
-      axis: ['25. maj', 'kraj septembra \u2014 prelom', '24. nov 2026.'],
+        'Dnevne impresije u Google funkcijama generativne veštačke inteligencije kroz 201 dan: oko 168 dnevno tokom prvog meseca, uz rast od kraja septembra do oko 908 dnevno krajem novembra i početkom decembra.',
+      axis: ['18. maj', 'kraj septembra \u2014 prelom', '4. dec 2026.'],
       foot: 'Search Console prikazuje pojavljivanja samo u Google AI pregledima i AI režimu \u2014 ne govori ništa o ChatGPT-u ili Perplexity-ju, pa ni ovaj grafik. Svaka tačka iznad je jedan dan izvezenih podataka iz Search Console-a, ne procena.',
     },
   },
@@ -356,12 +416,24 @@ export const sr: Content = {
     ],
   },
 
+  limits: {
+    label: 'Granice',
+    h2: 'Šta ne radim.',
+    items: [
+      'Ne garantujem pozicije. Niko ne može.',
+      'Ne obećavam rokove kraće od jednog ciklusa obilaska: promene u indeksiranju traju nedeljama, a promene pozicija kvartalima.',
+      'Ne objavljujem rezultat bez njegove početne vrednosti, niti krijem metrike koje su pale.',
+      'Ako usluga ne odgovara vašem slučaju (programatski SEO bez potražnje iza njega, na primer), kažem vam to umesto da vam je prodam.',
+      'Radim sa malo klijenata istovremeno, da bih posao radio sâm: u pravilu ne preuzimam više od šest odjednom.',
+    ],
+  },
+
   contact: {
     label: 'Kontakt',
     h2: 'Pošaljite mi sajt i problem.',
     body:
       'Dobićete iskrenu procenu da li je u pitanju tehnički problem, problem sadržaja, problem konkurencije ili problem koji ne vredi rešavati. Ako je ovo poslednje, reći ću vam — taj odgovor vas ne košta ništa i obojici štedi jednu ponudu.',
-    email: 'hello@indexaseo.dev',
+    email: 'sebastian@indexaseo.dev',
     linkedin: 'LinkedIn',
     copied: 'Adresa kopirana',
   },
@@ -369,6 +441,24 @@ export const sr: Content = {
   footer: {
     left: 'Indexa · Beograd, RS · ',
     regNumber: 'Matični broj 68602106',
-    email: 'hello@indexaseo.dev',
+    email: 'sebastian@indexaseo.dev',
+    industriesLabel: 'Industrije',
+    industries: [
+      { id: 'case-saas', label: 'B2B SaaS' },
+      { id: 'case-legal', label: 'Advokatske kancelarije' },
+      { id: 'case-food', label: 'Hrana i nutricionizam' },
+      { id: 'industry-ecommerce', label: 'E-trgovina' },
+      { id: 'industry-machinery', label: 'Industrijske mašine' },
+      { id: 'industry-education', label: 'Obrazovne ustanove' },
+    ],
+    allResults: 'Svi rezultati',
+    companyLabel: 'Indexa',
+    company: [
+      { id: 'about', label: 'O meni' },
+      { id: 'pricing', label: 'Koliko košta' },
+      { id: 'field-notes', label: 'Beleške sa terena' },
+      { id: 'glossary', label: 'SEO rečnik' },
+      { id: 'diagnosis', label: 'Besplatna dijagnostika' },
+    ],
   },
 };

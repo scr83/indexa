@@ -1,4 +1,5 @@
 import type { ServicePage } from '../types';
+import { srMoreServices } from './sr-more-services';
 
 /* Serbian service pages.
 
@@ -336,4 +337,5 @@ export const srServices = {
   'technical-seo': tehnickiSeo,
   'seo-consulting': seoKonsultant,
   'seo-agencija-beograd': seoAgencijaBeograd,
+  ...srMoreServices,
 } as const;
