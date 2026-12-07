@@ -1,0 +1,19 @@
+import type { Metadata } from 'next';
+import { sr } from '@/content/sr';
+import { getPost } from '@/content/blog';
+import { buildMetadata } from '@/lib/meta';
+import PostView from '@/components/PostView';
+
+const PAGE_ID = 'post-migration' as const;
+const post = getPost(PAGE_ID)!;
+const copy = post.copy.sr!;
+
+export const metadata: Metadata = buildMetadata(PAGE_ID, 'sr', {
+  title: copy.metaTitle,
+  description: copy.description,
+  ogTitle: copy.title,
+});
+
+export default function Page() {
+  return <PostView pageId={PAGE_ID} c={sr} post={post} />;
+}

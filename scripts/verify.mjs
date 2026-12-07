@@ -57,6 +57,10 @@ const ROUTES = [
   ['/field-notes', 'en'],
   ['/field-notes/when-ctr-falls', 'en'],
   ['/glossary', 'en'],
+  ['/blog', 'en'],
+  ['/blog/site-migration-301-redirect-checklist', 'en'],
+  ['/blog/hreflang-spanish-es-es-cl-es-mx', 'en'],
+  ['/blog/technical-seo-checklist', 'en'],
   ['/sr', 'sr-Latn'],
   ['/sr/tehnicki-seo', 'sr-Latn'],
   ['/sr/seo-konsultant', 'sr-Latn'],
@@ -80,10 +84,13 @@ const ROUTES = [
   ['/sr/beleske', 'sr-Latn'],
   ['/sr/beleske/kada-ctr-pada', 'sr-Latn'],
   ['/sr/recnik', 'sr-Latn'],
+  ['/sr/blog', 'sr-Latn'],
+  ['/sr/blog/migracija-sajta-301-redirekcije', 'sr-Latn'],
+  ['/sr/blog/tehnicki-seo-kontrolna-lista', 'sr-Latn'],
 ];
 
 // pages that must have NO hreflang alternates (single-locale)
-const SINGLE = new Set(['/international-seo', '/programmatic-seo']);
+const SINGLE = new Set(['/international-seo', '/programmatic-seo', '/blog/hreflang-spanish-es-es-cl-es-mx']);
 
 const fail = [];
 const note = (ok, msg) => { if (!ok) fail.push(msg); };
@@ -155,6 +162,12 @@ const note = (ok, msg) => { if (!ok) fail.push(msg); };
     const bare = mailtos.filter((m) => !m.wrapped || !m.hasStatus);
     note(bare.length === 0, `${route}: ${bare.length} mailto link(s) with no clipboard fallback`);
 
+    // Blog posts are articles, not services: they carry BlogPosting.
+    if (route.includes('/blog/')) {
+      const bg = JSON.parse((await page.$$eval('script[type="application/ld+json"]', (ss) => ss.map((s) => s.textContent)))[0]);
+      note(bg['@graph'].some((n) => n['@type'] === 'BlogPosting'), `${route}: no BlogPosting in graph`);
+    }
+
     // JSON-LD
     const blocks = await page.$$eval('script[type="application/ld+json"]', (ss) => ss.map((s) => s.textContent));
     note(blocks.length === 1, `${route}: expected 1 JSON-LD block, got ${blocks.length}`);
@@ -164,7 +177,7 @@ const note = (ok, msg) => { if (!ok) fail.push(msg); };
         `${route}: @graph too small (${g['@graph'] && g['@graph'].length})`);
       const types = g['@graph'].map((n) => n['@type']);
       if (route.includes('seo') && !route.startsWith('/results') && route !== '/' && route !== '/sr'
-          && !route.includes('rezultati')) {
+          && !route.includes('rezultati') && !route.includes('/blog')) {
         note(types.includes('FAQPage'), `${route}: no FAQPage in graph (${types})`);
         note(types.includes('Service'), `${route}: no Service in graph (${types})`);
         note(types.includes('BreadcrumbList'), `${route}: no BreadcrumbList in graph (${types})`);

@@ -559,3 +559,21 @@
 
 /* SVG <text> sets font-family by attribute; map it onto the loaded face */
 svg text{font-family:var(--font-mono),"IBM Plex Mono",ui-monospace,monospace}
+
+/* Blog. Article bodies are authored HTML inside .post; this is the only place
+   their elements are styled, so it stays scoped to that class. */
+.post-meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:12px;letter-spacing:.04em;color:var(--ink-3);margin-bottom:34px}
+.post{max-width:74ch}
+.post p,.post li{font-size:17px;line-height:1.7;color:var(--ink-2,var(--ink))}
+.post p{margin:0 0 1.15em}
+.post h2{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.03em;line-height:1.2;margin:2.1em 0 .7em;scroll-margin-top:90px}
+.post ul,.post ol{margin:0 0 1.3em;padding-left:1.3em}
+.post li{margin-bottom:.55em}
+.post a{color:var(--amber-deep);text-decoration:underline;text-underline-offset:3px}
+.post code{font-family:var(--mono,ui-monospace,monospace);font-size:.88em;background:rgba(0,0,0,.06);padding:.1em .35em;border-radius:3px}
+.post pre{overflow-x:auto;background:#0f2a2c;color:#e8efe9;padding:18px 20px;border-radius:4px;margin:0 0 1.4em;font-size:13.5px;line-height:1.6}
+.post pre code{background:none;padding:0;color:inherit;font-size:inherit}
+.post table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;margin:0 0 1.6em;font-size:14.5px}
+.post th,.post td{border:1px solid var(--rule-l);padding:10px 12px;text-align:left;vertical-align:top}
+.post th{background:#FBFAF6;font-weight:600}
+.post-tags{margin-top:34px}

@@ -47,6 +47,7 @@ export const en: Content = {
     },
     links: [
       { id: 'results', label: 'Case studies' },
+      { id: 'blog', label: 'Blog' },
       { id: 'field-notes', label: 'Field notes' },
       { id: 'about', label: 'About me' },
       { id: 'pricing', label: 'What it costs' },
@@ -451,6 +452,7 @@ export const en: Content = {
     company: [
       { id: 'about', label: 'About me' },
       { id: 'pricing', label: 'What it costs' },
+      { id: 'blog', label: 'Blog' },
       { id: 'field-notes', label: 'Field notes' },
       { id: 'glossary', label: 'SEO glossary' },
       { id: 'diagnosis', label: 'Free diagnosis' },

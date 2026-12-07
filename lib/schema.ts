@@ -1,4 +1,5 @@
 import type { BlockPage, CasePage, Content, ServicePage } from '@/content/types';
+import { BLOG_UI, postsFor, type Post, type PostCopy } from '@/content/blog';
 import { SITE, url } from './site';
 import { requirePath, type Locale, type PageId } from './routes';
 
@@ -356,6 +357,64 @@ export function buildBlockGraph(c: Content, p: BlockPage, pageId: PageId) {
           ]
         : []),
       breadcrumb(c.locale, crumbs),
+    ],
+  };
+}
+
+
+export function buildPostGraph(c: Content, post: Post, copy: PostCopy, pageId: PageId) {
+  const pageUrl = url(requirePath(pageId, c.locale));
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        '@id': `${pageUrl}#article`,
+        headline: copy.title,
+        description: copy.description,
+        inLanguage: c.htmlLang,
+        datePublished: post.published,
+        dateModified: post.updated,
+        keywords: copy.tags.join(', '),
+        mainEntityOfPage: pageUrl,
+        url: pageUrl,
+        author: { '@id': PERSON_ID },
+        publisher: orgRef,
+      },
+      breadcrumb(c.locale, [
+        { name: SITE.name, id: 'home' as PageId },
+        { name: BLOG_UI[c.locale].name, id: 'blog' as PageId },
+        { name: copy.title, id: pageId },
+      ]),
+    ],
+  };
+}
+
+export function buildBlogIndexGraph(c: Content) {
+  const pageUrl = url(requirePath('blog', c.locale));
+  const ui = BLOG_UI[c.locale];
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Blog',
+        '@id': `${pageUrl}#blog`,
+        url: pageUrl,
+        name: ui.meta.title,
+        description: ui.meta.description,
+        inLanguage: c.htmlLang,
+        publisher: orgRef,
+        blogPost: postsFor(c.locale).map((p) => ({
+          '@type': 'BlogPosting',
+          headline: p.copy[c.locale]!.title,
+          url: url(requirePath(p.id, c.locale)),
+          datePublished: p.published,
+        })),
+      },
+      breadcrumb(c.locale, [
+        { name: SITE.name, id: 'home' as PageId },
+        { name: ui.name, id: 'blog' as PageId },
+      ]),
     ],
   };
 }

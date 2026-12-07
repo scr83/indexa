@@ -1,3 +1,4 @@
+import { BLOG_UI, postsFor } from '@/content/blog';
 import { SITE, url } from '@/lib/site';
 import { allRoutes, requirePath, type Locale, type PageId } from '@/lib/routes';
 import { en } from '@/content/en';
@@ -27,6 +28,9 @@ function describe(id: PageId, locale: Locale): string | null {
   const c = locale === 'en' ? en : sr;
   if (id === 'home') return c.meta.description;
   if (id === 'results') return locale === 'en' ? enResultsDesc : srResultsDesc;
+  if (id === 'blog') return BLOG_UI[locale].meta.description;
+  const post = postsFor(locale).find((p) => p.id === id);
+  if (post) return post.copy[locale]!.description;
   return svc[id]?.meta.description ?? blk[id]?.meta.description ?? cas[id]?.meta.description ?? null;
 }
 

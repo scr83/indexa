@@ -47,6 +47,7 @@ export const sr: Content = {
     },
     links: [
       { id: 'results', label: 'Rezultati' },
+      { id: 'blog', label: 'Blog' },
       { id: 'field-notes', label: 'Beleške sa terena' },
       { id: 'about', label: 'O meni' },
       { id: 'pricing', label: 'Koliko košta' },
@@ -456,6 +457,7 @@ export const sr: Content = {
     company: [
       { id: 'about', label: 'O meni' },
       { id: 'pricing', label: 'Koliko košta' },
+      { id: 'blog', label: 'Blog' },
       { id: 'field-notes', label: 'Beleške sa terena' },
       { id: 'glossary', label: 'SEO rečnik' },
       { id: 'diagnosis', label: 'Besplatna dijagnostika' },

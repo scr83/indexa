@@ -47,6 +47,10 @@ export type PageId =
   | 'field-notes'
   | 'note-ctr'
   | 'glossary'
+  | 'blog'
+  | 'post-migration'
+  | 'post-hreflang'
+  | 'post-checklist'
   // case studies
   | 'results'
   | 'case-saas'
@@ -207,6 +211,35 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { en: '/glossary', sr: '/sr/recnik' },
     priority: 0.5,
     changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+
+  blog: {
+    path: { en: '/blog', sr: '/sr/blog' },
+    priority: 0.7,
+    changeFrequency: 'monthly',
+    lastModified: '2026-12-07',
+  },
+  'post-migration': {
+    path: {
+      en: '/blog/site-migration-301-redirect-checklist',
+      sr: '/sr/blog/migracija-sajta-301-redirekcije',
+    },
+    priority: 0.6,
+    changeFrequency: 'yearly',
+    lastModified: '2026-12-07',
+  },
+  'post-hreflang': {
+    // English only, like international-seo: no Serbian demand for it.
+    path: { en: '/blog/hreflang-spanish-es-es-cl-es-mx' },
+    priority: 0.6,
+    changeFrequency: 'yearly',
+    lastModified: '2026-12-07',
+  },
+  'post-checklist': {
+    path: { en: '/blog/technical-seo-checklist', sr: '/sr/blog/tehnicki-seo-kontrolna-lista' },
+    priority: 0.6,
+    changeFrequency: 'yearly',
     lastModified: '2026-12-07',
   },
 
