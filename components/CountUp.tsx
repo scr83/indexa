@@ -22,7 +22,7 @@ function render(template: string, value: number): string {
 const easeOutCubic = (t: number) => 1 - Math.pow(1 - t, 3);
 
 interface Props {
-  /** the stated baseline — the count starts here, not at zero */
+  /** the stated baseline, the count starts here, not at zero */
   from: string;
   /** the result */
   to: string;

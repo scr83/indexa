@@ -10,11 +10,11 @@ import { srBlocks } from '@/content/pages/sr-blocks';
 import { enCases } from '@/content/pages/en-cases';
 import { srCases } from '@/content/pages/sr-cases';
 
-/* llms.txt — a plain-text map of the site for assistants that read one.
+/* llms.txt, a plain-text map of the site for assistants that read one.
 
    Generated from the same route table as the sitemap, so it cannot drift
    out of date the way a hand-written one does. It states what each page is
-   and, where figures are involved, where the figures came from — the
+   and, where figures are involved, where the figures came from, the
    provenance is the part worth passing on, because a model summarising a
    case study without it will present the number as a claim rather than as
    exported Search Console data. */

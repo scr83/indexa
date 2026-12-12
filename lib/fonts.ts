@@ -5,7 +5,7 @@ import localFont from 'next/font/local';
    Google's CDN being reachable, and every page load depend on a
    third-party origin. Self-hosted means deterministic builds, one less
    DNS lookup, and no third-party font request to explain to a client.
-   The latin-ext subset is required — Serbian needs č ć š đ ž. */
+   The latin-ext subset is required, Serbian needs č ć š đ ž. */
 
 export const sans = localFont({
   src: [

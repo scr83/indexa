@@ -1,15 +1,15 @@
 /* One place that turns a page id plus its copy into Next metadata.
 
    Every page on the site goes through this, so canonical, hreflang and
-   OpenGraph can never drift apart or be forgotten on a new route — the
+   OpenGraph can never drift apart or be forgotten on a new route, the
    failure that is invisible locally and expensive in production. */
 
 import type { Metadata } from 'next';
 import { SITE, url } from './site';
 import { alternatesFor, canonicalFor, pathFor, type Locale, type PageId } from './routes';
 
-/* OpenGraph wants language_TERRITORY. The site's copy is British English —
-   "localisation", "defence", "prioritised" — so en_GB is the honest value;
+/* OpenGraph wants language_TERRITORY. The site's copy is British English,
+   "localisation", "defence", "prioritised", so en_GB is the honest value;
    `en` alone is not a valid og:locale. */
 const OG_LOCALE: Record<Locale, string> = { en: 'en_GB', sr: 'sr_RS' };
 

@@ -417,8 +417,8 @@ const programmaticSeo: ServicePage = {
 
      The obvious filler was our own product: Reportr runs several generated
      sets. Six months of Search Console says 33 generated URLs took 174,968
-     impressions and 4 clicks, with the largest set — fifteen white-label
-     pages — on 95,965 impressions, zero clicks and an average position of
+     impressions and 4 clicks, with the largest set, fifteen white-label
+     pages, on 95,965 impressions, zero clicks and an average position of
      55.6. That is the failure mode this page describes, not evidence for
      the service, and dressing it up as proof is the exact move the rest of
      the site exists to argue against. The page stands on the go/no-go

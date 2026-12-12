@@ -7,7 +7,7 @@ const AMBER = '#DDA34A';
 const SAGE = '#8FB6A4';
 
 /* The case card, shared by the home page's Results section, the service
-   pages' proof band and the results index — one component so a correction
+   pages' proof band and the results index, one component so a correction
    to a figure's presentation lands everywhere at once. */
 export default function CaseCards({
   cases,

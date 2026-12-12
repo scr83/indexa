@@ -9,7 +9,7 @@ export const SITE = {
   linkedinUrl: 'https://www.linkedin.com/in/scr-seo/',
   githubUrl: 'https://github.com/scr83',
   registrationNumber: '68602106',
-  /* Google Search Console site verification. This is the token's value only —
+  /* Google Search Console site verification. This is the token's value only,
      the "google-site-verification=" prefix belongs to the DNS TXT form of the
      same check, not to the meta tag. */
   googleSiteVerification: 'eJlWI93qBEmhutJu2qRKMWOVItJkzufqBl-oWlIiZ1E',

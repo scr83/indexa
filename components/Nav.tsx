@@ -5,7 +5,7 @@ import NavMenu, { type ResolvedItem } from './NavMenu';
 /* Resolves every menu entry against this locale's route table before it
    reaches the client component. A page that has no equivalent in the locale
    (international and programmatic SEO exist in English only) drops out of the
-   menu rather than rendering as a dead link — the same rule the sibling
+   menu rather than rendering as a dead link, the same rule the sibling
    links at the foot of each page follow. */
 function resolve(items: MenuItem[], locale: 'en' | 'sr'): ResolvedItem[] {
   return items.flatMap((it) => {

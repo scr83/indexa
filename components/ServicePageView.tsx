@@ -12,8 +12,8 @@ import Contact from './Contact';
 import Footer from './Footer';
 
 /* One composition for every service page in either locale. The page is
-   assembled from the home page's own vocabulary — petrol hero with a code
-   panel, a labelled prose band, the tile grid, the case cards — so a new
+   assembled from the home page's own vocabulary, petrol hero with a code
+   panel, a labelled prose band, the tile grid, the case cards, so a new
    service page needs copy rather than design. */
 export default function ServicePageView({
   pageId,

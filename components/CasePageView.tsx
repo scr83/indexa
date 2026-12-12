@@ -18,7 +18,7 @@ const SAGE = '#8FB6A4';
 /* A case page carries more than the home card can: the full figure table,
    including the metrics that went the wrong way, and a section on what the
    case does not prove. That section is the reason these pages are worth
-   having beyond the extra URLs — there is no room for it on a card. */
+   having beyond the extra URLs, there is no room for it on a card. */
 export default function CasePageView({
   pageId,
   c,
@@ -29,7 +29,7 @@ export default function CasePageView({
   p: CasePage;
 }) {
   const others = c.results.cases.filter((cs) => cs.id !== pageId);
-  // Drop any service that does not exist in this locale — the Serbian side
+  // Drop any service that does not exist in this locale, the Serbian side
   // has three service pages, not four, and the case content is locale-agnostic.
   const serviceItems = p.services.ids.filter((id) => pathFor(id as PageId, c.locale) !== null);
 

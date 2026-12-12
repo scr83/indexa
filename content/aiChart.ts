@@ -1,7 +1,7 @@
 /* The 201-point daily series behind the AI-visibility chart.
 
    This is exported Google Search Console data, one point per day from
-   18 May to 4 Dec 2026, not a drawn curve — which is the whole claim the
+   18 May to 4 Dec 2026, not a drawn curve, which is the whole claim the
    panel makes. It lives outside the locale files because it is data rather
    than copy, and it must be byte-identical in both. */
 

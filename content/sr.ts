@@ -1,7 +1,7 @@
 import type { Content } from './types';
 
 /* All Serbian copy lives here.
-   PENDING: native-speaker review — see indexa-sr-copy-za-pregled.md.
+   PENDING: native-speaker review, see indexa-sr-copy-za-pregled.md.
    Apply the reviewer's edits in this file only; nothing else needs touching. */
 
 export const sr: Content = {

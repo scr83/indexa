@@ -3,8 +3,8 @@ import { SITE, url } from '@/lib/site';
 import { allRoutes, alternatesFor } from '@/lib/routes';
 
 /* Derived entirely from lib/routes.ts, so a new page appears here the moment
-   it is declared there. Each entry repeats its hreflang pairs — the
-   belt-and-braces version Google recommends for small multilingual sites —
+   it is declared there. Each entry repeats its hreflang pairs, the
+   belt-and-braces version Google recommends for small multilingual sites,
    and a single-locale page correctly carries none. */
 export default function sitemap(): MetadataRoute.Sitemap {
   return allRoutes().map(({ id, path, def }) => {

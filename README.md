@@ -1,6 +1,6 @@
 # indexaseo.dev
 
-Source for the Indexa site — a technical and multilingual SEO consultancy in
+Source for the Indexa site, a technical and multilingual SEO consultancy in
 Belgrade. English at `/`, Serbian at `/sr`. Next.js 15 App Router, seventeen
 routes, all statically prerendered, deployed on Vercel.
 
@@ -38,14 +38,14 @@ shared shape, so a missing Serbian string is a type error rather than English
 leaking onto the Serbian page.
 
 **Fonts are committed and self-hosted**, not loaded from Google. Each weight is
-the `latin` and `latin-ext` subsets merged into one file — around 424 glyphs and
+the `latin` and `latin-ext` subsets merged into one file, around 424 glyphs and
 20KB for mono. See the font bug below for why that merge matters.
 
 **Hand-written CSS, no framework.** `app/globals.css` is design tokens first,
 then components in page order.
 
 **Two animations, both vanilla.** `Scramble` measures every character, freezes
-each to its final width, then animates — so the headline never reflows. `CountUp`
+each to its final width, then animates, so the headline never reflows. `CountUp`
 counts from the stated baseline to the result rather than from zero, because the
 delta is the argument the section is making. Both respect
 `prefers-reduced-motion` by rendering the final state and doing nothing.
@@ -57,7 +57,7 @@ diagnosis is the interesting part, not the fix.
 
 **The fonts contained no basic Latin at all.** All seven woff2 files held about
 203 glyphs and not one of `A–Z`, `a–z` or `0–9`. They were the `latin-ext`
-subset, which carries only accented characters — č, ć, š, đ, ž — on the
+subset, which carries only accented characters (č, ć, š, đ, ž) on the
 assumption that "latin-ext is the one Serbian needs". It is the one Serbian
 needs *in addition to* `latin`. So the whole site rendered in the browser's
 fallback face while still downloading seven font files per page load to supply
@@ -65,7 +65,7 @@ diacritics alone. Caught by checking glyph coverage directly rather than by
 looking at the page, because the fallback looked plausible.
 
 **The canonical pointed at a redirect.** The apex 308-redirected to `www` while
-every canonical, hreflang and JSON-LD `@id` named the apex — so Google would
+every canonical, hreflang and JSON-LD `@id` named the apex, so Google would
 have followed a canonical into a redirect that came back. Which is the exact
 defect the hero's code panel on `/technical-seo` illustrates.
 
@@ -75,7 +75,7 @@ data. Replacing the placeholder figures with real client data removed the
 wrapper, and with it the animation's only hook. Nothing errored; it just stopped.
 
 **Serbian had horizontal scroll on a phone.** Grid items default to
-`min-width: auto`, so the Serbian run-log lines — longer than the English ones —
+`min-width: auto`, so the Serbian run-log lines, longer than the English ones,
 set a 419px floor inside a 375px viewport. The per-element `overflow` rules
 could not take effect until the track was allowed to shrink.
 
@@ -87,7 +87,7 @@ npm run verify          # needs playwright + chromium available
 ```
 
 `scripts/verify.mjs` drives a real browser across all seventeen routes. Playwright
-is intentionally not a dependency, so Vercel builds don't pull browser binaries —
+is intentionally not a dependency, so Vercel builds don't pull browser binaries:
 install it yourself with `npx playwright install chromium`.
 
 It checks `<html lang>`, canonical, the hreflang trio (and its deliberate absence
@@ -113,7 +113,7 @@ survive its own standard.
 | DUI defence law firm | GSC, 6 months vs previous 6 | Position 19.8 → 8.5; impressions 9.23K → 17.9K; ad spend −90% (client-reported) |
 | Food & nutrition export | Leads: first 3 months against 10 years prior. GSC windows unequal (5 vs 10 months), so impressions are published **per month**, never as totals | 0 → 4 leads; position 13.4 → 4.7; impressions 1,472 → 2,330 per month |
 
-**CTR fell in all three** — 1.3→1.1%, 3.3→2.0%, 4.9→3.6% — and is published on
+**CTR fell in all three** (1.3→1.1%, 3.3→2.0%, 4.9→3.6%) and is published on
 each case page with the reason, rather than omitted: impressions grew faster than
 clicks because the sites began appearing for far wider query sets, including
 broad and informational queries that attract impressions and not clicks. A case
@@ -124,8 +124,8 @@ switched off entirely with sales held and position went 10.8 → 5.9, because
 clicks fell 14% in the matched comparison. It is a conversation, not a card.
 
 The AI-visibility panel is 184 days of exported Search Console data for the
-same engagement as case 01. It states what Search Console does not cover —
-AI Overviews and AI Mode only, nothing about ChatGPT or Perplexity — because
+same engagement as case 01. It states what Search Console does not cover:
+AI Overviews and AI Mode only, nothing about ChatGPT or Perplexity, because
 that limit is what makes the rest of it worth reading.
 
 ## Structure
@@ -151,7 +151,7 @@ scripts/verify.mjs      the browser suite
 ## Deploying
 
 Push to `main`; Vercel builds and promotes to production. Other branches get a
-preview URL — use one for Serbian copy review before it goes live.
+preview URL; use one for Serbian copy review before it goes live.
 
 `NEXT_PUBLIC_SITE_ORIGIN` defaults to `https://indexaseo.dev` in `lib/site.ts`,
 so it is only needed if the domain changes.

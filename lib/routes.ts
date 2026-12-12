@@ -3,7 +3,7 @@
 
    Canonical URLs, hreflang alternates, the sitemap and the language toggle
    are all derived from this table rather than written out per route. Adding
-   page nine must not require editing the eight before it — that is the whole
+   page nine must not require editing the eight before it, that is the whole
    reason this file exists.
 
    Asymmetry is deliberate and valid. A page that exists in only one locale
@@ -61,15 +61,15 @@ type ChangeFrequency = 'monthly' | 'yearly';
 
 interface RouteDef {
   /** Absolute path per locale. A missing locale means the page does not
-      exist there — not that it falls back to another language. */
+      exist there, not that it falls back to another language. */
   readonly path: Partial<Record<Locale, string>>;
   readonly priority: number;
   readonly changeFrequency: ChangeFrequency;
   /**
    * Date this page's content last actually changed, ISO yyyy-mm-dd.
    *
-   * Maintained by hand on purpose. The obvious alternative — `new Date()` in
-   * the sitemap — makes all seventeen pages claim they changed at the instant
+   * Maintained by hand on purpose. The obvious alternative, `new Date()` in
+   * the sitemap, makes all seventeen pages claim they changed at the instant
    * of every deploy, which tells a crawler the whole site moved when a
    * typo was fixed on one page. Bump the line you edited; leave the rest.
    */
@@ -274,7 +274,7 @@ export function pathFor(id: PageId, locale: Locale): string | null {
   return ROUTES[id].path[locale] ?? null;
 }
 
-/** The path for a page in a locale. Throws if absent — use this only where
+/** The path for a page in a locale. Throws if absent, use this only where
     the page is known to exist, so a typo fails the build instead of
     silently emitting a wrong URL. */
 export function requirePath(id: PageId, locale: Locale): string {
@@ -293,7 +293,7 @@ export const localesFor = (id: PageId): Locale[] =>
  * The hreflang set for a page, shaped for Next's `alternates.languages`.
  *
  * Returns undefined for a single-locale page, which leaves the page with a
- * self-referencing canonical and no alternates — the correct signal when
+ * self-referencing canonical and no alternates, the correct signal when
  * there is no equivalent in another language. x-default is emitted only when
  * an English version exists, because x-default names the page to serve a
  * visitor whose language matches nothing.
@@ -315,7 +315,7 @@ export function alternatesFor(id: PageId): Record<string, string> | undefined {
  * Where the language toggle should point from a given page.
  *
  * If the same page exists in the other locale, go there. If it does not,
- * fall back to that locale's home page rather than rendering a dead link —
+ * fall back to that locale's home page rather than rendering a dead link,
  * a visitor switching language on an English-only page wants the Serbian
  * site, not a 404. `exact` says which happened, so the UI can mark the
  * difference if it ever needs to.

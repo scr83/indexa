@@ -1,4 +1,4 @@
-/* Indexa design system — hand-authored, no framework.
+/* Indexa design system, hand-authored, no framework.
    Tokens first, then components in page order.
    Ported verbatim from the approved mockup. */
 
@@ -89,7 +89,7 @@
 
   /* ---------- sections ---------- */
   /* Vertical only. The `padding` shorthand here used to reset all four
-     sides, which silently cancelled .wrap's own `padding:0 40px` — both are
+     sides, which silently cancelled .wrap's own `padding:0 40px`, both are
      single-class selectors, so the later rule won. The effect was invisible
      above ~1240px, where the side gutter comes from max-width centring
      rather than from padding, and the content sat flush against the screen
@@ -221,7 +221,7 @@
 
   /* ---------- results ---------- */
   /* The grid paints its own background and 1px gaps, so leftover width is
-     not whitespace — it renders as a filled rectangle. Six pages show one or
+     not whitespace, it renders as a filled rectangle. Six pages show one or
      two cases rather than three, and every one of them painted a hole.
      auto-fit alone does not solve it: empty tracks collapse but the
      container keeps its full width and paints anyway. The component sets the
@@ -310,12 +310,12 @@
     .hero-grid,.tool,.machine,.ml{grid-template-columns:1fr;gap:34px}
     .lanes,.cases,.aep-rows,.band,.dirs{grid-template-columns:1fr}
     /* Below the desktop breakpoint the tiles stop being cards. Twenty-four
-       bordered boxes is a wall at any width under 1000px — two columns of
+       bordered boxes is a wall at any width under 1000px, two columns of
        them at tablet size was the tallest the section ever got. The band's
        accent colour moves from each card's top edge to one rule down the
        left of the group, the index sits inline with its label instead of
        above it, and the chrome goes. Same content, same order, and it reads
-       as a spec sheet — which suits a section arguing these are the floor
+       as a spec sheet, which suits a section arguing these are the floor
        and not the pitch. The four-column card grid is desktop only. */
     .tiles{grid-template-columns:repeat(2,1fr);gap:0 26px;border-left:2px solid #C4C4B9}
     .band.diff .tiles{border-left-color:var(--sage)}
@@ -367,7 +367,7 @@
 
   /* ---------- copied-to-clipboard feedback ---------- */
   /* Reserves no space until it fires, so nothing on the page moves when it
-     appears — the confirmation must not itself cause a layout shift. */
+     appears, the confirmation must not itself cause a layout shift. */
   .email-link{position:relative;display:inline-flex}
   /* Absolutely positioned: the confirmation must never move what is beside
      it. Sits under the link, where there is always clearance, rather than to

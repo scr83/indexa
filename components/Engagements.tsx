@@ -3,12 +3,12 @@ import type { Content } from '@/content/types';
 import { pathFor, type PageId } from '@/lib/routes';
 
 /* The execution bar is the point of this section: it encodes who does the
-   work and whether the engagement has an end date — the two axes that
+   work and whether the engagement has an end date, the two axes that
    actually separate the three lanes.
 
    The consulting lane links to its own service page. That page is not
-   reachable from the Services bands above — consulting is an engagement
-   shape rather than one of the three service blocks — so this is where it
+   reachable from the Services bands above, consulting is an engagement
+   shape rather than one of the three service blocks, so this is where it
    gets its in-body link. */
 export default function Engagements({ c }: { c: Content }) {
   return (

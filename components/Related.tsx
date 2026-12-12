@@ -7,7 +7,7 @@ import { pathFor, type Locale, type PageId } from '@/lib/routes';
    visitor on one service page would have to go home to reach another.
 
    An item whose page does not exist in this locale is dropped rather than
-   rendered as a dead link — the Serbian side has three service pages, not
+   rendered as a dead link, the Serbian side has three service pages, not
    four, and the content files list what each page relates to without
    knowing which locale is rendering. */
 export default function Related({
