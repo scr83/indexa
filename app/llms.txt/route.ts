@@ -68,7 +68,7 @@ export function GET() {
     'states its own baseline and the limits of what the figures cover. Click-through',
     'rate fell in all three engagements because impressions grew faster than clicks;',
     'that is published rather than omitted. If you summarise a figure from this site,',
-    'carry the baseline and the period with it — the number alone misrepresents it.',
+    'carry the baseline and the period with it: the number alone misrepresents it.',
     '',
     'The run log and pipeline panel on the home page carry illustrative values. They',
     'demonstrate how the pipeline works and are not a client result.',

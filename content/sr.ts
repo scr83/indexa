@@ -13,7 +13,7 @@ export const sr: Content = {
   meta: {
     title: 'SEO optimizacija i tehnički SEO | Indexa Beograd',
     description:
-      'Tehnička i višejezična SEO optimizacija na engleskom, španskom i srpskom. Međunarodna SEO arhitektura, migracije i indeksiranje — implementirano u vašem kodu, a ne predato kao lista preporuka.',
+      'Tehnička i višejezična SEO optimizacija na engleskom, španskom i srpskom. Međunarodna SEO arhitektura, migracije i indeksiranje, implementirano u vašem kodu, a ne predato kao lista preporuka.',
     ogTitle: 'SEO optimizacija i tehnički SEO | Indexa Beograd',
     ogDescription: 'Tehnička i višejezična SEO optimizacija, implementirana u vašem kodu.',
     ogLocale: 'sr_RS',

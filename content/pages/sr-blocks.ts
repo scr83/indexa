@@ -20,13 +20,13 @@ const industryEcommerce: BlockPage = {
     title: 'SEO za e-trgovinu: tehnički SEO za prodavnice | Indexa',
     description:
       'Tehnički SEO za online prodavnice: facetirana navigacija, canonical oznake, strukturirani podaci o proizvodima i crawl budžet na velikim katalozima, primenjeno u vašem kodu.',
-    ogTitle: 'SEO za e-trgovinu — katalog koji se crawl-uje, indeksira i razume',
+    ogTitle: 'SEO za e-trgovinu: katalog koji se crawl-uje, indeksira i razume',
     ogDescription: 'Filteri, paginacija, varijante, podaci o proizvodima i crawl budžet za online prodavnice.',
   },
   kicker: 'SEO za e-trgovinu',
   name: 'E-trgovina',
   h1: 'SEO za e-trgovinu koji katalog čini crawl-ovanim, indeksiranim i razumljivim.',
-  sub: 'Filteri, paginacija, varijante, podaci o proizvodima i crawl budžet — tehnički problemi koje prodavnica sama sebi stvara dok raste.',
+  sub: 'Filteri, paginacija, varijante, podaci o proizvodima i crawl budžet: tehnički problemi koje prodavnica sama sebi stvara dok raste.',
   schema: 'service',
   blocks: [
     proofEmpty,
@@ -69,14 +69,14 @@ const industryMachinery: BlockPage = {
     title: 'SEO za industrijske mašine | Indexa',
     description:
       'Tehnički SEO za proizvođače i distributere industrijskih mašina: stranice sa specifikacijama, višejezični katalozi i pretrage po modelu i rezervnom delu.',
-    ogTitle: 'SEO za industrijske mašine — svaka mašina pronađena po modelu',
+    ogTitle: 'SEO za industrijske mašine: svaka mašina pronađena po modelu',
     ogDescription:
       'Tehnički listovi, rezervni delovi, višejezični katalozi i merljivi zahtevi za ponudu.',
   },
   kicker: 'SEO za industrijske mašine',
   name: 'Industrijske mašine',
   h1: 'SEO za industrijske mašine: svaka mašina pronađena po modelu.',
-  sub: 'Tehničke stranice, katalozi sa stotinama modela, rezervni delovi i izvozna tržišta — za kupce koji pretražuju precizno i odlučuju polako.',
+  sub: 'Tehničke stranice, katalozi sa stotinama modela, rezervni delovi i izvozna tržišta, za kupce koji pretražuju precizno i odlučuju polako.',
   schema: 'service',
   blocks: [
     proofEmpty,
@@ -119,14 +119,14 @@ const industryEducation: BlockPage = {
     title: 'SEO za obrazovne institucije | Indexa',
     description:
       'Tehnički SEO za škole, koledže i univerzitete: stranice programa, upis, strukturirani podaci i migracije koje čuvaju rangiranje.',
-    ogTitle: 'SEO za obrazovne institucije — svaki program pronađen',
+    ogTitle: 'SEO za obrazovne institucije: svaki program pronađen',
     ogDescription:
       'Programi, upis, kampusi i upisni rokovi: arhitektura i tehnički SEO za sajtove obrazovnih institucija.',
   },
   kicker: 'SEO za obrazovne institucije',
   name: 'Obrazovne institucije',
   h1: 'SEO za obrazovne institucije: svaki program pronađen.',
-  sub: 'Programi, upis, kampusi i upisni rokovi — veliki sajtovi, mnogo autora i vrhovi potražnje koji ne čekaju.',
+  sub: 'Programi, upis, kampusi i upisni rokovi: veliki sajtovi, mnogo autora i vrhovi potražnje koji ne čekaju.',
   schema: 'service',
   blocks: [
     proofEmpty,

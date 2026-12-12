@@ -11,18 +11,18 @@ import { srMoreServices } from './sr-more-services';
 
    /sr/seo-agencija-beograd has no English counterpart on purpose. It takes
    the local commercial term, while the Serbian home page keeps "SEO
-   optimizacija" — two pages chasing one term would cannibalise the
+   optimizacija", two pages chasing one term would cannibalise the
    stronger one. */
 
 const tehnickiSeo: ServicePage = {
   locale: 'sr',
   meta: {
-    title: 'Tehnički SEO — revizija koja se završava izmenom | Indexa',
+    title: 'Tehnički SEO: revizija koja se završava izmenom | Indexa',
     description:
-      'Tehnički SEO koji se završava sprovedenom izmenom, a ne listom preporuka. Indeksiranje, canonical oznake, Core Web Vitals, arhitektura sajta i migracije — sprovedeno u vašem kodu ili predato kao pregledan skup izmena.',
-    ogTitle: 'Tehnički SEO — revizija koja se završava izmenom',
+      'Tehnički SEO koji se završava sprovedenom izmenom, a ne listom preporuka. Indeksiranje, canonical oznake, Core Web Vitals, arhitektura sajta i migracije, sprovedeno u vašem kodu ili predato kao pregledan skup izmena.',
+    ogTitle: 'Tehnički SEO: revizija koja se završava izmenom',
     ogDescription:
-      'Indeksiranje, canonical oznake, Core Web Vitals i migracije — dijagnostika, a potom i sprovođenje.',
+      'Indeksiranje, canonical oznake, Core Web Vitals i migracije, dijagnostika, a potom i sprovođenje.',
   },
   kicker: '01 · tehnički SEO',
   name: 'Tehnički SEO',
@@ -75,9 +75,9 @@ const tehnickiSeo: ServicePage = {
     label: 'šta dobijate',
     h2: 'Skup izmena, a ne dokument.',
     paras: [
-      'Ako imam pristup repozitorijumu, posao dolazi kao jedna izmena u kodu po popravci — svaka se pregleda zasebno i vraća zasebno. Vaš tim pročita razliku i spoji je, ili ne.',
+      'Ako imam pristup repozitorijumu, posao dolazi kao jedna izmena u kodu po popravci; svaka se pregleda zasebno i vraća zasebno. Vaš tim pročita razliku i spoji je, ili ne.',
       'Ako nema koda kom se može pristupiti (platforma u zakupu, agencija koja drži sajt, CMS bez kontrole verzija), isti posao dolazi kao skup izmena: svaka izmena ispisana tačno, u redu u kom se primenjuje, sa razlogom i načinom da se posle proveri. Ni na jednom mestu u tom dokumentu ne stoji „optimizovati”.',
-      'U oba slučaja postoji stanje pre i posle, izmereno u Search Console-u, a poređenje koristi periode iste dužine. Šest meseci upoređenih sa pet je način na koji se procenat proizvodi, i to je prva stvar koju treba proveriti u tuđoj studiji slučaja — uključujući i moju.',
+      'U oba slučaja postoji stanje pre i posle, izmereno u Search Console-u, a poređenje koristi periode iste dužine. Šest meseci upoređenih sa pet je način na koji se procenat proizvodi, i to je prva stvar koju treba proveriti u tuđoj studiji slučaja, uključujući i moju.',
     ],
   },
   proof: {
@@ -231,10 +231,10 @@ const seoKonsultant: ServicePage = {
 const seoAgencijaBeograd: ServicePage = {
   locale: 'sr',
   meta: {
-    title: 'SEO agencija u Beogradu — inženjerski pristup | Indexa',
+    title: 'SEO agencija u Beogradu: inženjerski pristup | Indexa',
     description:
       'SEO agencija u Beogradu koja radi kroz kôd, a ne kroz izveštaje. Tehnički SEO, višejezični SEO i automatizacija, za firme kojima saobraćaj iz pretrage nosi prodaju. Matični broj 68602106.',
-    ogTitle: 'SEO agencija u Beogradu — inženjerski pristup',
+    ogTitle: 'SEO agencija u Beogradu: inženjerski pristup',
     ogDescription: 'Tehnički i višejezični SEO iz Beograda, sprovedeno u kodu a ne predato kao lista preporuka.',
   },
   kicker: '02 · Beograd',
@@ -247,7 +247,7 @@ const seoAgencijaBeograd: ServicePage = {
   ctaSecondary: 'Pogledajte rezultate',
   panel: {
     file: 'app/layout.tsx',
-    fileNote: ' — srpski sajt bez oznake jezika',
+    fileNote: ' · srpski sajt bez oznake jezika',
     chip: 'sprovedeno',
     lines: [
       { n: '06', g: ' ', t: 'export default function Layout({ children }) {' },
@@ -263,9 +263,9 @@ const seoAgencijaBeograd: ServicePage = {
     label: 'šta je drugačije',
     h2: 'Tri stvari koje se ovde ne naplaćuju posebno.',
     paras: [
-      'Prvo, popravka se sprovodi. Tehnička revizija koja se završi tabelom nalaza nije posao koji je završen — nalazi ostanu na čekanju, jer niko ne preuzima sprovođenje. Ovde izmena izlazi kao kôd u vašem repozitorijumu ili kao dokumentovan skup izmena koji vaš programer primeni i proveri.',
+      'Prvo, popravka se sprovodi. Tehnička revizija koja se završi tabelom nalaza nije posao koji je završen: nalazi ostanu na čekanju, jer niko ne preuzima sprovođenje. Ovde izmena izlazi kao kôd u vašem repozitorijumu ili kao dokumentovan skup izmena koji vaš programer primeni i proveri.',
       'Drugo, jezici se čitaju. Engleski, španski i srpski radim direktno, bez prevodilačke agencije u sredini. To je važno zato što namera u pretrazi ne prelazi iz jezika u jezik: termin sa najvećim obimom na španskom retko je prevod engleskog, a na srpskom su komercijalni i informativni upit često ista reč sa drugim dodatkom.',
-      'Treće, brojevi su proverivi. Svaka cifra u studijama slučaja dolazi iz izvezenih podataka iz Search Console-a i upoređuje periode iste dužine. Šest meseci upoređenih sa pet je način na koji se procenat proizvodi — i to je prva stvar koju treba proveriti u svakoj ponudi, uključujući i ovu.',
+      'Treće, brojevi su proverivi. Svaka cifra u studijama slučaja dolazi iz izvezenih podataka iz Search Console-a i upoređuje periode iste dužine. Šest meseci upoređenih sa pet je način na koji se procenat proizvodi, i to je prva stvar koju treba proveriti u svakoj ponudi, uključujući i ovu.',
     ],
   },
   does: {
@@ -289,7 +289,7 @@ const seoAgencijaBeograd: ServicePage = {
     h2: 'I kome ne odgovara.',
     paras: [
       'Odgovara firmi kojoj saobraćaj iz pretrage nosi prodaju, koja već plaća Google Ads da pokrije ono što organska pretraga ne hvata, i čije strane stoje na trećoj strani rezultata ili dalje. To je situacija u kojoj tražnja postoji i sajt je ne uzima.',
-      'Ne odgovara ako tražite paket od 299 evra sa garancijom prvih deset pozicija u devedeset dana. Takva garancija nije moguća — Google ne prodaje pozicije i niko ne može da obeća ishod koji ne kontroliše — a obim posla koji se za tu cenu može odraditi ne menja ništa što se meri.',
+      'Ne odgovara ako tražite paket od 299 evra sa garancijom prvih deset pozicija u devedeset dana. Takva garancija nije moguća. Google ne prodaje pozicije i niko ne može da obeća ishod koji ne kontroliše, a obim posla koji se za tu cenu može odraditi ne menja ništa što se meri.',
       'Ne odgovara ni ako nema koga da sprovede izmene i nema volje da se one sprovedu. U tom slučaju i najbolja revizija završi u fascikli, i to je bolje reći unapred.',
     ],
   },
@@ -312,7 +312,7 @@ const seoAgencijaBeograd: ServicePage = {
         a: 'Tri oblika saradnje: jedna konkretna stvar koja se reši i predaje, sa fiksnim obimom i rokom; vođenje celog SEO-a, mesečno, sa minimumom od dvanaest meseci; i vođenje vašeg tima, mesečno. Cena se određuje nakon procene obima. Većina počne od prvog oblika, jer ima kraj i vidi se šta je dalo.',      },
       {
         q: 'Garantujete li prvu stranu?',
-        a: 'Ne, i nijedna agencija to ne može iskreno. Pozicija zavisi od konkurencije, Google-ovih promena i vašeg sajta — od toga kontrolišem samo treće. Ono što garantujem jeste da će izmene biti sprovedene, da će svaka imati način da se proveri, i da će poređenje pre i posle koristiti periode iste dužine.',
+        a: 'Ne, i nijedna agencija to ne može iskreno. Pozicija zavisi od konkurencije, Google-ovih promena i vašeg sajta: od toga kontrolišem samo treće. Ono što garantujem jeste da će izmene biti sprovedene, da će svaka imati način da se proveri, i da će poređenje pre i posle koristiti periode iste dužine.',
       },
     ],
   },

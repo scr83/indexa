@@ -14,9 +14,9 @@ const technicalSeo: ServicePage = {
     title: 'Technical SEO Audit That Gets Implemented | Indexa',
     description:
       'A technical SEO audit whose findings get implemented, not filed: crawl, indexation, canonicals, Core Web Vitals and migrations, applied in your code.',
-    ogTitle: 'Technical SEO Audit — Findings That Get Implemented',
+    ogTitle: 'Technical SEO Audit: Findings That Get Implemented',
     ogDescription:
-      'Indexation, canonicals, Core Web Vitals and migrations — diagnosed and then actually implemented.',
+      'Indexation, canonicals, Core Web Vitals and migrations, diagnosed and then actually implemented.',
   },
   kicker: '01 · technical SEO',
   name: 'Technical SEO',
@@ -126,7 +126,7 @@ const internationalSeo: ServicePage = {
     title: 'International and Multilingual SEO Consultant | Indexa',
     description:
       'International and multilingual SEO across English, Spanish and Serbian, handled directly rather than translated and hoped for. hreflang architecture, per-market intent research, cross-market cannibalisation and locale migrations.',
-    ogTitle: 'International SEO Consultant — Multilingual SEO',
+    ogTitle: 'International SEO Consultant: Multilingual SEO',
     ogDescription:
       'hreflang architecture, per-market intent, cannibalisation audits and locale migrations across three languages.',
   },
@@ -240,7 +240,7 @@ const seoConsulting: ServicePage = {
     title: 'SEO Consulting for Teams With Developers | Indexa',
     description:
       'SEO consulting for companies that already have engineers: prioritised roadmap, reviewed specifications, and support until implementation ships.',
-    ogTitle: 'SEO Consulting — Direction for Teams With Developers',
+    ogTitle: 'SEO Consulting: Direction for Teams With Developers',
     ogDescription:
       'A prioritised roadmap, reviewed specs, and someone in the room while your own team implements it.',
   },
@@ -352,14 +352,14 @@ const programmaticSeo: ServicePage = {
     title: 'Programmatic SEO From Your Own Data | Indexa',
     description:
       'Programmatic SEO built from a dataset you already own: template and data model design, indexation control at volume, and when it does not apply.',
-    ogTitle: 'Programmatic SEO — Pages Generated From Your Own Data',
+    ogTitle: 'Programmatic SEO: Pages Generated From Your Own Data',
     ogDescription:
       'Template and data model design, indexation control at volume, and when not to do it at all.',
   },
   kicker: '04 · programmatic SEO',
   name: 'Programmatic SEO',
   h1: 'Programmatic SEO, built from your own data.',
-  sub: 'Hundreds of pages from one template and a dataset — where the demand is real and the authority exists to index them.',
+  sub: 'Hundreds of pages from one template and a dataset, where the demand is real and the authority exists to index them.',
   lede: 'Programmatic SEO works when three things are true at once: you own a dataset, there is search demand mapped to its shape, and the domain has enough authority for Google to index the volume.',
   ledeEmphasis: 'When one of those is missing it produces a penalty, not traffic.',
   ctaPrimary: 'Check whether it applies',
@@ -407,7 +407,7 @@ const programmaticSeo: ServicePage = {
     label: 'what you get',
     h2: 'A template, the rules around it, and a kill switch.',
     paras: [
-      'The template and data binding are built and handed over as code. The rules that decide which combinations get a page — and which are excluded for being thin — are part of the deliverable and explicit, because they are the thing that will need tuning once real data arrives.',
+      'The template and data binding are built and handed over as code. The rules that decide which combinations get a page, and which are excluded for being thin, are part of the deliverable and explicit, because they are the thing that will need tuning once real data arrives.',
       'Indexation is controlled from the start rather than cleaned up later. That means the generated set is released in tranches with coverage monitored between them, so a problem shows up at a hundred pages rather than at two thousand.',
     ],
   },
@@ -435,7 +435,7 @@ const programmaticSeo: ServicePage = {
     items: [
       {
         q: 'How many pages is worth doing this for?',
-        a: 'If the answer is under about fifty, write them by hand — the template, the data model and the monitoring cost more than the pages save. Above a few hundred it starts to pay for itself, assuming each page has something genuinely different on it. The number that matters is not how many you can generate but how many have real content and real demand.',
+        a: 'If the answer is under about fifty, write them by hand: the template, the data model and the monitoring cost more than the pages save. Above a few hundred it starts to pay for itself, assuming each page has something genuinely different on it. The number that matters is not how many you can generate but how many have real content and real demand.',
       },
       {
         q: 'Will Google treat generated pages as spam?',

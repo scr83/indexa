@@ -486,7 +486,7 @@ const seoAgencyBelgrade: ServicePage = {
     title: 'SEO agency in Belgrade: engineering-led, not report-based | Indexa',
     description:
       'SEO agency in Belgrade that works through code, not reports. Technical SEO, multilingual SEO and automation for companies where search traffic carries sales. Registration no. 68602106.',
-    ogTitle: 'SEO agency in Belgrade — engineering-led',
+    ogTitle: 'SEO agency in Belgrade: engineering-led',
     ogDescription:
       'Technical and multilingual SEO from Belgrade, implemented in code and not handed over as a list of recommendations.',
   },
@@ -502,7 +502,7 @@ const seoAgencyBelgrade: ServicePage = {
   ctaSecondaryTo: '#results',
   panel: {
     file: 'app/layout.tsx',
-    fileNote: ' — a Serbian site with no language tag',
+    fileNote: ' · a Serbian site with no language tag',
     chip: 'implemented',
     foot: 'A finding that repeats on sites built from foreign templates: the content is in Serbian and the document itself claims to be in English.',
     lines: [
@@ -544,7 +544,7 @@ const seoAgencyBelgrade: ServicePage = {
     h2: 'And who it is not for.',
     paras: [
       'It suits a company where search traffic carries sales, that already pays for Google Ads to cover what organic search does not capture, and whose pages sit on the third page of results or further back. That is the situation where demand exists and the site does not take it.',
-      'It does not suit someone looking for a 299-euro package with a guaranteed top ten in ninety days. No such guarantee is possible — Google does not sell positions and nobody can promise an outcome they do not control — and the amount of work that price can cover changes nothing measurable.',
+      'It does not suit someone looking for a 299-euro package with a guaranteed top ten in ninety days. No such guarantee is possible. Google does not sell positions and nobody can promise an outcome they do not control, and the amount of work that price can cover changes nothing measurable.',
       'Nor does it suit a company where nobody will implement the changes and nobody wants to. In that case even the best review ends up in a folder, and it is better to say so upfront.',
     ],
   },
