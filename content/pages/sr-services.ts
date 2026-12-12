@@ -11,35 +11,35 @@ import { srMoreServices } from './sr-more-services';
 
    /sr/seo-agencija-beograd has no English counterpart on purpose. It takes
    the local commercial term, while the Serbian home page keeps "SEO
-   optimizacija" — two pages chasing one term would cannibalise the
+   optimizacija", two pages chasing one term would cannibalise the
    stronger one. */
 
 const tehnickiSeo: ServicePage = {
   locale: 'sr',
   meta: {
-    title: 'Tehnički SEO — revizija koja se završava izmenom | Indexa',
+    title: 'Tehnički SEO: revizija koja se završava izmenom | Indexa',
     description:
-      'Tehnički SEO koji se završava sprovedenom izmenom, a ne listom preporuka. Indeksiranje, canonical oznake, Core Web Vitals, arhitektura sajta i migracije — sprovedeno u vašem kodu ili predato kao pregledan skup izmena.',
-    ogTitle: 'Tehnički SEO — revizija koja se završava izmenom',
+      'Tehnički SEO koji se završava sprovedenom izmenom, a ne listom preporuka. Indeksiranje, canonical oznake, Core Web Vitals, arhitektura sajta i migracije, sprovedeno u vašem kodu ili predato kao pregledan skup izmena.',
+    ogTitle: 'Tehnički SEO: revizija koja se završava izmenom',
     ogDescription:
-      'Indeksiranje, canonical oznake, Core Web Vitals i migracije — dijagnostika, a potom i sprovođenje.',
+      'Indeksiranje, canonical oznake, Core Web Vitals i migracije, dijagnostika, a potom i sprovođenje.',
   },
   kicker: '01 · tehnički SEO',
   name: 'Tehnički SEO',
   h1: 'Tehnički SEO: popravka se piše u kodu.',
-  sub: 'Indeksiranje, canonical oznake, arhitektura, Core Web Vitals i migracije — dijagnostikovano, pa sprovedeno.',
+  sub: 'Indeksiranje, canonical oznake, arhitektura, Core Web Vitals i migracije, dijagnostikovano, pa sprovedeno.',
   lede: 'Većina tehničkih revizija završi se tabelom nalaza, a nalazi tu i ostanu, jer ni na jednoj strani niko ne preuzima sprovođenje.',
   ledeEmphasis: 'Ova se završava sprovedenom i proverenom izmenom.',
   ctaPrimary: 'Zatražite reviziju',
   ctaSecondary: 'Pogledajte kako to izgleda',
   panel: {
     file: 'app/[locale]/proizvodi/[slug]/page.tsx',
-    fileNote: ' — canonical pokazuje na preusmerenje',
+    fileNote: ' · canonical pokazuje na preusmerenje',
     chip: 'sprovedeno',
     lines: [
       { n: '18', g: ' ', t: 'export async function generateMetadata({ params }) {' },
       { n: '19', g: '−', t: '  const canonical = `/${params.locale}/proizvod/${params.slug}/`;', k: 'del' },
-      { n: '19', g: '+', t: '  // /proizvod/ ide 301 na /proizvodi/ — canonical ne sme', k: 'add' },
+      { n: '19', g: '+', t: '  // /proizvod/ ide 301 na /proizvodi/: canonical ne sme', k: 'add' },
       { n: '20', g: '+', t: '  // da pokazuje na preusmerenje, već na konačnu putanju.', k: 'add' },
       { n: '21', g: '+', t: '  const canonical = `/${params.locale}/proizvodi/${params.slug}`;', k: 'add' },
       { n: '22', g: ' ', t: '  return { alternates: { canonical } };' },
@@ -75,9 +75,9 @@ const tehnickiSeo: ServicePage = {
     label: 'šta dobijate',
     h2: 'Skup izmena, a ne dokument.',
     paras: [
-      'Ako imam pristup repozitorijumu, posao dolazi kao jedna izmena u kodu po popravci — svaka se pregleda zasebno i vraća zasebno. Vaš tim pročita razliku i spoji je, ili ne.',
-      'Ako nema koda kom se može pristupiti — platforma u zakupu, agencija koja drži sajt, CMS bez kontrole verzija — isti posao dolazi kao skup izmena: svaka izmena ispisana tačno, u redu u kom se primenjuje, sa razlogom i načinom da se posle proveri. Ni na jednom mestu u tom dokumentu ne stoji „optimizovati”.',
-      'U oba slučaja postoji stanje pre i posle, izmereno u Search Console-u, a poređenje koristi periode iste dužine. Šest meseci upoređenih sa pet je način na koji se procenat proizvodi, i to je prva stvar koju treba proveriti u tuđoj studiji slučaja — uključujući i moju.',
+      'Ako imam pristup repozitorijumu, posao dolazi kao jedna izmena u kodu po popravci; svaka se pregleda zasebno i vraća zasebno. Vaš tim pročita razliku i spoji je, ili ne.',
+      'Ako nema koda kom se može pristupiti (platforma u zakupu, agencija koja drži sajt, CMS bez kontrole verzija), isti posao dolazi kao skup izmena: svaka izmena ispisana tačno, u redu u kom se primenjuje, sa razlogom i načinom da se posle proveri. Ni na jednom mestu u tom dokumentu ne stoji „optimizovati”.',
+      'U oba slučaja postoji stanje pre i posle, izmereno u Search Console-u, a poređenje koristi periode iste dužine. Šest meseci upoređenih sa pet je način na koji se procenat proizvodi, i to je prva stvar koju treba proveriti u tuđoj studiji slučaja, uključujući i moju.',
     ],
   },
   proof: {
@@ -100,7 +100,7 @@ const tehnickiSeo: ServicePage = {
       },
       {
         q: 'Ima li smisla tehnička revizija ako nam je sadržaj mršav?',
-        a: 'Obično da, ali ne nužno prva. Ako je sajt mali, indeksira se čisto i prosto nema šta da rangira, tehnički posao neće doneti saobraćaj i reći ću vam to, a ne prodati ga. Revizija se isplati kada postoji tražnja koju sajt ne hvata — strane koje postoje, stoje na trećoj strani rezultata, a nešto strukturno ih drži.',
+        a: 'Obično da, ali ne nužno prva. Ako je sajt mali, indeksira se čisto i prosto nema šta da rangira, tehnički posao neće doneti saobraćaj i reći ću vam to, a ne prodati ga. Revizija se isplati kada postoji tražnja koju sajt ne hvata: strane koje postoje, stoje na trećoj strani rezultata, a nešto strukturno ih drži.',
       },
     ],
   },
@@ -134,14 +134,14 @@ const seoKonsultant: ServicePage = {
   kicker: '03 · konsalting',
   name: 'SEO konsultant',
   h1: 'SEO konsultant za timove koji već imaju programera.',
-  sub: 'Plan, specifikacije i pregled — vaši inženjeri sprovode izmene.',
+  sub: 'Plan, specifikacije i pregled: vaši inženjeri sprovode izmene.',
   lede: 'Ako imate inženjerski kapacitet a ipak ne rangirate, ono što najčešće nedostaje nije trud. Nedostaje odluka o tome šta se neće raditi.',
   ledeEmphasis: 'Ta odluka je ono što se ovde plaća.',
   ctaPrimary: 'Razgovarajmo o vašem timu',
   ctaSecondary: 'Pogledajte kako radi',
   panel: {
     file: '0003-sazimanje-paginiranih-arhiva.patch',
-    fileNote: ' — predato vašem timu, ne spajam ja',
+    fileNote: ' · predato vašem timu, ne spajam ja',
     chip: 'za pregled',
     lines: [
       { n: '01', g: ' ', t: 'Naslov: [PATCH 3/7] sažimanje paginiranih arhiva' },
@@ -159,7 +159,7 @@ const seoKonsultant: ServicePage = {
     h2: 'Odluke, ne pritisci na tastere.',
     paras: [
       'Ovo je saradnja za firmu koja ima programere, tim za proizvod i možda nekoga za sadržaj, gde je ograničenje smer a ne kapacitet. Rezultat je niz izmena poređan po prioritetu, svaka opisana dovoljno precizno da je vaš inženjer sprovede bez pitanja šta je mišljeno, i stalan termin za pregled onoga što je izašlo.',
-      'Po satu je skuplje nego da posao odradim ja, i to ljude iznenadi. Razlog je što se plaćaju sami ti sati — procena primenjena na vašu konkretnu situaciju — a ne izvršenje koje se može rasporediti. Zamena je u tome što znanje i brzina ostaju u vašem timu.',
+      'Po satu je skuplje nego da posao odradim ja, i to ljude iznenadi. Razlog je što se plaćaju sami ti sati, procena primenjena na vašu konkretnu situaciju, a ne izvršenje koje se može rasporediti. Zamena je u tome što znanje i brzina ostaju u vašem timu.',
       'Nije dobra uloga ako nema koga da sprovede izmene. Plan predat firmi bez inženjerskog kapaciteta postaje isti onaj dokument sa nalazima u kakav tehničke revizije inače završe, i bolje je to reći na početku nego naplatiti.',
     ],
   },
@@ -183,7 +183,7 @@ const seoKonsultant: ServicePage = {
     h2: 'Niz izmena, i nekoga u sobi.',
     paras: [
       'Plan je niz, ne spisak želja. Svaka stavka kaže šta se menja, zašto ide pre sledeće, kako se posle proverava i koliko traje u inženjerskim satima. Stavke se izbacuju kada prestanu da vrede svoje mesto.',
-      'Specifikacije dolaze kao patch fajlovi, skupovi izmena ili pisane specifikacije — kako već vaš tim radi. Pregledaju se i vraćaju jedna po jedna. Ne opisujem ništa što se posle ne može proveriti.',
+      'Specifikacije dolaze kao patch fajlovi, skupovi izmena ili pisane specifikacije, kako već vaš tim radi. Pregledaju se i vraćaju jedna po jedna. Ne opisujem ništa što se posle ne može proveriti.',
       'Pregled je mesto gde najviše vrednosti i nastane. Sprovođenje odstupa od specifikacije u svakoj organizaciji, i to odstupanje je obično nevidljivo dok ne prođe kvartal. Pogled na to šta je zaista izašlo, u odnosu na ono što je traženo, uhvati ga u roku od nekoliko nedelja.',
     ],
   },
@@ -199,15 +199,15 @@ const seoKonsultant: ServicePage = {
     items: [
       {
         q: 'Zašto je konsalting skuplji od toga da posao odradite vi?',
-        a: 'Zato što su sati proizvod. Izvršenje se može grupisati, rasporediti i delom automatizovati; procena primenjena na vašu konkretnu situaciju ne može. Takođe kupujete ono što je najteže zameniti — znanje ostaje u vašem timu, što je kroz dve godine jeftinije od toga da se neprekidno iznajmljuje.',
+        a: 'Zato što su sati proizvod. Izvršenje se može grupisati, rasporediti i delom automatizovati; procena primenjena na vašu konkretnu situaciju ne može. Takođe kupujete ono što je najteže zameniti: znanje ostaje u vašem timu, što je kroz dve godine jeftinije od toga da se neprekidno iznajmljuje.',
       },
       {
         q: 'Šta ako se naši programeri ne slože sa predlogom?',
-        a: 'Onda se o predlogu raspravlja, i ponekad predlog izgubi. Vaši inženjeri znaju ograničenja koja konsultant sa strane ne zna, a specifikacija koja ih ignoriše ne izađe. Ono što ne treba da se dogodi jeste da izmena tiho ispadne — zbog toga i postoji termin za pregled.',
+        a: 'Onda se o predlogu raspravlja, i ponekad predlog izgubi. Vaši inženjeri znaju ograničenja koja konsultant sa strane ne zna, a specifikacija koja ih ignoriše ne izađe. Ono što ne treba da se dogodi jeste da izmena tiho ispadne; zbog toga i postoji termin za pregled.',
       },
       {
         q: 'Može li ovo da preraste u to da vi sprovodite izmene?',
-        a: 'Može, i često pređe za jedan konkretan deo — migraciju, ponovnu izgradnju hreflang klastera, nešto sa čvrstim rokom. To onda postaje projekat sa svojim početkom i krajem, umesto da se uvuče u konsultantske sate, da bi obe strane videle koliko je stvarno koštao.',
+        a: 'Može, i često pređe za jedan konkretan deo: migraciju, ponovnu izgradnju hreflang klastera, nešto sa čvrstim rokom. To onda postaje projekat sa svojim početkom i krajem, umesto da se uvuče u konsultantske sate, da bi obe strane videle koliko je stvarno koštao.',
       },
     ],
   },
@@ -231,10 +231,10 @@ const seoKonsultant: ServicePage = {
 const seoAgencijaBeograd: ServicePage = {
   locale: 'sr',
   meta: {
-    title: 'SEO agencija u Beogradu — inženjerski pristup | Indexa',
+    title: 'SEO agencija u Beogradu: inženjerski pristup | Indexa',
     description:
       'SEO agencija u Beogradu koja radi kroz kôd, a ne kroz izveštaje. Tehnički SEO, višejezični SEO i automatizacija, za firme kojima saobraćaj iz pretrage nosi prodaju. Matični broj 68602106.',
-    ogTitle: 'SEO agencija u Beogradu — inženjerski pristup',
+    ogTitle: 'SEO agencija u Beogradu: inženjerski pristup',
     ogDescription: 'Tehnički i višejezični SEO iz Beograda, sprovedeno u kodu a ne predato kao lista preporuka.',
   },
   kicker: '02 · Beograd',
@@ -247,7 +247,7 @@ const seoAgencijaBeograd: ServicePage = {
   ctaSecondary: 'Pogledajte rezultate',
   panel: {
     file: 'app/layout.tsx',
-    fileNote: ' — srpski sajt bez oznake jezika',
+    fileNote: ' · srpski sajt bez oznake jezika',
     chip: 'sprovedeno',
     lines: [
       { n: '06', g: ' ', t: 'export default function Layout({ children }) {' },
@@ -263,9 +263,9 @@ const seoAgencijaBeograd: ServicePage = {
     label: 'šta je drugačije',
     h2: 'Tri stvari koje se ovde ne naplaćuju posebno.',
     paras: [
-      'Prvo, popravka se sprovodi. Tehnička revizija koja se završi tabelom nalaza nije posao koji je završen — nalazi ostanu na čekanju, jer niko ne preuzima sprovođenje. Ovde izmena izlazi kao kôd u vašem repozitorijumu ili kao dokumentovan skup izmena koji vaš programer primeni i proveri.',
+      'Prvo, popravka se sprovodi. Tehnička revizija koja se završi tabelom nalaza nije posao koji je završen: nalazi ostanu na čekanju, jer niko ne preuzima sprovođenje. Ovde izmena izlazi kao kôd u vašem repozitorijumu ili kao dokumentovan skup izmena koji vaš programer primeni i proveri.',
       'Drugo, jezici se čitaju. Engleski, španski i srpski radim direktno, bez prevodilačke agencije u sredini. To je važno zato što namera u pretrazi ne prelazi iz jezika u jezik: termin sa najvećim obimom na španskom retko je prevod engleskog, a na srpskom su komercijalni i informativni upit često ista reč sa drugim dodatkom.',
-      'Treće, brojevi su proverivi. Svaka cifra u studijama slučaja dolazi iz izvezenih podataka iz Search Console-a i upoređuje periode iste dužine. Šest meseci upoređenih sa pet je način na koji se procenat proizvodi — i to je prva stvar koju treba proveriti u svakoj ponudi, uključujući i ovu.',
+      'Treće, brojevi su proverivi. Svaka cifra u studijama slučaja dolazi iz izvezenih podataka iz Search Console-a i upoređuje periode iste dužine. Šest meseci upoređenih sa pet je način na koji se procenat proizvodi, i to je prva stvar koju treba proveriti u svakoj ponudi, uključujući i ovu.',
     ],
   },
   does: {
@@ -289,7 +289,7 @@ const seoAgencijaBeograd: ServicePage = {
     h2: 'I kome ne odgovara.',
     paras: [
       'Odgovara firmi kojoj saobraćaj iz pretrage nosi prodaju, koja već plaća Google Ads da pokrije ono što organska pretraga ne hvata, i čije strane stoje na trećoj strani rezultata ili dalje. To je situacija u kojoj tražnja postoji i sajt je ne uzima.',
-      'Ne odgovara ako tražite paket od 299 evra sa garancijom prvih deset pozicija u devedeset dana. Takva garancija nije moguća — Google ne prodaje pozicije i niko ne može da obeća ishod koji ne kontroliše — a obim posla koji se za tu cenu može odraditi ne menja ništa što se meri.',
+      'Ne odgovara ako tražite paket od 299 evra sa garancijom prvih deset pozicija u devedeset dana. Takva garancija nije moguća. Google ne prodaje pozicije i niko ne može da obeća ishod koji ne kontroliše, a obim posla koji se za tu cenu može odraditi ne menja ništa što se meri.',
       'Ne odgovara ni ako nema koga da sprovede izmene i nema volje da se one sprovedu. U tom slučaju i najbolja revizija završi u fascikli, i to je bolje reći unapred.',
     ],
   },
@@ -312,7 +312,7 @@ const seoAgencijaBeograd: ServicePage = {
         a: 'Tri oblika saradnje: jedna konkretna stvar koja se reši i predaje, sa fiksnim obimom i rokom; vođenje celog SEO-a, mesečno, sa minimumom od dvanaest meseci; i vođenje vašeg tima, mesečno. Cena se određuje nakon procene obima. Većina počne od prvog oblika, jer ima kraj i vidi se šta je dalo.',      },
       {
         q: 'Garantujete li prvu stranu?',
-        a: 'Ne, i nijedna agencija to ne može iskreno. Pozicija zavisi od konkurencije, Google-ovih promena i vašeg sajta — od toga kontrolišem samo treće. Ono što garantujem jeste da će izmene biti sprovedene, da će svaka imati način da se proveri, i da će poređenje pre i posle koristiti periode iste dužine.',
+        a: 'Ne, i nijedna agencija to ne može iskreno. Pozicija zavisi od konkurencije, Google-ovih promena i vašeg sajta: od toga kontrolišem samo treće. Ono što garantujem jeste da će izmene biti sprovedene, da će svaka imati način da se proveri, i da će poređenje pre i posle koristiti periode iste dužine.',
       },
     ],
   },

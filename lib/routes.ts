@@ -81,27 +81,27 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { en: '/', sr: '/sr' },
     priority: 1,
     changeFrequency: 'monthly',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-12',
   },
 
   'technical-seo': {
     path: { en: '/technical-seo', sr: '/sr/tehnicki-seo' },
     priority: 0.8,
     changeFrequency: 'monthly',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-12',
   },
   'seo-consulting': {
     path: { en: '/seo-consulting', sr: '/sr/seo-konsultant' },
     priority: 0.8,
     changeFrequency: 'monthly',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-12',
   },
   'international-seo': {
     // English only: there is no Serbian demand for international SEO.
     path: { en: '/international-seo' },
     priority: 0.8,
     changeFrequency: 'monthly',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-12',
   },
   'programmatic-seo': {
     // English only, same reason.
@@ -259,7 +259,7 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { en: '/results/dui-defence-law-firm', sr: '/sr/rezultati/advokatska-kancelarija' },
     priority: 0.6,
     changeFrequency: 'yearly',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-12',
   },
   'case-food': {
     path: { en: '/results/food-and-nutrition-export', sr: '/sr/rezultati/hrana-i-nutricija' },

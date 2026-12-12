@@ -13,7 +13,7 @@ export const en: Content = {
     title: 'Technical SEO Consulting, Implemented | Indexa',
     description:
       'Technical SEO consulting that ends in applied changes rather than a list of findings. Indexation, canonicals, Core Web Vitals and migrations, across English, Spanish and Serbian.',
-    ogTitle: 'Technical SEO Consulting — Implemented, Not Recommended',
+    ogTitle: 'Technical SEO Consulting: Implemented, Not Recommended',
     ogDescription:
       'Technical and multilingual SEO across English, Spanish and Serbian, implemented in your codebase.',
     ogLocale: 'en',
@@ -58,19 +58,19 @@ export const en: Content = {
 
   hero: {
     kicker: 'EN / ES / SR · Belgrade',
-    h1: 'Technical SEO, implemented — not recommended.',
+    h1: 'Technical SEO, implemented, not recommended.',
     sub: 'International and multilingual SEO, in English, Spanish and Serbian.',
     lede:
-      "Most search problems don't get solved by publishing more. They sit in how a site is built, how it handles different languages, and what Google and AI assistants can actually read from it. I find those problems with tools I built myself, and then I fix them — rather than sending you a report and wishing you luck.",
+      "Most search problems don't get solved by publishing more. They sit in how a site is built, how it handles different languages, and what Google and AI assistants can actually read from it. I find those problems with tools I built myself, and then I fix them, rather than sending you a report and wishing you luck.",
     ledeEmphasis: 'You deal with the person doing the work, start to finish.',
     ctaPrimary: 'Book a technical review',
     ctaSecondary: "What's included",
     metaLineBold: 'Belgrade',
-    metaLine: ' · working across Europe and Latin America',
+    metaLine: ' · clients in Chile, Denmark and Australia',
     credentialsBold: '6 years',
     credentials: ' of experience · SEMrush and HubSpot certified (on-page and technical SEO) · Google-certified in Google Ads',
     panelFile: 'app/layout.tsx',
-    panelFileNote: ' — hreflang cluster',
+    panelFileNote: ', hreflang cluster',
     panelChip: '8 markets',
     panelStat: '14/23',
     panelFoot:
@@ -83,7 +83,7 @@ export const en: Content = {
     label: 'Approach',
     h2: "Most agencies can tell you what's broken. Far fewer can fix it.",
     paras: [
-      'A technical audit usually ends where the hard part begins — a list of findings handed to a development team with its own roadmap, its own priorities, and no particular reason to trust whoever wrote the list. Six months later half of it is still open.',
+      'A technical audit usually ends where the hard part begins: a list of findings handed to a development team with its own roadmap, its own priorities, and no particular reason to trust whoever wrote the list. Six months later half of it is still open.',
       "I work the other way round. I read the codebase, run the crawls, write the migration scripts and open the pull requests. When the build is the reason your pages aren't indexed, that's a fix rather than a recommendation.",
     ],
     tableHeadLeft: 'What you usually get',
@@ -130,7 +130,7 @@ export const en: Content = {
         pageId: 'international-seo',
         title: 'Search across language markets',
         note:
-          'English, Spanish and Serbian handled directly — not translated and hoped for. The part most agencies quietly decline.',
+          'English, Spanish and Serbian handled directly, not translated and hoped for. The part most agencies quietly decline.',
         tiles: [
           { ix: '02.1', label: 'hreflang architecture and integrity' },
           { ix: '02.2', label: 'Market-by-market intent research' },
@@ -164,36 +164,37 @@ export const en: Content = {
   },
 
   multilingual: {
-    label: 'Multilingual SEO',
-    h2: 'Multilingual SEO, run by one person who speaks the languages.',
+    label: 'Markets and languages',
+    h2: 'Multilingual SEO',
     paras: [
-      "International SEO fails in the plumbing, not the prose. Return links that don't reciprocate, region codes that aren't valid, two locales competing for the same query, a migration that quietly orphans half a market. These are engineering faults, and they're invisible in a rankings report.",
-      "I work in English, Spanish and Serbian directly, which means market research and localisation decisions don't pass through a translator who has never seen a SERP.",
+      "Multilingual SEO fails in the plumbing, not the prose: return links that don't reciprocate, invalid region codes, two markets competing for the same query, or a migration that quietly orphans half a market. These are engineering faults, and they don't show up in a rankings report.",
+      "That's why one person who works in all three languages runs it: the same person who reviews the technical architecture researches how people search in each market and decides how to localise. Nothing passes through a translator who has never seen a SERP.",
     ],
-    matrixBar: 'hreflang return-link matrix — ',
+    matrixBar: 'hreflang return-link matrix: ',
     legend: ['return link valid', 'missing or invalid', 'self'],
-    langs: ['English — direct', 'Español — direct', 'Srpski — direct'],
-    langsSecondary: 'German, French, Nordics — native review',
+    langs: ['English, direct', 'Español, direct', 'Srpski, direct'],
+    langsSecondary: 'Português, German, French, Nordics, native review',
     directions: [
       {
         from: 'SR',
-        to: 'EU',
-        title: 'Serbian companies selling into Europe',
+        to: 'EU / US',
+        title: 'Serbian companies selling abroad',
         body:
-          'Export manufacturing, IT services, regional ecommerce. The search problem is in German, English and French — not in Serbian.',
+          'Export manufacturing, IT services, specialised equipment. The search problem is in English and German, not in Serbian.',
       },
       {
-        from: 'EU',
-        to: 'ES / LATAM',
-        title: 'European companies entering Spanish markets',
+        from: 'ES',
+        to: 'LATAM',
+        title: 'Spanish companies entering Latin America',
         body:
           'Spain and Latin America are not one market. Treating them as one is the single most common way this breaks.',
       },
       {
-        from: 'ES / LATAM',
-        to: 'EU',
-        title: 'Spanish-speaking companies entering Europe',
-        body: "The direction I've worked most, across law, heavy machinery, education and nutrition.",
+        from: 'EU',
+        to: 'LATAM',
+        title: 'European companies entering Spanish-speaking markets',
+        body:
+          'For teams that want to talk to a native of the market and understand how Spanish-speaking buyers really search, without relying on translations.',
       },
     ],
   },
@@ -202,7 +203,7 @@ export const en: Content = {
     label: 'Automation',
     h2: "Most of this runs without me. That's the point.",
     intro:
-      'Crawling, parsing, classifying and diffing are machine work, and they run nightly whether or not anyone is watching. Models handle the parts that need language — classifying intent, clustering entities, drafting schema — and every output is reviewed before it reaches your site. Judgement stays human. Volume does not.',
+      'Crawling, parsing, classifying and diffing are machine work, and they run nightly whether or not anyone is watching. Models handle the parts that need language (classifying intent, clustering entities, drafting schema) and every output is reviewed before it reaches your site. Judgement stays human. Volume does not.',
     dagBar: 'nightly pipeline',
     dagFoot:
       'The pipeline is the same whether or not I have repository access. With it, the output is a pull request. Without it, a documented change set your developers can apply and verify.',
@@ -272,7 +273,7 @@ export const en: Content = {
     label: 'How we work together',
     h2: 'Three ways in. The first one is how most people start.',
     intro:
-      "Two things separate these: whether the work has an end date, and whose desk the implementation lands on. Most clients begin with one scoped problem — it's the cheapest way to find out whether I'm any good — and move to an ongoing engagement once that's answered.",
+      "Two things separate these: whether the work has an end date, and whose desk the implementation lands on. Most clients begin with one scoped problem, which is the cheapest way to find out whether I'm any good, and move to an ongoing engagement once that's answered.",
     lanes: [
       {
         title: 'We fix one thing',
@@ -286,20 +287,20 @@ export const en: Content = {
         keyRight: 'then hands it over',
         keyRightSage: true,
         desc:
-          "One defined problem, one fixed price, one delivery date. A migration that broke the site, pages that stopped being indexed, an international setup that never worked — or a migration you haven't done yet and don't want to get wrong.",
+          "One defined problem, one fixed price, one delivery date. A migration that broke the site, pages that stopped being indexed, an international setup that never worked, or a migration you haven't done yet and don't want to get wrong.",
         chips: ['Fixed scope', 'Fixed fee', 'Fixed date', 'Evidence attached'],
       },
       {
         title: 'We run it',
         who: 'You have nobody doing search',
-        shape: 'ONGOING · NO END DATE',
+        shape: 'ONGOING · 12-MONTH MINIMUM',
         barSelf: 88,
         barClient: 12,
         barFade: true,
         keyLeft: 'Indexa does the work',
         keyRight: 'you approve',
         desc:
-          "We own organic search and keep owning it — strategy, technical work, content direction and the implementation itself, month after month. No handover, because there's no end.",
+          'We own organic search and keep owning it, with no end date: strategy, technical work, content direction and the implementation itself. Minimum contract of 12 months.',
         chips: ['Blocks 01–03', 'Nightly monitoring', 'Multi-market', 'Revenue reporting'],
       },
       {
@@ -309,12 +310,10 @@ export const en: Content = {
         shape: 'ONGOING · RENEWS MONTHLY',
         barSelf: 28,
         barClient: 72,
-        keyLeft: 'Indexa decides',
-        keyRight: 'your team does the work',
+        keyLeft: 'Indexa recommends',
+        keyRight: 'your team implements',
         desc:
-          "For in-house teams and the agencies working alongside them. Your people execute; I decide what's worth executing and review what ships.",
-        descEmphasis:
-          "It costs more than the lane where I do everything, because advisory can't be automated or delegated — it's the one thing that caps how many clients I can take.",
+          'For in-house teams and the agencies working alongside them. We recommend, your team implements, and together we decide which strategy to pursue.',
         chips: ['Roadmap priorities', 'Pre-migration review', 'Independent audit', 'Direct access'],
       },
     ],
@@ -325,7 +324,7 @@ export const en: Content = {
     label: 'Case results',
     h2: 'Every number here starts from a stated baseline.',
     intro:
-      '"+400% organic traffic" isn\'t a result. Four hundred percent of what, over what period, against what seasonal comparison — that\'s a result. Each engagement below shows where it started.',
+      '"+400% organic traffic" isn\'t a result. Four hundred percent of what, over what period, against what seasonal comparison: that\'s a result. Each engagement below shows where it started.',
     cases: [
       {
         id: 'case-saas',
@@ -342,7 +341,7 @@ export const en: Content = {
         sector: 'DUI defence law firm · regulated · Chile',
         from: '19.8',
         to: '8.5',
-        title: 'Off page two, onto page one — and 90% of the ad budget cut',
+        title: 'Off page two, onto page one, and 90% of the ad budget cut',
         basis:
           'Average position, six months against the previous six in Search Console. Impressions 9.23K → 17.9K. Google Ads spend reduced by 90% with client volume held.',
         inverted: true,
@@ -371,7 +370,7 @@ export const en: Content = {
     },
     ai: {
       sourceBold: 'Google Search Console',
-      source: ' — generative AI features',
+      source: ', generative AI features',
       beta: 'BETA',
       who: 'same engagement as case 01 · client anonymised',
       stats: [
@@ -384,8 +383,8 @@ export const en: Content = {
       ],
       chartLabel:
         "Daily impressions in Google's generative AI features across 201 days: around 168 a day through the first month, rising from late September to around 908 a day by late November and early December.",
-      axis: ['18 May', 'late Sept — the shift', '4 Dec 2026'],
-      foot: "Search Console reports appearances in Google's AI Overviews and AI Mode only \u2014 it says nothing about ChatGPT or Perplexity, and neither does this chart. Every point above is one day of exported Search Console data, not an estimate.",
+      axis: ['18 May', 'late Sept: the shift', '4 Dec 2026'],
+      foot: "Search Console reports appearances in Google's AI Overviews and AI Mode only; it says nothing about ChatGPT or Perplexity, and neither does this chart. Every point above is one day of exported Search Console data, not an estimate.",
     },
   },
 
@@ -394,10 +393,10 @@ export const en: Content = {
     h2: 'I build the tools I use on your account.',
     paras: [
       'Reportr is a reporting platform I built and run. It exists because client reporting used to cost me a working day per account, and the off-the-shelf options answered questions nobody had asked.',
-      'That\'s what the word "engineering" on this page rests on. Not a claim about methodology — a product you can sign up for and use, whether or not you ever hire me.',
+      'That\'s what the word "engineering" on this page rests on. Not a claim about methodology, a product you can sign up for and use, whether or not we ever work together.',
     ],
     cta: 'Look at Reportr',
-    graphBar: 'entity graph — what assistants read before they cite you',
+    graphBar: 'entity graph: what assistants read before they cite you',
     caps: [
       ['In your repository', 'Next.js, WordPress, Shopify, HubSpot. Branch, pull request, your review process.'],
       [
@@ -428,7 +427,7 @@ export const en: Content = {
     label: 'Contact',
     h2: 'Send me the site and the problem.',
     body:
-      "You'll get an honest read on whether it's a technical problem, a content problem, a competitive problem, or not a problem worth solving. If it's the last one I'll say so — that answer costs you nothing and saves us both a proposal.",
+      "The diagnosis is free and carries no commitment. You'll get an honest read on whether it's a technical problem, a content problem, a competitive problem, or not a problem worth solving. If it's the last one I'll say so; that answer costs you nothing and saves us both a proposal. If we work together afterwards, the full audit is built on that diagnosis and in general I don't charge for it separately.",
     email: 'sebastian@indexaseo.dev',
     linkedin: 'LinkedIn',
     copied: 'Address copied',

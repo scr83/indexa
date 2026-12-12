@@ -14,14 +14,14 @@ const technicalSeo: ServicePage = {
     title: 'Technical SEO Audit That Gets Implemented | Indexa',
     description:
       'A technical SEO audit whose findings get implemented, not filed: crawl, indexation, canonicals, Core Web Vitals and migrations, applied in your code.',
-    ogTitle: 'Technical SEO Audit — Findings That Get Implemented',
+    ogTitle: 'Technical SEO Audit: Findings That Get Implemented',
     ogDescription:
-      'Indexation, canonicals, Core Web Vitals and migrations — diagnosed and then actually implemented.',
+      'Indexation, canonicals, Core Web Vitals and migrations, diagnosed and then actually implemented.',
   },
   kicker: '01 · technical SEO',
   name: 'Technical SEO',
   h1: 'A technical SEO audit that ends in a merged change.',
-  sub: 'Crawl, indexation, canonicals, architecture and Core Web Vitals — diagnosed in a week, then fixed.',
+  sub: 'Crawl, indexation, canonicals, architecture and Core Web Vitals, diagnosed in a week, then fixed.',
   lede: 'Most technical audits end at a spreadsheet of findings, and the findings sit there because nobody on either side owns the implementation.',
   ledeEmphasis: 'This one ends with the change applied and verified.',
   ctaPrimary: 'Scope an audit',
@@ -33,7 +33,7 @@ const technicalSeo: ServicePage = {
     lines: [
       { n: '18', g: ' ', t: 'export async function generateMetadata({ params }) {' },
       { n: '19', g: '−', t: '  const canonical = `/${params.locale}/product/${params.slug}/`;', k: 'del' },
-      { n: '19', g: '+', t: '  // /product/ 301s to /products/ — a canonical must not', k: 'add' },
+      { n: '19', g: '+', t: '  // /product/ 301s to /products/: a canonical must not', k: 'add' },
       { n: '20', g: '+', t: '  // point at a redirect, so target the resolved path.', k: 'add' },
       { n: '21', g: '+', t: '  const canonical = `/${params.locale}/products/${params.slug}`;', k: 'add' },
       { n: '22', g: ' ', t: '  return { alternates: { canonical } };' },
@@ -70,7 +70,7 @@ const technicalSeo: ServicePage = {
     h2: 'A change set, not a document.',
     paras: [
       'If we have access to the repository, the work arrives as a pull request per fix, each one reviewable on its own and revertible on its own. Your team reads the diff and merges it, or does not.',
-      'If there is no repository to touch — a hosted platform, an agency that owns the build, a CMS with no version control — the same work arrives as a change set: every change written out exactly, in the order it has to be applied, with the reason and the way to verify it afterwards. Nothing in that document says "optimise" or "improve".',
+      'If there is no repository to touch (a hosted platform, an agency that owns the build, a CMS with no version control), the same work arrives as a change set: every change written out exactly, in the order it has to be applied, with the reason and the way to verify it afterwards. Nothing in that document says "optimise" or "improve".',
       'Either way there is a before and an after measured in Search Console, and the comparison uses matched periods. A six-month period compared against five months is how agencies manufacture a percentage, and it is the first thing to check in anyone else\'s case study, including ours.',
     ],
   },
@@ -94,7 +94,7 @@ const technicalSeo: ServicePage = {
       },
       {
         q: 'Is a technical audit worth it if our content is thin?',
-        a: 'Usually yes, but not always first. If the site is small, indexes cleanly and simply has nothing worth ranking, the technical work will not produce traffic and we will say so rather than sell it. The audit is worth it when there is demand the site is failing to capture — pages that exist, rank on page three, and are being held back by something structural.',
+        a: 'Usually yes, but not always first. If the site is small, indexes cleanly and simply has nothing worth ranking, the technical work will not produce traffic and we will say so rather than sell it. The audit is worth it when there is demand the site is failing to capture: pages that exist, rank on page three, and are being held back by something structural.',
       },
     ],
   },
@@ -126,14 +126,14 @@ const internationalSeo: ServicePage = {
     title: 'International and Multilingual SEO Consultant | Indexa',
     description:
       'International and multilingual SEO across English, Spanish and Serbian, handled directly rather than translated and hoped for. hreflang architecture, per-market intent research, cross-market cannibalisation and locale migrations.',
-    ogTitle: 'International SEO Consultant — Multilingual SEO',
+    ogTitle: 'International SEO Consultant: Multilingual SEO',
     ogDescription:
       'hreflang architecture, per-market intent, cannibalisation audits and locale migrations across three languages.',
   },
   kicker: '02 · international SEO',
   name: 'International SEO',
   h1: 'International SEO across English, Spanish and Serbian.',
-  sub: 'hreflang architecture, per-market intent, cannibalisation and locale migrations — in languages that are read, not run through a translator.',
+  sub: 'hreflang architecture, per-market intent, cannibalisation and locale migrations, in languages that are read, not run through a translator.',
   lede: 'Most multilingual SEO fails in one of two places: an hreflang set that does not validate, or market research done in one language and assumed to transfer.',
   ledeEmphasis: 'Both are avoidable, and both are extremely common.',
   ctaPrimary: 'Talk about your markets',
@@ -160,7 +160,7 @@ const internationalSeo: ServicePage = {
     paras: [
       'International SEO is two problems wearing one name. The first is technical: URL and domain strategy, an hreflang cluster that validates in both directions, canonicals that do not fight the locale, and migrations that do not strand a market. That part is engineering and it either holds or it does not.',
       'The second is that search intent does not translate. The highest-volume Spanish term for a product is frequently not the translation of the English one, and in Serbian the commercial term and the informational term are often the same word with a different modifier. Research done in one language and translated outward produces pages that are grammatically correct and commercially pointless.',
-      'English, Spanish and Serbian are handled here directly. Beyond those three the work is still possible, with a native reviewer in the loop for the copy — but the limit is stated rather than hidden, because an agency claiming twelve languages is claiming a translation vendor.',
+      'English, Spanish and Serbian are handled here directly. Beyond those three the work is still possible, with a native reviewer in the loop for the copy, but the limit is stated rather than hidden, because an agency claiming twelve languages is claiming a translation vendor.',
     ],
   },
   does: {
@@ -183,7 +183,7 @@ const internationalSeo: ServicePage = {
     label: 'what you get',
     h2: 'A cluster that validates, and research per market.',
     paras: [
-      'The technical half is delivered the same way as any other technical work: a pull request per change, or a documented change set if there is no repository. The hreflang cluster is verified after the change, not assumed — which means fetching every page in the cluster and confirming the set is complete and reciprocal.',
+      'The technical half is delivered the same way as any other technical work: a pull request per change, or a documented change set if there is no repository. The hreflang cluster is verified after the change, not assumed, which means fetching every page in the cluster and confirming the set is complete and reciprocal.',
       'The research half is delivered per market, not per keyword list. Each market gets the terms that carry commercial intent in that language, the pages that should own them, and the places where two of your own locales are already competing for the same query.',
       'Where a market is outside the three languages, the structure and research are still ours; the copy goes through a native reviewer before it ships. That is slower and it is said upfront.',
     ],
@@ -204,7 +204,7 @@ const internationalSeo: ServicePage = {
       },
       {
         q: 'Do we need a page in every language for every page we have?',
-        a: 'No, and symmetry for its own sake is a common mistake. hreflang describes a cluster of equivalents; a page with no equivalent simply has no cluster and a self-referencing canonical. Mirroring a page into a market with no search demand produces a near-duplicate and crawl waste rather than traffic. This site does exactly that — several pages here exist in one language only.',
+        a: 'No, and symmetry for its own sake is a common mistake. hreflang describes a cluster of equivalents; a page with no equivalent simply has no cluster and a self-referencing canonical. Mirroring a page into a market with no search demand produces a near-duplicate and crawl waste rather than traffic. This site does exactly that: several pages here exist in one language only.',
       },
       {
         q: 'Can you work in languages beyond those three?',
@@ -240,14 +240,14 @@ const seoConsulting: ServicePage = {
     title: 'SEO Consulting for Teams With Developers | Indexa',
     description:
       'SEO consulting for companies that already have engineers: prioritised roadmap, reviewed specifications, and support until implementation ships.',
-    ogTitle: 'SEO Consulting — Direction for Teams With Developers',
+    ogTitle: 'SEO Consulting: Direction for Teams With Developers',
     ogDescription:
       'A prioritised roadmap, reviewed specs, and someone in the room while your own team implements it.',
   },
   kicker: '03 · consulting',
   name: 'SEO consulting',
   h1: 'SEO consulting for teams that already have a developer.',
-  sub: 'The roadmap, the specifications and the review — your engineers do the shipping.',
+  sub: 'The roadmap, the specifications and the review: your engineers do the shipping.',
   lede: 'If you have the engineering capacity and still are not ranking, the missing piece is usually not effort. It is that nobody is deciding what not to do.',
   ledeEmphasis: 'That decision is what this buys.',
   ctaPrimary: 'Talk about your team',
@@ -272,7 +272,7 @@ const seoConsulting: ServicePage = {
     h2: 'The decisions, not the keystrokes.',
     paras: [
       'This is the engagement for a company with developers, a product team and possibly a content function, where the constraint is direction rather than capacity. The deliverable is a prioritised sequence of changes, each one specified precisely enough for your own engineer to implement without asking what was meant, and a standing slot to review what shipped.',
-      'It costs more per hour than having the work done for you, and that surprises people. The reason is that it is the hours themselves being bought — judgment applied to your specific situation — rather than execution that can be scheduled around. The trade is that your team keeps the knowledge and the velocity.',
+      'It costs more per hour than having the work done for you, and that surprises people. The reason is that it is the hours themselves being bought, judgment applied to your specific situation, rather than execution that can be scheduled around. The trade is that your team keeps the knowledge and the velocity.',
       'It is the wrong fit if there is nobody to implement. A roadmap handed to a company with no engineering capacity becomes the same findings document that technical audits usually become, and it is better to say that at the start than to bill for it.',
     ],
   },
@@ -312,15 +312,15 @@ const seoConsulting: ServicePage = {
     items: [
       {
         q: 'Why is consulting more expensive than having you do the work?',
-        a: 'Because the hours are the product. Execution can be batched, scheduled and partly automated; judgment applied to your particular situation cannot. You are also buying the thing that is hardest to replace — your team keeps the knowledge, which is cheaper over two years than renting it indefinitely.',
+        a: 'Because the hours are the product. Execution can be batched, scheduled and partly automated; judgment applied to your particular situation cannot. You are also buying the thing that is hardest to replace: your team keeps the knowledge, which is cheaper over two years than renting it indefinitely.',
       },
       {
         q: 'What if our developers disagree with the recommendation?',
-        a: 'Then the recommendation gets argued, and sometimes it loses. Your engineers know constraints that an outside consultant does not, and a specification that ignores them does not ship. What should not happen is a change being quietly dropped — that is what the review slot is for.',
+        a: 'Then the recommendation gets argued, and sometimes it loses. Your engineers know constraints that an outside consultant does not, and a specification that ignores them does not ship. What should not happen is a change being quietly dropped; that is what the review slot is for.',
       },
       {
         q: 'Can this turn into you doing the implementation?',
-        a: 'Yes, and it often does for a specific piece — a migration, an hreflang rebuild, something with a hard deadline. That becomes a scoped project with its own start and end rather than being absorbed into the consulting hours, so both sides can see what it cost.',
+        a: 'Yes, and it often does for a specific piece: a migration, an hreflang rebuild, something with a hard deadline. That becomes a scoped project with its own start and end rather than being absorbed into the consulting hours, so both sides can see what it cost.',
       },
     ],
   },
@@ -352,14 +352,14 @@ const programmaticSeo: ServicePage = {
     title: 'Programmatic SEO From Your Own Data | Indexa',
     description:
       'Programmatic SEO built from a dataset you already own: template and data model design, indexation control at volume, and when it does not apply.',
-    ogTitle: 'Programmatic SEO — Pages Generated From Your Own Data',
+    ogTitle: 'Programmatic SEO: Pages Generated From Your Own Data',
     ogDescription:
       'Template and data model design, indexation control at volume, and when not to do it at all.',
   },
   kicker: '04 · programmatic SEO',
   name: 'Programmatic SEO',
   h1: 'Programmatic SEO, built from your own data.',
-  sub: 'Hundreds of pages from one template and a dataset — where the demand is real and the authority exists to index them.',
+  sub: 'Hundreds of pages from one template and a dataset, where the demand is real and the authority exists to index them.',
   lede: 'Programmatic SEO works when three things are true at once: you own a dataset, there is search demand mapped to its shape, and the domain has enough authority for Google to index the volume.',
   ledeEmphasis: 'When one of those is missing it produces a penalty, not traffic.',
   ctaPrimary: 'Check whether it applies',
@@ -407,7 +407,7 @@ const programmaticSeo: ServicePage = {
     label: 'what you get',
     h2: 'A template, the rules around it, and a kill switch.',
     paras: [
-      'The template and data binding are built and handed over as code. The rules that decide which combinations get a page — and which are excluded for being thin — are part of the deliverable and explicit, because they are the thing that will need tuning once real data arrives.',
+      'The template and data binding are built and handed over as code. The rules that decide which combinations get a page, and which are excluded for being thin, are part of the deliverable and explicit, because they are the thing that will need tuning once real data arrives.',
       'Indexation is controlled from the start rather than cleaned up later. That means the generated set is released in tranches with coverage monitored between them, so a problem shows up at a hundred pages rather than at two thousand.',
     ],
   },
@@ -435,7 +435,7 @@ const programmaticSeo: ServicePage = {
     items: [
       {
         q: 'How many pages is worth doing this for?',
-        a: 'If the answer is under about fifty, write them by hand — the template, the data model and the monitoring cost more than the pages save. Above a few hundred it starts to pay for itself, assuming each page has something genuinely different on it. The number that matters is not how many you can generate but how many have real content and real demand.',
+        a: 'If the answer is under about fifty, write them by hand: the template, the data model and the monitoring cost more than the pages save. Above a few hundred it starts to pay for itself, assuming each page has something genuinely different on it. The number that matters is not how many you can generate but how many have real content and real demand.',
       },
       {
         q: 'Will Google treat generated pages as spam?',

@@ -13,7 +13,7 @@ export const sr: Content = {
   meta: {
     title: 'SEO optimizacija i tehnički SEO | Indexa Beograd',
     description:
-      'Tehnička i višejezična SEO optimizacija na engleskom, španskom i srpskom. Međunarodna SEO arhitektura, migracije i indeksiranje — implementirano u vašem kodu, a ne predato kao lista preporuka.',
+      'Tehnička i višejezična SEO optimizacija na engleskom, španskom i srpskom. Međunarodna SEO arhitektura, migracije i indeksiranje, implementirano u vašem kodu, a ne predato kao lista preporuka.',
     ogTitle: 'SEO optimizacija i tehnički SEO | Indexa Beograd',
     ogDescription: 'Tehnička i višejezična SEO optimizacija, implementirana u vašem kodu.',
     ogLocale: 'sr_RS',
@@ -61,16 +61,16 @@ export const sr: Content = {
     h1: 'SEO optimizacija koja se piše u kodu.',
     sub: 'Tehnički i višejezični SEO za kompanije čiji prihod zavisi od pretrage.',
     lede:
-      'Većina problema sa vidljivošću u pretrazi ne rešava se objavljivanjem još sadržaja. Oni leže u tome kako je sajt napravljen, kako barata jezicima i šta Google i AI asistenti zaista mogu da pročitaju sa njega. Te probleme pronalazim alatima koje sam sâm napravio, a onda ih rešavam — umesto da vam pošaljem izveštaj i poželim sreću.',
+      'Većina problema sa vidljivošću u pretrazi ne rešava se objavljivanjem još sadržaja. Oni leže u tome kako je sajt napravljen, kako barata jezicima i šta Google i AI asistenti zaista mogu da pročitaju sa njega. Te probleme pronalazim alatima koje sam sâm napravio, a onda ih rešavam, umesto da vam pošaljem izveštaj i poželim sreću.',
     ledeEmphasis: 'Razgovarate sa osobom koja radi posao, od početka do kraja.',
     ctaPrimary: 'Zakažite tehničku analizu',
     ctaSecondary: 'Šta je uključeno',
     metaLineBold: 'Beograd',
-    metaLine: ' · radimo za Evropu i Latinsku Ameriku',
+    metaLine: ' · klijenti u Čileu, Danskoj i Australiji',
     credentialsBold: '6 godina',
     credentials: ' iskustva · SEMrush i HubSpot sertifikati (on-page i tehnički SEO) · Google sertifikat za Google Ads',
     panelFile: 'app/layout.tsx',
-    panelFileNote: ' — hreflang cluster',
+    panelFileNote: ', hreflang cluster',
     panelChip: '8 tržišta',
     panelStat: '14/23',
     panelFoot:
@@ -90,7 +90,7 @@ export const sr: Content = {
     label: 'Pristup',
     h2: 'Većina agencija ume da kaže šta ne valja. Mnogo manje njih ume to da popravi.',
     paras: [
-      'Tehnički audit se obično završava tamo gde počinje teži deo — lista nalaza predata development timu koji ima sopstveni plan, sopstvene prioritete i nijedan poseban razlog da veruje onome ko je tu listu napisao. Šest meseci kasnije polovina je i dalje nerešena.',
+      'Tehnički audit se obično završava tamo gde počinje teži deo: lista nalaza predata development timu koji ima sopstveni plan, sopstvene prioritete i nijedan poseban razlog da veruje onome ko je tu listu napisao. Šest meseci kasnije polovina je i dalje nerešena.',
       'Ja radim obrnuto. Čitam kôd, pokrećem obilaske sajta, pišem skripte za migraciju i sprovodim izmene. Kada je način na koji je sajt napravljen razlog zašto stranice nisu indeksirane, to je ispravka, a ne preporuka.',
     ],
     tableHeadLeft: 'Šta obično dobijate',
@@ -136,7 +136,7 @@ export const sr: Content = {
         tier: '02 · specijalnost',
         title: 'Pretraga na više jezičkih tržišta',
         note:
-          'Engleski, španski i srpski rade se direktno — ne prevode se uz nadu da će proći. Deo posla koji većina agencija tiho odbija.',
+          'Engleski, španski i srpski rade se direktno, ne prevode se uz nadu da će proći. Deo posla koji većina agencija tiho odbija.',
         tiles: [
           { ix: '02.1', label: 'hreflang arhitektura i integritet' },
           { ix: '02.2', label: 'Istraživanje namere po tržištu' },
@@ -169,36 +169,37 @@ export const sr: Content = {
   },
 
   multilingual: {
-    label: 'Višejezični SEO',
-    h2: 'Višejezični SEO koji vodi jedna osoba koja govori te jezike.',
+    label: 'Tržišta i jezici',
+    h2: 'Višejezični SEO',
     paras: [
-      'Međunarodni SEO pada na instalacijama, ne na tekstu. Povratne veze koje ne uzvraćaju, nevažeći kodovi regiona, dve lokalizacije koje se takmiče za isti upit, migracija koja tiho ostavi pola tržišta bez veze. To su inženjerske greške i nevidljive su u izveštaju o pozicijama.',
-      'Radim direktno na engleskom, španskom i srpskom, što znači da istraživanje tržišta i odluke o lokalizaciji ne prolaze kroz prevodioca koji nikada nije video SERP.',
+      'Višejezični SEO ne pada na tekstu, već na instalacijama: povratne veze koje ne uzvraćaju, nevažeći kodovi regiona, dva tržišta koja se takmiče za isti upit ili migracija koja tiho ostavi pola tržišta bez veze. To su inženjerske greške i nevidljive su u izveštaju o pozicijama.',
+      'Zato ga vodi jedna osoba koja radi na sva tri jezika: ista osoba koja pregleda tehničku arhitekturu istražuje kako ljudi pretražuju na svakom tržištu i odlučuje kako da lokalizuje. Ništa ne prolazi kroz prevodioca koji nikada nije video SERP.',
     ],
-    matrixBar: 'matrica hreflang povratnih veza — ',
+    matrixBar: 'matrica hreflang povratnih veza: ',
     legend: ['povratna veza važeća', 'nedostaje ili nevažeća', 'sama na sebe'],
-    langs: ['Engleski — direktno', 'Španski — direktno', 'Srpski — direktno'],
-    langsSecondary: 'Nemački, francuski, nordijski — uz izvornog govornika',
+    langs: ['Engleski, direktno', 'Španski, direktno', 'Srpski, direktno'],
+    langsSecondary: 'Portugalski, nemački, francuski, nordijski, uz izvornog govornika',
     directions: [
       {
         from: 'SR',
-        to: 'EU',
-        title: 'Srpske kompanije koje prodaju u Evropi',
+        to: 'EU / US',
+        title: 'Srpske kompanije koje prodaju u inostranstvu',
         body:
-          'Izvozna proizvodnja, IT usluge, regionalni ecommerce. Problem sa pretragom je na nemačkom, engleskom i francuskom — ne na srpskom.',
+          'Izvozna proizvodnja, IT usluge, specijalizovana oprema. Problem sa pretragom je na engleskom i nemačkom, ne na srpskom.',
       },
       {
-        from: 'EU',
-        to: 'ES / LATAM',
-        title: 'Evropske kompanije koje ulaze na španska tržišta',
+        from: 'ES',
+        to: 'LATAM',
+        title: 'Španske kompanije koje ulaze u Latinsku Ameriku',
         body:
           'Španija i Latinska Amerika nisu jedno tržište. Tretirati ih kao jedno je najčešći način na koji ovo pukne.',
       },
       {
-        from: 'ES / LATAM',
-        to: 'EU',
-        title: 'Kompanije sa španskog govornog područja koje ulaze u Evropu',
-        body: 'Pravac u kojem sam najviše radio — pravo, teška mehanizacija, obrazovanje i nutricionizam.',
+        from: 'EU',
+        to: 'LATAM',
+        title: 'Evropske kompanije koje ulaze na španskogovorna tržišta',
+        body:
+          'Za one koji žele da razgovaraju sa izvornim govornikom tržišta i da razumeju kako kupci koji govore španski zaista pretražuju, bez oslanjanja na prevode.',
       },
     ],
   },
@@ -207,7 +208,7 @@ export const sr: Content = {
     label: 'Automatizacija',
     h2: 'Najveći deo ovoga radi bez mene. To je i poenta.',
     intro:
-      'Obilazak sajta, obrada, klasifikacija i poređenje su mašinski posao i rade svake noći, bez obzira na to da li neko gleda. Modeli preuzimaju delove kojima treba jezik — klasifikaciju namere, grupisanje entiteta, pripremu strukturiranih podataka — a svaki rezultat prolazi kroz pregled pre nego što stigne na vaš sajt. Procena ostaje ljudska. Količina ne.',
+      'Obilazak sajta, obrada, klasifikacija i poređenje su mašinski posao i rade svake noći, bez obzira na to da li neko gleda. Modeli preuzimaju delove kojima treba jezik (klasifikaciju namere, grupisanje entiteta, pripremu strukturiranih podataka), a svaki rezultat prolazi kroz pregled pre nego što stigne na vaš sajt. Procena ostaje ljudska. Količina ne.',
     dagBar: 'noćni proces',
     dagFoot:
       'Proces je isti bez obzira na to da li imam pristup kodu. Sa pristupom, rezultat je izmena koju sprovodim sâm. Bez njega, dokumentovan skup izmena koji vaši programeri mogu da primene i provere.',
@@ -277,7 +278,7 @@ export const sr: Content = {
     label: 'Kako sarađujemo',
     h2: 'Tri načina da počnemo. Prvim kreće većina.',
     intro:
-      'Dve stvari ih razdvajaju: da li posao ima rok završetka i na čijem stolu završava implementacija. Većina klijenata kreće od jednog jasno definisanog problema — to je najjeftiniji način da proverite da li valjam — pa pređe na stalnu saradnju kada dobiju odgovor.',
+      'Dve stvari ih razdvajaju: da li posao ima rok završetka i na čijem stolu završava implementacija. Većina klijenata kreće od jednog jasno definisanog problema, što je najjeftiniji način da proverite da li valjam, pa pređe na stalnu saradnju kada dobiju odgovor.',
     lanes: [
       {
         title: 'Rešavamo jednu stvar',
@@ -291,20 +292,20 @@ export const sr: Content = {
         keyRight: 'pa ga predaje',
         keyRightSage: true,
         desc:
-          'Jedan definisan problem, jedna fiksna cena, jedan rok isporuke. Migracija koja je pokvarila sajt, stranice koje su prestale da se indeksiraju, međunarodna postavka koja nikada nije radila — ili migracija koju tek treba da uradite i ne želite da pogrešite.',
+          'Jedan definisan problem, jedna fiksna cena, jedan rok isporuke. Migracija koja je pokvarila sajt, stranice koje su prestale da se indeksiraju, međunarodna postavka koja nikada nije radila, ili migracija koju tek treba da uradite i ne želite da pogrešite.',
         chips: ['Fiksni obim', 'Fiksna cena', 'Fiksni rok', 'Sa dokazima'],
       },
       {
         title: 'Vodimo ceo SEO',
         who: 'Nemate nikoga ko radi pretragu',
-        shape: 'STALNO · BEZ ROKA',
+        shape: 'STALNO · MINIMUM 12 MESECI',
         barSelf: 88,
         barClient: 12,
         barFade: true,
         keyLeft: 'Indexa radi posao',
         keyRight: 'vi odobravate',
         desc:
-          'Preuzimamo organsku pretragu i nastavljamo da je vodimo — strategija, tehnički posao, pravac sadržaja i sama implementacija, iz meseca u mesec. Nema predaje, jer nema ni kraja.',
+          'Preuzimamo organsku pretragu i nastavljamo da je vodimo, bez roka završetka: strategija, tehnički posao, pravac sadržaja i sama implementacija. Minimalni ugovor je 12 meseci.',
         chips: ['Blokovi 01–03', 'Noćno praćenje', 'Više tržišta', 'Izveštaj o prihodu'],
       },
       {
@@ -314,12 +315,10 @@ export const sr: Content = {
         shape: 'STALNO · OBNAVLJA SE MESEČNO',
         barSelf: 28,
         barClient: 72,
-        keyLeft: 'Indexa odlučuje',
-        keyRight: 'vaš tim radi posao',
+        keyLeft: 'Indexa preporučuje',
+        keyRight: 'vaš tim sprovodi',
         desc:
-          'Za interne timove i agencije koje rade uz njih. Vaši ljudi izvršavaju; ja odlučujem šta vredi izvršiti i pregledam šta ide u objavu.',
-        descEmphasis:
-          'Košta više od opcije u kojoj radim sve, jer se savetovanje ne može automatizovati ni delegirati — to je jedina stvar koja ograničava koliko klijenata mogu da primim.',
+          'Za interne timove i agencije koje rade uz njih. Mi preporučujemo, vaš tim sprovodi, a zajedno odlučujemo koju strategiju slediti.',
         chips: ['Prioriteti plana', 'Pregled pre migracije', 'Nezavisni audit', 'Direktan pristup'],
       },
     ],
@@ -330,7 +329,7 @@ export const sr: Content = {
     label: 'Rezultati',
     h2: 'Svaki broj ovde polazi od navedene početne vrednosti.',
     intro:
-      '„+400% organskog saobraćaja“ nije rezultat. Četiristo posto od čega, u kom periodu, u poređenju sa kojom sezonom — to je rezultat. Svaka saradnja ispod pokazuje odakle je krenula.',
+      '„+400% organskog saobraćaja“ nije rezultat. Četiristo posto od čega, u kom periodu, u poređenju sa kojom sezonom: to je rezultat. Svaka saradnja ispod pokazuje odakle je krenula.',
     cases: [
       {
         id: 'case-saas',
@@ -347,7 +346,7 @@ export const sr: Content = {
         sector: 'Advokatska kancelarija · regulisana delatnost · Čile',
         from: '19,8',
         to: '8,5',
-        title: 'Sa druge na prvu stranu — uz 90% manji budžet za oglase',
+        title: 'Sa druge na prvu stranu, uz 90% manji budžet za oglase',
         basis:
           'Prosečna pozicija, šest meseci naspram prethodnih šest u Search Console-u. Impresije 9,23K → 17,9K. Budžet za Google oglase smanjen za 90%, uz nepromenjen broj klijenata.',
         inverted: true,
@@ -376,7 +375,7 @@ export const sr: Content = {
     },
     ai: {
       sourceBold: 'Google Search Console',
-      source: ' \u2014 funkcije generativne veštačke inteligencije',
+      source: ', funkcije generativne veštačke inteligencije',
       beta: 'BETA',
       who: 'ista saradnja kao slučaj 01 · klijent anonimizovan',
       stats: [
@@ -386,8 +385,8 @@ export const sr: Content = {
       ],
       chartLabel:
         'Dnevne impresije u Google funkcijama generativne veštačke inteligencije kroz 201 dan: oko 168 dnevno tokom prvog meseca, uz rast od kraja septembra do oko 908 dnevno krajem novembra i početkom decembra.',
-      axis: ['18. maj', 'kraj septembra \u2014 prelom', '4. dec 2026.'],
-      foot: 'Search Console prikazuje pojavljivanja samo u Google AI pregledima i AI režimu \u2014 ne govori ništa o ChatGPT-u ili Perplexity-ju, pa ni ovaj grafik. Svaka tačka iznad je jedan dan izvezenih podataka iz Search Console-a, ne procena.',
+      axis: ['18. maj', 'kraj septembra: prelom', '4. dec 2026.'],
+      foot: 'Search Console prikazuje pojavljivanja samo u Google AI pregledima i AI režimu; ne govori ništa o ChatGPT-u ili Perplexity-ju, pa ni ovaj grafik. Svaka tačka iznad je jedan dan izvezenih podataka iz Search Console-a, ne procena.',
     },
   },
 
@@ -396,10 +395,10 @@ export const sr: Content = {
     h2: 'Sâm pravim alate koje koristim na vašem nalogu.',
     paras: [
       'Reportr je platforma za izveštavanje koju sam napravio i koju održavam. Postoji zato što me je izveštavanje po klijentu ranije koštalo radnog dana, a gotova rešenja su odgovarala na pitanja koja niko nije postavio.',
-      'Na tome stoji reč „inženjering“ na ovoj stranici. Nije tvrdnja o metodologiji — to je proizvod na koji možete da se prijavite i koristite ga, bez obzira na to da li me ikada angažujete.',
+      'Na tome stoji reč „inženjering“ na ovoj stranici. Nije tvrdnja o metodologiji, to je proizvod na koji možete da se prijavite i koristite ga, bez obzira na to da li ćemo ikada raditi zajedno.',
     ],
     cta: 'Pogledajte Reportr',
-    graphBar: 'graf entiteta — šta asistenti čitaju pre nego što vas citiraju',
+    graphBar: 'graf entiteta: šta asistenti čitaju pre nego što vas citiraju',
     caps: [
       ['U vašem kodu', 'Next.js, WordPress, Shopify, HubSpot. Grana, izmena, vaš proces pregleda.'],
       [
@@ -433,7 +432,7 @@ export const sr: Content = {
     label: 'Kontakt',
     h2: 'Pošaljite mi sajt i problem.',
     body:
-      'Dobićete iskrenu procenu da li je u pitanju tehnički problem, problem sadržaja, problem konkurencije ili problem koji ne vredi rešavati. Ako je ovo poslednje, reći ću vam — taj odgovor vas ne košta ništa i obojici štedi jednu ponudu.',
+      'Dijagnostika je besplatna i bez obaveze. Dobićete iskrenu procenu da li je u pitanju tehnički problem, problem sadržaja, problem konkurencije ili problem koji ne vredi rešavati. Ako je ovo poslednje, reći ću vam; taj odgovor vas ne košta ništa i obojici štedi jednu ponudu. Ako posle toga radimo zajedno, kompletan audit se gradi na toj dijagnostici i uglavnom ga ne naplaćujem posebno.',
     email: 'sebastian@indexaseo.dev',
     linkedin: 'LinkedIn',
     copied: 'Adresa kopirana',

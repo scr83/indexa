@@ -10,13 +10,13 @@ const industryEcommerce: BlockPage = {
     title: 'Ecommerce SEO: technical SEO for stores | Indexa',
     description:
       'Technical SEO for online stores: faceted navigation, canonicals, product structured data and crawl budget on large catalogues, applied in your code.',
-    ogTitle: 'Ecommerce SEO — a catalogue that is crawled, indexed and understood',
+    ogTitle: 'Ecommerce SEO: a catalogue that is crawled, indexed and understood',
     ogDescription: 'Facets, pagination, variants, product data and crawl budget for online stores.',
   },
   kicker: 'Ecommerce SEO',
   name: 'Ecommerce SEO',
   h1: 'Ecommerce SEO that gets the catalogue crawled, indexed and understood.',
-  sub: 'Facets, pagination, variants, product data and crawl budget — the technical problems a store creates for itself as it grows.',
+  sub: 'Facets, pagination, variants, product data and crawl budget: the technical problems a store creates for itself as it grows.',
   schema: 'service',
   blocks: [
     {
@@ -83,14 +83,14 @@ const industryMachinery: BlockPage = {
     title: 'SEO for industrial machinery | Indexa',
     description:
       'Technical SEO for industrial machinery makers and distributors: specification pages, multilingual catalogues and searches by model and spare part.',
-    ogTitle: 'SEO for industrial machinery — every machine found by its model',
+    ogTitle: 'SEO for industrial machinery: every machine found by its model',
     ogDescription:
       'Technical datasheets, spare parts, multilingual catalogues and measurable quote requests.',
   },
   kicker: 'SEO for industrial machinery',
   name: 'Industrial machinery',
   h1: 'SEO for industrial machinery: every machine found by its model.',
-  sub: 'Technical pages, catalogues with hundreds of models, spare parts and export markets — for buyers who search precisely and decide slowly.',
+  sub: 'Technical pages, catalogues with hundreds of models, spare parts and export markets, for buyers who search precisely and decide slowly.',
   schema: 'service',
   blocks: [
     {
@@ -157,14 +157,14 @@ const industryEducation: BlockPage = {
     title: 'SEO for education institutions | Indexa',
     description:
       'Technical SEO for schools, colleges and universities: programme pages, admissions, structured data and migrations that keep rankings intact.',
-    ogTitle: 'SEO for education institutions — every programme found',
+    ogTitle: 'SEO for education institutions: every programme found',
     ogDescription:
       'Programmes, admissions, campuses and intakes: architecture and technical SEO for education sites.',
   },
   kicker: 'SEO for education institutions',
   name: 'Education institutions',
   h1: 'SEO for education institutions: every programme found.',
-  sub: 'Programmes, admissions, campuses and intakes — large sites, many authors and demand peaks that do not wait.',
+  sub: 'Programmes, admissions, campuses and intakes: large sites, many authors and demand peaks that do not wait.',
   schema: 'service',
   blocks: [
     {
@@ -679,8 +679,8 @@ const pricing: BlockPage = {
         'The price also depends on the engagement type: a piece of work with an end date, an ongoing one where I run the search, or consulting where your team executes.',
       items: [
         'We fix one thing: a defined problem, fixed scope and a delivery date. Quoted per piece of work.',
-        'I run it: ongoing, with no end date. I take charge of organic search and it renews month to month.',
-        'I guide your team: consulting. Your people execute; I decide what is worth executing and review what comes out.',
+        'We run it: ongoing, with no end date and a minimum contract of 12 months. We take charge of organic search.',
+        'We guide your team: consulting. We recommend, your team implements, and together we decide which strategy to pursue.',
       ],
     },
     {
