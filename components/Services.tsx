@@ -7,7 +7,7 @@ import { pathFor, type PageId } from '@/lib/routes';
    AND calling it commodity is the positioning move.
 
    Each band head now links to the service page that argues it. This is the
-   main in-body route into those pages — the nav deliberately stays at five
+   main in-body route into those pages, the nav deliberately stays at five
    items, so the cluster closes from the section that makes the case rather
    than from a crowded bar. A band whose page does not exist in this locale
    renders without a link. */

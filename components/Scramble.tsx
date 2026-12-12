@@ -6,9 +6,9 @@ const GLYPHS = '0123456789<>/\\{}[]#$%&*+=_|~^';
 
 interface Props {
   text: string;
-  /** ms between frames — higher is a slower churn */
+  /** ms between frames, higher is a slower churn */
   tick?: number;
-  /** frames of delay added per character — higher is a slower sweep */
+  /** frames of delay added per character, higher is a slower sweep */
   stagger?: number;
   className?: string;
 }
@@ -18,7 +18,7 @@ interface Props {
  *
  * Every character is measured and frozen to its final rendered width before
  * the animation starts, grouped per word so line breaks never move. Verified
- * at zero layout shift — which matters on a page selling technical SEO.
+ * at zero layout shift, which matters on a page selling technical SEO.
  *
  * The real text is server-rendered, so crawlers and no-JS visitors see the
  * headline, never the scrambled state.
@@ -35,7 +35,7 @@ export default function Scramble({ text, tick = 48, stagger = 1.25, className }:
     const chars: { node: HTMLSpanElement; real: string }[] = [];
     const wordSpans: HTMLSpanElement[] = [];
 
-    /* Pass 1 — build the word boxes holding real, unsplit text, so each one
+    /* Pass 1, build the word boxes holding real, unsplit text, so each one
        can be measured as the browser actually shapes it. */
     el.textContent = '';
     words.forEach((word, wi) => {
@@ -49,7 +49,7 @@ export default function Scramble({ text, tick = 48, stagger = 1.25, className }:
     });
     const naturalWordWidths = wordSpans.map((w) => w.getBoundingClientRect().width);
 
-    /* Pass 2 — split each word into per-character cells. A random glyph is
+    /* Pass 2, split each word into per-character cells. A random glyph is
        wider than the letter it replaces, so each character needs its own
        fixed-width box or the word grows mid-animation. */
     const charsByWord: HTMLSpanElement[][] = [];
@@ -69,7 +69,7 @@ export default function Scramble({ text, tick = 48, stagger = 1.25, className }:
     });
     const charWidths = chars.map((c) => c.node.getBoundingClientRect().width);
 
-    /* Pass 3 — freeze, scaled back to the word's natural width.
+    /* Pass 3, freeze, scaled back to the word's natural width.
        Per-character boxes lose the kerning and the letter-spacing that apply
        *between* glyphs in a normal text run, so their widths sum to slightly
        more than the word really occupies. Left uncorrected that pushed a word

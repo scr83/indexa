@@ -4,7 +4,7 @@ import type { CasePage } from '../types';
    number formatting throughout: comma for the decimal mark and a full stop
    for thousands, so 1.472 and 7,79K and 94,7%.
 
-   The CTR row is published here too, with the same explanation — it fell
+   The CTR row is published here too, with the same explanation, it fell
    because impressions grew faster than clicks. Dropping the row in one
    language and keeping it in the other would make the two versions say
    different things about the same client. */

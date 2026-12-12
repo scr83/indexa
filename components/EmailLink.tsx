@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from 'react';
  * An email link that cannot fail silently.
  *
  * A bare `mailto:` does nothing at all on a device with no mail client
- * registered — no error, no prompt, no indication that anything was meant to
+ * registered, no error, no prompt, no indication that anything was meant to
  * happen. On the primary call to action of a consultancy site that is a lost
  * enquiry, and the visitor blames the site rather than their machine.
  *
@@ -15,7 +15,7 @@ import { useEffect, useRef, useState } from 'react';
  * copies the address to the clipboard and says so. If the mail client opens,
  * the copy is harmless; if it does not, the address is already in hand.
  *
- * Nothing is prevented or intercepted — no preventDefault — because the
+ * Nothing is prevented or intercepted, no preventDefault, because the
  * native behaviour is the preferred one when it works.
  */
 export default function EmailLink({
@@ -50,7 +50,7 @@ export default function EmailLink({
   return (
     /* The wrapper exists so the confirmation can be taken out of flow. An
        inline message pushed the LinkedIn button 108px to the right when it
-       appeared — introducing a layout shift while announcing a click is the
+       appeared, introducing a layout shift while announcing a click is the
        wrong trade on any page, and a worse one here. */
     <span className="email-link">
       <a className={className} href={`mailto:${email}`} onClick={copy}>

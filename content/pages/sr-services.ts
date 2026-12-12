@@ -3,8 +3,8 @@ import { srMoreServices } from './sr-more-services';
 
 /* Serbian service pages.
 
-   Terminology follows what is already settled in content/sr.ts — izmena u
-   kodu, skup izmena, obilazak sajta, prosečna pozicija — so the whole site
+   Terminology follows what is already settled in content/sr.ts, izmena u
+   kodu, skup izmena, obilazak sajta, prosečna pozicija, so the whole site
    reads as one voice. Like the Serbian home page, these are written in the
    first person singular rather than the English "we": in this market the
    buyer is hiring a named person, and the existing copy already does that.

@@ -12,9 +12,9 @@
  */
 /* Playwright is intentionally not a dependency of this project: adding it
    would make every Vercel build download browser binaries it never uses. It
-   is resolved at run time through createRequire — ESM's own resolver ignores
+   is resolved at run time through createRequire, ESM's own resolver ignores
    NODE_PATH, so a globally installed Playwright would not be found without
-   it — and reports an instruction rather than a stack trace when missing. */
+   it, and reports an instruction rather than a stack trace when missing. */
 import { createRequire } from 'node:module';
 
 let chromium;
@@ -149,8 +149,8 @@ const note = (ok, msg) => { if (!ok) fail.push(msg); };
     note(!!icon, `${route}: no favicon declared`);
 
     /* Every mailto needs its clipboard fallback. A bare mailto does nothing
-       at all on a device with no mail client registered — no error, no
-       prompt — so the site's main call to action fails in silence. */
+       at all on a device with no mail client registered, no error, no
+       prompt, so the site's main call to action fails in silence. */
     const mailtos = await page.$$eval('a[href^="mailto:"]', (as) =>
       as.map((a) => ({
         href: a.getAttribute('href'),
@@ -195,7 +195,7 @@ const note = (ok, msg) => { if (!ok) fail.push(msg); };
     hrefs.forEach((h) => allLinks.add(h.split('#')[0] || '/'));
 
     /* Overflow and side gutter at several widths. The gutter check exists
-       because `.pad{padding:92px 0}` — a shorthand — silently cancelled
+       because `.pad{padding:92px 0}`, a shorthand, silently cancelled
        `.wrap`'s own `padding:0 40px`, and content sat flush against the
        screen edge at every width under ~1240px. Nothing overflowed, so an
        overflow-only check saw a healthy page. */
@@ -216,7 +216,7 @@ const note = (ok, msg) => { if (!ok) fail.push(msg); };
         });
         return bad;
       });
-      note(flush.length === 0, `${route}: content flush to the edge at ${w}px — ${flush.join(' ')}`);
+      note(flush.length === 0, `${route}: content flush to the edge at ${w}px, ${flush.join(' ')}`);
     }
     await page.setViewportSize({ width: 1440, height: 900 });
 
@@ -336,9 +336,9 @@ const note = (ok, msg) => { if (!ok) fail.push(msg); };
 
   console.log('\n' + '='.repeat(60));
   if (fail.length === 0) {
-    console.log(`PASS — ${ROUTES.length} routes, ${allLinks.size} internal links, all checks clean.`);
+    console.log(`PASS, ${ROUTES.length} routes, ${allLinks.size} internal links, all checks clean.`);
   } else {
-    console.log(`FAIL — ${fail.length} problem(s):`);
+    console.log(`FAIL, ${fail.length} problem(s):`);
     fail.forEach((f) => console.log('  ✗ ' + f));
     process.exitCode = 1;
   }

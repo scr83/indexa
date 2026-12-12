@@ -59,7 +59,7 @@ export interface CaseStudy {
   to: string;
   title: string;
   basis: string;
-  /** descending metric — a fall is the win, so it renders in sage */
+  /** descending metric, a fall is the win, so it renders in sage */
   inverted?: boolean;
   spark: string;
 }
@@ -82,8 +82,8 @@ export interface FeaturedResult {
 }
 
 /* The AI-visibility panel reports exported Search Console data for one
-   engagement. It deliberately states what it does not measure — Search
-   Console sees Google's AI Overviews and AI Mode and nothing else — which
+   engagement. It deliberately states what it does not measure, Search
+   Console sees Google's AI Overviews and AI Mode and nothing else, which
    is why the panel is credible where a three-engine bar chart would not be. */
 export interface AiPanel {
   source: string;
@@ -209,10 +209,10 @@ export interface Content {
     ai: AiPanel;
   };
 
-  /** "When SEO needs engineering" — sits between the machine and the lanes. */
+  /** "When SEO needs engineering", sits between the machine and the lanes. */
   engineering: { label: string; h2: string; intro: string; cards: { tag: string; title: string; body: string }[] };
 
-  /** "What I don't do" — sits between the tooling band and the contact band. */
+  /** "What I don't do", sits between the tooling band and the contact band. */
   limits: { label: string; h2: string; items: string[] };
 
   tools: {
@@ -239,8 +239,8 @@ export interface Content {
 }
 
 /* ───────────────────────── subpages ─────────────────────────
-   Service and case pages share the home page's visual vocabulary — the
-   diff panel, the tiles, the case cards, the engagement lanes — so these
+   Service and case pages share the home page's visual vocabulary, the
+   diff panel, the tiles, the case cards, the engagement lanes, so these
    types describe content for components that already exist rather than
    introducing a second design language. */
 
@@ -288,7 +288,7 @@ export interface ServicePage {
   locale: Locale;
   meta: PageMetaCopy;
   kicker: string;
-  /** Short service name for band heads and cross-links — not the H1, which
+  /** Short service name for band heads and cross-links, not the H1, which
       is a sentence and reads as duplication when repeated mid-page. */
   name: string;
   h1: string;
@@ -321,7 +321,7 @@ export interface CaseFigure {
   label: string;
   before: string;
   after: string;
-  /** A fall that is the win — average position, ad spend. Renders in sage. */
+  /** A fall that is the win, average position, ad spend. Renders in sage. */
   inverted?: boolean;
   /** A figure that moved but is neither a win nor a loss on its own, such as
       CTR falling because impressions grew faster than clicks. Renders in

@@ -1,7 +1,7 @@
 import type { Faq as FaqItem } from '@/content/types';
 
 /* Plain markup, no accordion. Every answer is in the DOM on load, which is
-   what makes the block useful to an answer engine as well as to a reader —
+   what makes the block useful to an answer engine as well as to a reader,
    and this site argues that being readable by one matters. */
 export default function Faq({
   label,

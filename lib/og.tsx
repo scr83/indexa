@@ -6,7 +6,7 @@ import { SITE } from './site';
 /* Open Graph cards, generated at build time from the site's own palette and
    typeface rather than a stock template.
 
-   Satori — the renderer behind ImageResponse — does not read woff2, which is
+   Satori, the renderer behind ImageResponse, does not read woff2, which is
    what the site itself is served with. app/fonts/og-*.ttf are the same two
    faces converted for this one purpose; they are never sent to a browser. */
 
@@ -25,7 +25,7 @@ async function font(file: string) {
 }
 
 interface Props {
-  /** Small uppercase line above the title — the page's own kicker. */
+  /** Small uppercase line above the title, the page's own kicker. */
   kicker: string;
   /** The page headline. Kept verbatim so the card and the page agree. */
   title: string;

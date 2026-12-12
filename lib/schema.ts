@@ -8,7 +8,7 @@ const PERSON_ID = `${SITE.origin}/#sebastian`;
 const UNIVERSITY_ID = `${SITE.origin}/#uv`;
 
 /* JSON-LD graph. Kept in one place so the EN and SR pages can't drift apart,
-   and so the @id values stay stable across locales — the Organization and
+   and so the @id values stay stable across locales, the Organization and
    Person are the same entities whichever page you land on. */
 
 export function buildGraph(c: Content) {
@@ -48,7 +48,7 @@ export function buildGraph(c: Content) {
         founder: { '@id': personId },
         knowsLanguage: ['en', 'es', 'sr'],
         /* The two regions, then the countries. areaServed is a factual claim
-           about where the service is offered — it is not a ranking lever, so
+           about where the service is offered, it is not a ranking lever, so
            naming Bulgaria does not produce Bulgarian rankings. Chile, Denmark
            and Australia are markets with delivered work; the Balkan entries
            are the regional market this business is positioned for. */
@@ -115,7 +115,7 @@ export function buildGraph(c: Content) {
         /* The site's whole argument is that this work is engineering rather
            than marketing. alumniOf and hasCredential are what turn that from
            an adjective into a property a machine can check against a real
-           institution — the one claim on the page with an external referent. */
+           institution, the one claim on the page with an external referent. */
         alumniOf: { '@id': UNIVERSITY_ID },
         hasCredential: {
           '@type': 'EducationalOccupationalCredential',

@@ -1,6 +1,6 @@
 import type { Content } from './types';
 
-/* All English copy lives here. Edit this file to change the English site —
+/* All English copy lives here. Edit this file to change the English site,
    nothing user-facing is hard-coded in the components. */
 
 export const en: Content = {

@@ -7,7 +7,7 @@ import Footer from './Footer';
 
 /* The index earns its own URL rather than redirecting to the home page's
    results section: it is the natural landing page for "SEO case studies",
-   and it is where the note about CTR belongs — once, rather than repeated
+   and it is where the note about CTR belongs, once, rather than repeated
    on every card. */
 export default function ResultsIndexView({ c, p }: { c: Content; p: ResultsIndexPage }) {
   return (
