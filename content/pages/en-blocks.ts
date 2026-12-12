@@ -646,6 +646,32 @@ const pricing: BlockPage = {
       ],
     },
     {
+      kind: 'table',
+      label: 'site size',
+      h2: 'The same job, at different sizes.',
+      intro: 'The same review on three sites of different size. Page counts are illustrative, not a price list.',
+      head: ['Site size', 'What changes', 'What it means for the quote'],
+      rows: [
+        [
+          'About 20 pages',
+          'Reviewed page by page; technical problems rarely repeat.',
+          'Small scope, often one bounded piece of work.',
+        ],
+        [
+          'About 200 pages',
+          'Templates and duplicated content; link structure and indexation become a question.',
+          'Scope is set by groups of pages, not one by one.',
+        ],
+        [
+          '2,000 pages or more',
+          'Problems multiply by template: canonicalisation, filters, pagination. Checking by hand is not realistic.',
+          'Work runs through scripts and samples; scope and duration grow.',
+        ],
+      ],
+      basis:
+        'Sizes are an illustration, not a price list. The free diagnosis sets the real scope, and the price comes only after it.',
+    },
+    {
       kind: 'list',
       label: 'engagement types',
       h2: 'Three ways of working, three ways of quoting.',
@@ -686,6 +712,10 @@ const pricing: BlockPage = {
       label: 'questions',
       h2: 'The questions that come up first.',
       items: [
+        {
+          q: 'How much does SEO cost?',
+          a: "I can't give a number without seeing the site. A 20-page site and a 2,000-page site are not the same job, so not the same price. The free diagnosis sets the scope; the price comes with the proposal.",
+        },
         {
           q: "Why don't you publish prices?",
           a: "Because the price depends on the site, the sector and who implements, and a public list would give a number that doesn't describe your case. I prefer to see the site first.",

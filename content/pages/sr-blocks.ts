@@ -499,14 +499,14 @@ const about: BlockPage = {
 const pricing: BlockPage = {
   locale: 'sr',
   meta: {
-    title: 'Koliko košta SEO agencija u Srbiji | Indexa',
+    title: 'Cena SEO optimizacije u Srbiji: od čega zavisi | Indexa',
     description:
-      'Od čega zavisi cena SEO usluge u Srbiji i kako dajem ponudu nakon besplatne dijagnostike.',
+      'Koliko košta SEO optimizacija sajta u Srbiji? Cena zavisi od veličine sajta: sajt od 20 i sajt od 2.000 stranica ne rade se isto. Kako dajem ponudu.',
   },
   kicker: 'Ponuda',
   name: 'Koliko košta',
-  h1: 'Koliko košta SEO agencija u Srbiji: od čega zavisi cena.',
-  sub: 'Cena zavisi od sajta, a ne od cenovnika. Ovo je ono što je pomera i kako dajem ponudu.',
+  h1: 'Cena SEO optimizacije u Srbiji: koliko košta i od čega zavisi.',
+  sub: 'Cena SEO agencije zavisi od sajta, a ne od cenovnika. Ovo je ono što je pomera i kako dajem ponudu.',
   schema: 'page',
   blocks: [
     {
@@ -519,6 +519,32 @@ const pricing: BlockPage = {
         'Tržišta i jezici: svako tržište dodaje ključne reči, sadržaj i tehnički pregled.',
         'Ko sprovodi: neke cene pokrivaju izveštaje, a druge izmene na sajtu. Ja pravim izmene.',
       ],
+    },
+    {
+      kind: 'table',
+      label: 'veličina sajta',
+      h2: 'Isti posao, različita veličina.',
+      intro: 'Isti pregled na tri sajta različite veličine. Brojevi stranica su ilustracija, ne cenovnik.',
+      head: ['Veličina sajta', 'Šta se menja', 'Šta to znači za ponudu'],
+      rows: [
+        [
+          'Oko 20 stranica',
+          'Pregled ide stranicu po stranicu; tehnički problemi se retko ponavljaju.',
+          'Mali obim, često jedan ograničen posao.',
+        ],
+        [
+          'Oko 200 stranica',
+          'Šabloni i dupliran sadržaj; struktura linkova i indeksiranje postaju pitanje.',
+          'Obim se određuje po grupama stranica, ne po jednoj.',
+        ],
+        [
+          '2.000 stranica i više',
+          'Problemi se množe po šablonu: kanonizacija, filteri, paginacija. Ručna provera nije realna.',
+          'Rad ide kroz skripte i uzorke; obim i trajanje rastu.',
+        ],
+      ],
+      basis:
+        'Veličine su ilustracija, ne cenovnik. Stvarni obim određuje besplatna dijagnostika, a cena dolazi tek posle nje.',
     },
     {
       kind: 'list',
@@ -552,6 +578,10 @@ const pricing: BlockPage = {
       label: 'pitanja',
       h2: 'Pitanja koja se prva postavljaju.',
       items: [
+        {
+          q: 'Koliko košta SEO optimizacija sajta?',
+          a: 'Ne mogu da kažem broj bez viđenja sajta. Sajt od 20 stranica i sajt od 2.000 stranica nisu isti posao, pa ni ista cena. Besplatna dijagnostika daje obim, a cena dolazi tek uz ponudu.',
+        },
         {
           q: 'Zašto ne objavljujete cene?',
           a: 'Zato što cena zavisi od sajta, sektora i toga ko sprovodi, a javni cenovnik bi dao broj koji ne opisuje vaš slučaj. Više volim da prvo vidim sajt.',
