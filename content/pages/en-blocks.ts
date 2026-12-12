@@ -679,8 +679,8 @@ const pricing: BlockPage = {
         'The price also depends on the engagement type: a piece of work with an end date, an ongoing one where I run the search, or consulting where your team executes.',
       items: [
         'We fix one thing: a defined problem, fixed scope and a delivery date. Quoted per piece of work.',
-        'I run it: ongoing, with no end date. I take charge of organic search and it renews month to month.',
-        'I guide your team: consulting. Your people execute; I decide what is worth executing and review what comes out.',
+        'We run it: ongoing, with no end date and a minimum contract of 12 months. We take charge of organic search.',
+        'We guide your team: consulting. We recommend, your team implements, and together we decide which strategy to pursue.',
       ],
     },
     {

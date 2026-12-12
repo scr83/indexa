@@ -554,8 +554,8 @@ const pricing: BlockPage = {
         'Cena zavisi i od vrste angažmana: posao sa datumom završetka, stalni u kome ja vodim pretragu, ili konsalting u kome vaš tim sprovodi.',
       items: [
         'Rešavamo jednu stvar: definisan problem, fiksan obim i datum isporuke. Ponuda po poslu.',
-        'Ja vodim: stalno, bez datuma završetka. Preuzimam organsku pretragu i obnavlja se iz meseca u mesec.',
-        'Vodim vaš tim: konsalting. Vaši ljudi sprovode; ja odlučujem šta vredi sprovesti i pregledam šta iz toga izađe.',
+        'Vodimo mi: stalno, bez datuma završetka i sa minimalnim ugovorom od 12 meseci. Preuzimamo organsku pretragu.',
+        'Usmeravamo vaš tim: konsalting. Mi preporučujemo, vaš tim sprovodi, a zajedno odlučujemo koju strategiju slediti.',
       ],
     },
     {

@@ -94,7 +94,7 @@ const legal: CasePage = {
       'Average position 19.8 → 8.5, impressions nearly doubled, and 90% of the ad budget no longer needed.',
   },
   kicker: 'Case 02 · DUI defence law firm · regulated · Chile',
-  h1: 'Off page two, onto page one — and 90% of the ad budget cut.',
+  h1: 'Off page two, onto page one, and 90% of the ad budget cut.',
   lede:
     'A regulated legal practice paying for Google Ads to cover the queries its own site could not rank for. The brief was not "more traffic" — it was to stop renting visibility the site should have owned.',
   headline: {

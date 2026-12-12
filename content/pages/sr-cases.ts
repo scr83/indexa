@@ -88,7 +88,7 @@ const legal: CasePage = {
     ogDescription: 'Prosečna pozicija 19,8 → 8,5, impresije skoro udvostručene, 90% budžeta za oglase više nije potrebno.',
   },
   kicker: 'Slučaj 02 · Advokatska kancelarija · regulisana delatnost · Čile',
-  h1: 'Sa druge strane rezultata na prvu — i 90% manje za oglase.',
+  h1: 'Sa druge strane rezultata na prvu, uz 90% manje za oglase.',
   lede:
     'Regulisana advokatska praksa koja je plaćala Google Ads da pokrije upite na kojima sopstveni sajt nije mogao da se rangira. Zadatak nije bio „više saobraćaja” — bio je da se prestane sa iznajmljivanjem vidljivosti koju je sajt trebalo da poseduje.',
   headline: {
