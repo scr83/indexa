@@ -187,7 +187,7 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { en: '/pricing', sr: '/sr/cena' },
     priority: 0.6,
     changeFrequency: 'monthly',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-12',
   },
   diagnosis: {
     path: { en: '/free-diagnosis', sr: '/sr/besplatna-dijagnostika' },
