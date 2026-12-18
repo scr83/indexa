@@ -103,6 +103,7 @@ const seoAudit: ServicePage = {
       { id: 'technical-seo', title: 'Tehnički SEO', blurb: 'Kada dijagnoza ukazuje na crawl, indeksiranje ili renderovanje.' },
       { id: 'international-seo', title: 'Međunarodni SEO', blurb: 'Kada isti rad mora da važi na više tržišta.' },
       { id: 'seo-consulting', title: 'SEO konsultant', blurb: 'Kada imate ljude za primenu, a treba vam smer.' },
+      { id: 'post-analysis', title: 'SEO analiza sajta', blurb: 'Šta analiza obuhvata, šta alat ne vidi i redosled čitanja rezultata.' },
     ],
   },
 };
@@ -200,6 +201,7 @@ const lokalniSeo: ServicePage = {
       { id: 'audit-seo', title: 'SEO audit', blurb: 'Prethodna dijagnostika koja određuje šta se prvo popravlja.' },
       { id: 'technical-seo', title: 'Tehnički SEO', blurb: 'Temelji na kojima moraju da stoje lokalne stranice.' },
       { id: 'industry-legal', title: 'Advokatske kancelarije', blurb: 'Regulisana kategorija u kojoj konkurenti kupuju iste klikove.' },
+      { id: 'post-gbp', title: 'Google Business profil', blurb: 'Adresa, oblast usluge i NAP kada klijente ne primate u lokalu.' },
     ],
   },
 };
