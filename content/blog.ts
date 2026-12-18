@@ -53,7 +53,7 @@ export const POSTS: Post[] = [
   {
     id: "post-hreflang",
     published: "2026-12-07",
-    updated: "2026-12-07",
+    updated: "2026-12-18",
     copy: {
       en: {
         title: "hreflang for Spanish: when to use es, es-CL or es-MX",
@@ -63,6 +63,97 @@ export const POSTS: Post[] = [
         minutes: 7,
         tags: ["hreflang", "International SEO", "Technical SEO", "Spanish"],
         html: "\n<p>The short answer: use plain <code>es</code> when the same Spanish content serves every Spanish-speaking country, and reserve <code>es-CL</code> or <code>es-MX</code> for pages that are genuinely different per country: prices in local currency, a different product catalog, country-specific legal terms. Declaring <code>es-CL</code> and <code>es-MX</code> over identical content promises Google versions that do not exist. It inflates your annotation set, multiplies the ways the implementation can break, and gives the crawler no real information, because the pages behind those codes are the same document with a different URL.</p>\n\n<p>Everything else in this article is the reasoning behind that answer: how hreflang actually works, what the codes mean, where <code>x-default</code> fits, the mistakes that silently disable the whole cluster, and how to validate it now that Google Search Console no longer has an international targeting report. If you are planning a broader multi-country architecture, the <a href=\"/international-seo\">international and multilingual SEO</a> service page covers the structural decisions that come before hreflang.</p>\n\n<h2 id=\"how-hreflang-works\">How hreflang actually works</h2>\n\n<p>hreflang is a set of annotations that tells Google which URLs are language or country variants of each other. You can declare it in three places: <code>&lt;link rel=\"alternate\" hreflang=\"...\"&gt;</code> elements in the <code>&lt;head&gt;</code>, HTTP <code>Link</code> headers (the mechanism is defined in RFC 8288), or an XML sitemap with <code>xhtml:link</code> entries. Pick one mechanism and stay with it.</p>\n\n<p>Two properties define the system. First, annotations must be reciprocal: if page A declares page B as its <code>es-MX</code> alternate, page B must declare page A back with its own code. A one-way annotation is ignored. Each page in the cluster lists every alternate, including itself. Second, hreflang is a signal, not a directive. Google uses it to swap the URL it shows to a given user, but it can ignore annotations that contradict stronger signals: canonicals, noindex, redirects. That is why most hreflang failures are not syntax errors; they are contradictions with the rest of the page's indexing signals.</p>\n\n<h2 id=\"what-each-code-means\">What each code actually means</h2>\n\n<p>An hreflang value is a language code in ISO 639-1 format, optionally followed by a region code in ISO 3166-1 alpha-2 format. <code>es</code> means Spanish for any region. <code>es-CL</code> means Spanish for users in Chile. <code>es-MX</code> means Spanish for users in Mexico. The region part targets a country, not a dialect: <code>es-MX</code> does not mean \"Mexican Spanish\", it means \"this URL is the one to show Spanish-language users located in Mexico\".</p>\n\n<p>This is where invented codes come from. There is no ISO 3166-1 alpha-2 code for a multi-country region like Latin America, so <code>es-LA</code> does not mean what people hope: <code>LA</code> is the country code for Laos, so <code>es-LA</code> declares Spanish for Laos. <code>es-LAT</code> is not a valid value at all. If you want to target the whole Spanish-speaking Americas with one version, the correct declaration is plain <code>es</code>: one language code, no region, covering every Spanish speaker Google cannot match to a more specific variant.</p>\n\n<h2 id=\"when-es-is-enough\">When plain es is enough</h2>\n\n<p>Use bare <code>es</code> when there is one Spanish version of the page and it serves everyone: a corporate blog, documentation, service pages, a marketing site with no per-country pricing. This is the most common case by far, and it is also the cheapest to maintain: a two-entry cluster (<code>es</code>, <code>en</code>, plus <code>x-default</code>) per page instead of one entry per country.</p>\n\n<p>The test is simple: open the supposed Chilean version and the supposed Mexican version side by side. If the only differences are the URL and maybe a flag in the header, you do not have country versions; you have duplicates. Collapse them into a single <code>es</code> URL. Google explicitly recommends against creating near-identical regional variants, and duplicated country folders dilute signals across URLs that should be consolidating them. If your current setup already has this problem, fixing it is more of a <a href=\"/technical-seo\">technical SEO</a> cleanup (canonicals, redirects, sitemap hygiene) than an hreflang task.</p>\n\n<h2 id=\"when-es-cl-or-es-mx\">When to use es-CL or es-MX</h2>\n\n<p>Add country codes only when a real per-country version exists. Concrete cases:</p>\n\n<ul>\n<li><strong>Ecommerce with local pricing.</strong> The Chilean page shows prices in CLP with Chilean shipping options; the Mexican page shows MXN and local payment methods. These are different documents with different commercial content: <code>es-CL</code> and <code>es-MX</code> are justified.</li>\n<li><strong>Country-specific legal pages.</strong> Terms of service, warranty or privacy pages that reference different legislation per country.</li>\n<li><strong>Different catalogs.</strong> Products or plans available in one market but not another.</li>\n</ul>\n\n<p>And the counter-example: the same corporate blog post published under <code>/cl/blog/</code> and <code>/mx/blog/</code> with identical text should be one URL annotated <code>es</code>. A typical cluster for a pricing page with real country versions looks like this:</p>\n\n<pre><code>&lt;link rel=\"alternate\" hreflang=\"es\" href=\"https://example.com/es/precios/\" /&gt;\n&lt;link rel=\"alternate\" hreflang=\"es-CL\" href=\"https://example.com/cl/precios/\" /&gt;\n&lt;link rel=\"alternate\" hreflang=\"es-MX\" href=\"https://example.com/mx/precios/\" /&gt;\n&lt;link rel=\"alternate\" hreflang=\"en\" href=\"https://example.com/en/pricing/\" /&gt;\n&lt;link rel=\"alternate\" hreflang=\"x-default\" href=\"https://example.com/en/pricing/\" /&gt;</code></pre>\n\n<p>Note the generic <code>es</code> entry alongside the country codes: it catches Spanish speakers in Argentina, Colombia, Spain or anywhere else you have no dedicated version. Without it, those users fall through to <code>x-default</code>. Getting this structure right is not cosmetic. In a <a href=\"/results/b2b-saas-multi-market\">multi-market B2B SaaS project</a>, rebuilding a broken hreflang cluster (an invalid region code and a trailing-slash mismatch had broken the return links) was followed by a rise in impressions from 584K to 885K across matched six-month periods, measured in Search Console. The case page states that the hreflang work is not isolated as the sole cause.</p>\n\n<h2 id=\"x-default\">x-default and where to point it</h2>\n\n<p><code>x-default</code> declares the URL for users who match none of your declared languages. It is not \"the most important version\"; it is the fallback. Point it at a language selector page if you have one, or at the version you consider global, typically English for an international site, or the generic <code>es</code> page for a Spanish-first site.</p>\n\n<p>The one thing <code>x-default</code> must not be is a URL that redirects visitors by IP address. Googlebot crawls mostly from the United States, so an IP-redirecting fallback sends the crawler somewhere other than what you declared, and the annotation becomes unverifiable. The same logic applies to every URL in the cluster: each one must be directly reachable and show its content to any visitor, wherever they connect from. Suggest a country switch with a dismissible banner; never force it with a redirect.</p>\n\n<h2 id=\"common-mistakes\">Common mistakes</h2>\n\n<ul>\n<li><strong>Missing return tags.</strong> The English page points to the Spanish page, but the Spanish page does not point back. Google drops the non-reciprocal pair. This is the single most frequent failure, especially when different templates or teams own different language folders.</li>\n<li><strong>Invented or wrong codes.</strong> <code>es-LAT</code>, <code>es-LA</code> used as \"Latin America\", or <code>en-UK</code> instead of <code>en-GB</code>: the United Kingdom's ISO 3166-1 code is <code>GB</code>, not <code>UK</code>. Invalid values are silently ignored, so nothing errors and nothing works.</li>\n<li><strong>x-default behind an IP redirect.</strong> Covered above: the declared fallback must be crawlable as-is.</li>\n<li><strong>hreflang on noindex pages, or on pages whose canonical points elsewhere.</strong> An alternate must be indexable under its own URL. If page B declares a canonical to page A, then B is telling Google \"I am not a document, index A instead\", and simultaneously claiming to be the <code>es-MX</code> alternate. Google resolves the contradiction by ignoring the hreflang.</li>\n<li><strong>Mixing delivery methods with different values.</strong> hreflang in the sitemap says one thing, hreflang in the <code>&lt;head&gt;</code> says another. Conflicting sets make the whole cluster unreliable. One source of truth.</li>\n</ul>\n\n<h2 id=\"how-to-validate\">How to validate the implementation</h2>\n\n<p>Search Console's international targeting report was retired, so there is no single dashboard anymore. Validation is now a routine you assemble yourself:</p>\n\n<ul>\n<li><strong>URL inspection in Search Console.</strong> Check that each key URL in the cluster is indexed, that the user-declared canonical matches the Google-selected canonical, and that the page is not excluded as a duplicate.</li>\n<li><strong>Crawl the site with a crawler that reports hreflang.</strong> A full crawl surfaces missing return tags, invalid codes and canonical conflicts at scale: the things you cannot spot page by page.</li>\n<li><strong>Validate the sitemap</strong> if that is where your annotations live: well-formed <code>xhtml:link</code> entries, every alternate URL present in the file, no mixed signals with the HTML.</li>\n<li><strong>Check HTTP status and canonicals for every cluster URL.</strong> Each alternate must return 200 (not 301, not 404) and declare a self-referencing canonical. One redirected URL quietly breaks reciprocity for the pair.</li>\n</ul>\n\n<p>Re-run the routine after releases that touch templates, routing or canonicals; that is when working clusters tend to break.</p>\n\n<p>hreflang for Spanish is ultimately an inventory question: how many genuinely different Spanish versions do you have? Answer that honestly, declare exactly those, and the rest is maintenance. If you are deciding between one global Spanish site and per-country versions, that trade-off is the core of <a href=\"/international-seo\">international SEO strategy</a>, and it is worth settling before writing a single annotation.</p>\n\n<h2 id=\"sources\">Sources</h2>\n\n<ul>\n<li><a href=\"https://developers.google.com/search/docs/specialty/international/localized-versions\" rel=\"noopener\" target=\"_blank\">Google Search Central: Localized versions of your pages (hreflang)</a></li>\n<li><a href=\"https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites\" rel=\"noopener\" target=\"_blank\">Google Search Central: Managing multi-regional and multilingual sites</a></li>\n<li><a href=\"https://www.rfc-editor.org/rfc/rfc8288\" rel=\"noopener\" target=\"_blank\">RFC 8288: Web Linking (Link header and alternate relation)</a></li>\n<li><a href=\"https://www.loc.gov/standards/iso639-2/php/code_list.php\" rel=\"noopener\" target=\"_blank\">Library of Congress: ISO 639-1 language codes</a></li>\n<li><a href=\"https://www.iso.org/iso-3166-country-codes.html\" rel=\"noopener\" target=\"_blank\">ISO 3166 country codes</a></li>\n</ul>\n",
+      },
+      sr: {
+        title: "hreflang za španski: kada koristiti es, es-CL ili es-MX",
+        metaTitle: "hreflang za španski: es, es-CL ili es-MX | Indexa",
+        description: "Kada koristiti es, es-CL ili es-MX u hreflang oznakama za sajtove na španskom: česte greške, povratne oznake, x-default i kako proveriti implementaciju.",
+        dek: "Običan es kada je sadržaj isti svuda; oznake država samo za stranice koje se zaista razlikuju.",
+        minutes: 7,
+        tags: ["hreflang", "Međunarodni SEO", "Tehnički SEO", "Španski"],
+        html: `<p>Kratak odgovor: koristite običan <code>es</code> kada isti španski sadržaj služi svim zemljama u kojima se govori španski, a <code>es-CL</code> ili <code>es-MX</code> ostavite za stranice koje se zaista razlikuju po državi: cene u lokalnoj valuti, drugačiji katalog proizvoda, pravni uslovi specifični za državu. Ako <code>es-CL</code> i <code>es-MX</code> deklarišete nad identičnim sadržajem, Google-u obećavate verzije koje ne postoje. Tako se uvećava skup oznaka, množe se načini na koje implementacija može da pukne, a crawler ne dobija nikakvu stvarnu informaciju, jer su stranice iza tih kodova isti dokument sa drugim URL-om.</p>
+
+<p>Sve ostalo u ovom članku je obrazloženje tog odgovora: kako hreflang zaista radi, šta kodovi znače, gde staje <code>x-default</code>, koje greške tiho isključuju ceo klaster i kako ga proveriti sada kada Google Search Console nema izveštaj o međunarodnom targetiranju. Ako planirate širu arhitekturu za više država, stranica o <a href="/international-seo">međunarodnom i višejezičnom SEO-u</a> (na engleskom) opisuje strukturne odluke koje prethode hreflang-u.</p>
+
+<h2 id="how-hreflang-works">Kako hreflang zaista radi</h2>
+
+<p>hreflang je skup oznaka koje Google-u kažu koji su URL-ovi jezičke ili državne varijante jedni drugih. Možete ga deklarisati na tri mesta: elementima <code>&lt;link rel="alternate" hreflang="..."&gt;</code> u <code>&lt;head&gt;</code>-u, HTTP <code>Link</code> zaglavljima (mehanizam definiše RFC 8288) ili XML sitemap-om sa <code>xhtml:link</code> stavkama. Izaberite jedan mehanizam i ostanite na njemu.</p>
+
+<p>Sistem određuju dve osobine. Prvo, oznake moraju biti recipročne: ako stranica A navodi stranicu B kao svoju <code>es-MX</code> alternativu, stranica B mora da navede stranicu A nazad, sa svojim kodom. Jednosmerna oznaka se ignoriše. Svaka stranica u klasteru navodi sve alternative, uključujući sebe. Drugo, hreflang je signal, a ne naredba. Google ga koristi da zameni URL koji prikazuje određenom korisniku, ali može da ignoriše oznake koje protivreče jačim signalima: canonical oznakama, noindex-u, redirekcijama. Zato većina grešaka sa hreflang-om nisu sintaksne greške, već protivrečnosti sa ostalim signalima indeksiranja stranice.</p>
+
+<h2 id="what-each-code-means">Šta koji kod zaista znači</h2>
+
+<p>hreflang vrednost je kod jezika u formatu ISO 639-1, po želji praćen kodom regiona u formatu ISO 3166-1 alpha-2. <code>es</code> znači španski za bilo koji region. <code>es-CL</code> znači španski za korisnike u Čileu. <code>es-MX</code> znači španski za korisnike u Meksiku. Deo o regionu targetira državu, a ne dijalekt: <code>es-MX</code> ne znači „meksički španski“, već „ovo je URL koji treba prikazati korisnicima španskog jezika koji se nalaze u Meksiku“.</p>
+
+<p>Odatle dolaze izmišljeni kodovi. Ne postoji ISO 3166-1 alpha-2 kod za region od više država kao što je Latinska Amerika, pa <code>es-LA</code> ne znači ono čemu se ljudi nadaju: <code>LA</code> je kod države Laos, tako da <code>es-LA</code> deklariše španski za Laos. <code>es-LAT</code> uopšte nije važeća vrednost. Ako jednom verzijom želite da pokrijete celu špansku Ameriku, ispravna deklaracija je običan <code>es</code>: jedan kod jezika, bez regiona, koji pokriva svakog govornika španskog koga Google ne može da poveže sa određenijom varijantom.</p>
+
+<h2 id="when-es-is-enough">Kada je običan es dovoljan</h2>
+
+<p>Koristite goli <code>es</code> kada postoji jedna španska verzija stranice i ona služi svima: korporativni blog, dokumentacija, stranice usluga, marketinški sajt bez cena po državama. To je daleko najčešći slučaj, a i najjeftiniji za održavanje: klaster od nekoliko stavki (<code>es</code>, <code>en</code> i <code>x-default</code>) po stranici, umesto jedne stavke po državi.</p>
+
+<p>Test je jednostavan: otvorite takozvanu čileansku i takozvanu meksičku verziju jednu pored druge. Ako su jedine razlike URL i možda zastavica u zaglavlju, nemate državne verzije, već duplikate. Spojite ih u jedan <code>es</code> URL. Google izričito savetuje da se ne prave skoro identične regionalne varijante, a duplirani državni folderi rasipaju signale na URL-ove koji bi trebalo da se konsoliduju. Ako vaša postojeća postavka već ima taj problem, njegovo rešavanje je pre čišćenje <a href="/sr/tehnicki-seo">tehničkog SEO-a</a> (canonical oznake, redirekcije, higijena sitemap-a) nego hreflang zadatak.</p>
+
+<h2 id="when-es-cl-or-es-mx">Kada koristiti es-CL ili es-MX</h2>
+
+<p>Oznake država dodajte samo kada stvarno postoji verzija za tu državu. Konkretni slučajevi:</p>
+
+<ul>
+<li><strong>E-trgovina sa lokalnim cenama.</strong> Čileanska stranica prikazuje cene u CLP sa čileanskim opcijama isporuke; meksička prikazuje MXN i lokalne načine plaćanja. To su različiti dokumenti sa različitim komercijalnim sadržajem: <code>es-CL</code> i <code>es-MX</code> su opravdani.</li>
+<li><strong>Pravne stranice po državi.</strong> Uslovi korišćenja, garancija ili privatnost koji se pozivaju na različite propise u svakoj državi.</li>
+<li><strong>Različiti katalozi.</strong> Proizvodi ili paketi dostupni na jednom tržištu, a na drugom ne.</li>
+</ul>
+
+<p>A kontraprimer: isti korporativni blog članak objavljen pod <code>/cl/blog/</code> i <code>/mx/blog/</code> sa identičnim tekstom treba da bude jedan URL označen sa <code>es</code>. Tipičan klaster za stranicu sa cenama koja ima prave državne verzije izgleda ovako:</p>
+
+<pre><code>&lt;link rel="alternate" hreflang="es" href="https://example.com/es/precios/" /&gt;
+&lt;link rel="alternate" hreflang="es-CL" href="https://example.com/cl/precios/" /&gt;
+&lt;link rel="alternate" hreflang="es-MX" href="https://example.com/mx/precios/" /&gt;
+&lt;link rel="alternate" hreflang="en" href="https://example.com/en/pricing/" /&gt;
+&lt;link rel="alternate" hreflang="x-default" href="https://example.com/en/pricing/" /&gt;</code></pre>
+
+<p>Primetite opštu <code>es</code> stavku pored oznaka država: ona hvata govornike španskog u Argentini, Kolumbiji, Španiji ili bilo gde drugde gde nemate posebnu verziju. Bez nje ti korisnici padaju na <code>x-default</code>. Pravilna struktura nije kozmetika. U <a href="/sr/rezultati/b2b-saas-vise-trzista">B2B SaaS projektu na više tržišta</a>, nakon obnove pokvarenog hreflang klastera (nevažeći kod regiona i razlika u kosoj crti na kraju URL-a pokvarili su povratne veze), prikazi su porasli sa 584K na 885K u uporedivim šestomesečnim periodima, mereno u Search Console-u. Stranica sa slučajem navodi da hreflang rad nije izdvojen kao jedini uzrok.</p>
+
+<h2 id="x-default">x-default i na šta ga usmeriti</h2>
+
+<p><code>x-default</code> deklariše URL za korisnike koji ne odgovaraju nijednom od vaših deklarisanih jezika. To nije „najvažnija verzija“, već rezervna. Usmerite ga na stranicu za izbor jezika ako je imate, ili na verziju koju smatrate globalnom, obično engleski za međunarodni sajt, odnosno opštu <code>es</code> stranicu za sajt na prvom mestu španski.</p>
+
+<p>Jedino što <code>x-default</code> ne sme da bude je URL koji preusmerava posetioce prema IP adresi. Googlebot uglavnom indeksira iz Sjedinjenih Država, pa rezervna stranica sa IP redirekcijom šalje crawler negde drugde nego što ste deklarisali i oznaka postaje neproverljiva. Ista logika važi za svaki URL u klasteru: svaki mora biti direktno dostupan i prikazivati svoj sadržaj svakom posetiocu, odakle god da se poveže. Državu predložite banerom koji može da se zatvori; nikada je ne forsirajte redirekcijom.</p>
+
+<h2 id="common-mistakes">Česte greške</h2>
+
+<ul>
+<li><strong>Nedostajuće povratne oznake.</strong> Engleska stranica pokazuje na špansku, ali španska ne pokazuje nazad. Google odbacuje nerecipročan par. To je najčešća pojedinačna greška, naročito kada različiti šabloni ili timovi vode različite jezičke foldere.</li>
+<li><strong>Izmišljeni ili pogrešni kodovi.</strong> <code>es-LAT</code>, <code>es-LA</code> korišćen kao „Latinska Amerika“ ili <code>en-UK</code> umesto <code>en-GB</code>: ISO 3166-1 kod Ujedinjenog Kraljevstva je <code>GB</code>, a ne <code>UK</code>. Nevažeće vrednosti se tiho ignorišu, tako da nema greške i ništa ne radi.</li>
+<li><strong>x-default iza IP redirekcije.</strong> Objašnjeno gore: deklarisana rezervna stranica mora biti dostupna crawler-u onakva kakva jeste.</li>
+<li><strong>hreflang na noindex stranicama ili na stranicama čiji canonical pokazuje drugde.</strong> Alternativa mora biti indeksirana pod sopstvenim URL-om. Ako stranica B deklariše canonical na stranicu A, B Google-u kaže „ja nisam dokument, indeksirajte A“, a istovremeno tvrdi da je <code>es-MX</code> alternativa. Google rešava protivrečnost ignorisanjem hreflang-a.</li>
+<li><strong>Mešanje načina isporuke sa različitim vrednostima.</strong> hreflang u sitemap-u kaže jedno, a u <code>&lt;head&gt;</code>-u drugo. Sukobljeni skupovi čine ceo klaster nepouzdanim. Jedan izvor istine.</li>
+</ul>
+
+<h2 id="how-to-validate">Kako proveriti implementaciju</h2>
+
+<p>Izveštaj o međunarodnom targetiranju u Search Console-u je ukinut, pa više nema jedne kontrolne table. Provera je sada rutina koju sami sastavljate:</p>
+
+<ul>
+<li><strong>Pregled URL-a u Search Console-u.</strong> Proverite da je svaki ključni URL u klasteru indeksiran, da se canonical koji ste deklarisali poklapa sa canonical-om koji je izabrao Google i da stranica nije isključena kao duplikat.</li>
+<li><strong>Skenirajte sajt alatom koji izveštava o hreflang-u.</strong> Potpuno skeniranje otkriva nedostajuće povratne oznake, nevažeće kodove i sukobe canonical oznaka na velikoj skali: ono što ne možete da uočite stranicu po stranicu.</li>
+<li><strong>Proverite sitemap</strong> ako se oznake nalaze tamo: ispravno formirane <code>xhtml:link</code> stavke, svaki URL alternative prisutan u fajlu, bez mešanih signala sa HTML-om.</li>
+<li><strong>Proverite HTTP status i canonical za svaki URL u klasteru.</strong> Svaka alternativa mora vraćati 200 (ne 301, ne 404) i deklarisati canonical na samu sebe. Jedan preusmeren URL tiho kvari recipročnost para.</li>
+</ul>
+
+<p>Ponovite rutinu posle izdanja koja diraju šablone, rutiranje ili canonical oznake; tada se ispravni klasteri najčešće kvare.</p>
+
+<p>hreflang za španski je na kraju pitanje inventara: koliko stvarno različitih španskih verzija imate? Odgovorite iskreno, deklarišite tačno njih, a ostalo je održavanje. Ako birate između jednog globalnog španskog sajta i verzija po državama, taj kompromis je jezgro <a href="/international-seo">strategije međunarodnog SEO-a</a> (stranica na engleskom) i vredi ga rešiti pre nego što napišete i jednu oznaku.</p>
+
+<h2 id="sources">Izvori</h2>
+
+<ul>
+<li><a href="https://developers.google.com/search/docs/specialty/international/localized-versions" rel="noopener" target="_blank">Google Search Central: Localized versions of your pages (hreflang)</a></li>
+<li><a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites" rel="noopener" target="_blank">Google Search Central: Managing multi-regional and multilingual sites</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc8288" rel="noopener" target="_blank">RFC 8288: Web Linking (Link header and alternate relation)</a></li>
+<li><a href="https://www.loc.gov/standards/iso639-2/php/code_list.php" rel="noopener" target="_blank">Library of Congress: ISO 639-1 language codes</a></li>
+<li><a href="https://www.iso.org/iso-3166-country-codes.html" rel="noopener" target="_blank">ISO 3166 country codes</a></li>
+</ul>
+`,
       },
     },
   },
@@ -96,6 +187,65 @@ export const POSTS: Post[] = [
     published: "2026-12-18",
     updated: "2026-12-18",
     copy: {
+      en: {
+        title: "Website SEO analysis: what it covers and how to read the result",
+        metaTitle: "Website SEO analysis: scope and how to read it | Indexa",
+        description: "What a website SEO analysis covers, what an automatic tool cannot see, and the order in which to read results: indexing, queries and technical blockers.",
+        dek: "Three layers of analysis, what a free tool cannot see, and the order in which I read the results.",
+        minutes: 6,
+        tags: ["SEO analysis", "SEO audit", "Search Console", "Indexing"],
+        html: `<p>A website SEO analysis is a review of what decides whether your pages show up in Google Search and for which queries. It has three layers: whether Google can find and index the pages, whether they match what people actually search for, and whether something is stopping them from ranking higher. Free tools cover the first layer only in part and the other two not at all. So the output of such a tool does not replace an analysis, but it is a good starting point if you know how to read it.</p>
+
+<h2 id="what-it-covers">What the analysis covers</h2>
+<p>In order, from what is easiest to check to what depends most on judgment:</p>
+<ul>
+<li><strong>Indexing:</strong> whether the pages that should appear in search are actually in Google's index, and why some are not. In Search Console, the page indexing report shows this, and the URL Inspection tool shows Google's indexed version of one specific page.</li>
+<li><strong>Technical foundation:</strong> robots.txt, sitemap, canonical tags, redirects, response statuses, hreflang on multilingual sites and structured data.</li>
+<li><strong>Speed and user experience:</strong> Core Web Vitals, that is, the load time of the main content (LCP), responsiveness to interaction (INP) and layout stability (CLS).</li>
+<li><strong>Queries and content:</strong> which queries the pages already appear for, at what position, and whether the page matches the intent of the query. This is read from the performance report in Search Console, not from a tool that scans the site.</li>
+<li><strong>Internal links and external signals:</strong> which pages receive links from the rest of the site, which stand alone, and where the site gets its links from.</li>
+</ul>
+
+<h2 id="what-tools-miss">What an automatic analysis cannot see</h2>
+<p>Tools that return a score from 0 to 100 in a minute scan the pages you give them and apply a fixed set of rules. That is useful for catching obvious errors, but it has three limits:</p>
+<ul>
+<li><strong>They do not read your Search Console data.</strong> They do not know which pages Google already indexes, which queries it shows you for, or where you are losing impressions.</li>
+<li><strong>They do not tell the important from the unimportant.</strong> A long list of warnings often contains one thing that genuinely blocks the site and many that change nothing. The score counts them all the same.</li>
+<li><strong>A score is not a result.</strong> A site with a high score can have pages that Google does not index, and a site with a low one can rank well.</li>
+</ul>
+
+<h2 id="reading-order">The order in which I read the results</h2>
+<p>When I get a report, automatic or manual, I read it in this order, because a mistake near the top of the list cancels everything below it:</p>
+<ol>
+<li><strong>Indexing blockers.</strong> A noindex on a page that should rank, a robots.txt that blocks an important part of the site, a canonical tag pointing to the wrong page. If a page is not in the index, nothing else on it matters.</li>
+<li><strong>Sitemap pages that Google does not index.</strong> The gap between what you submit and what is indexed shows where Google cannot reach a page or sees no reason to show it.</li>
+<li><strong>Redirects and duplicates.</strong> Redirect chains, several versions of the same page, parameters in URLs.</li>
+<li><strong>Queries with impressions and no clicks.</strong> Pages at positions 8 to 20 with real impressions are the closest to improving. A page at position 50 or further is rarely fixed by changing a title.</li>
+<li><strong>Speed and the remaining technical items.</strong> They matter, but only once the items above are in order.</li>
+</ol>
+<p>This order is my own judgment, not a rule from Google's documentation. It rests on simple logic: first whether Google can see the page, then whether it is worth showing, and only then how fast it loads.</p>
+
+<h2 id="first-hour">What I do in the first hour</h2>
+<ul>
+<li>I export the indexing report and compare it with the sitemap.</li>
+<li>I check robots.txt and the canonical tags on the main pages, not on every page.</li>
+<li>In the performance report I sort queries by impressions and look for pages with impressions and no clicks.</li>
+<li>I look at Core Web Vitals on the pages with the most impressions.</li>
+<li>I draw up a list of changes in the order of the previous section, with one change per item, so that afterwards it is possible to check what produced what.</li>
+</ul>
+
+<h2 id="when-free-is-enough">When a free tool is enough</h2>
+<p>A free check is enough for a small site with no visible problem, when you want to catch obvious errors: missing titles, broken links, slow pages. It is not enough when pages do not appear in search, when positions move for no clear reason, when the site has several languages or when a migration is being prepared. In those cases the fault is usually in something a scanner does not see.</p>
+<p>If you want someone to look at your site, I offer a <a href="/free-diagnosis">free diagnosis</a>. When the work also has to be carried out, that is the <a href="/seo-audit">SEO audit</a>, which ends in changes rather than a report. The technical side is described in more detail on the <a href="/technical-seo">technical SEO</a> page.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.google.com/webmasters/answer/7440203" rel="nofollow noopener" target="_blank">Search Console Help: Page indexing report</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9012289" rel="nofollow noopener" target="_blank">Search Console Help: URL Inspection tool</a></li>
+<li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals" rel="nofollow noopener" target="_blank">Google Search Central: Core Web Vitals</a></li>
+</ul>
+`,
+      },
       sr: {
         title: "SEO analiza sajta: šta obuhvata i kako da pročitate rezultat",
         metaTitle: "SEO analiza sajta: šta obuhvata i kako je čitati | Indexa",
@@ -145,7 +295,7 @@ export const POSTS: Post[] = [
 
 <h2 id="when-free-is-enough">Kada je besplatan alat dovoljan</h2>
 <p>Besplatna provera je dovoljna za mali sajt bez vidljivog problema, kada želite da uhvatite očigledne greške: nedostajuće naslove, pokvarene linkove, stranice koje se sporo učitavaju. Nije dovoljna kada se stranice ne pojavljuju u pretrazi, kada se pozicije kreću bez jasnog razloga, kada sajt ima više jezika ili kada se sprema migracija. U tim slučajevima greška je obično u nečemu što skener ne vidi.</p>
-<p>Ako želite da neko pogleda vaš sajt, nudim <a href="/sr/besplatna-dijagnostika">besplatnu dijagnozu</a>. Kada je potrebno ceo posao i sprovesti, to je <a href="/sr/seo-audit">SEO audit</a> koji se završava izmenama, a ne izveštajem. Tehničku stranu detaljnije opisuje <a href="/sr/tehnicki-seo">tehnički SEO</a>.</p>
+<p>Ako želite da neko pogleda vaš sajt, nudim <a href="/sr/besplatna-dijagnostika">besplatnu dijagnozu</a>. Kada je potrebno da se posao i sprovede, to je <a href="/sr/seo-audit">SEO audit</a> koji se završava izmenama, a ne izveštajem. Tehničku stranu detaljnije opisuje <a href="/sr/tehnicki-seo">tehnički SEO</a>.</p>
 
 <h2 id="sources">Izvori</h2>
 <ul>
@@ -162,6 +312,54 @@ export const POSTS: Post[] = [
     published: "2026-12-18",
     updated: "2026-12-18",
     copy: {
+      en: {
+        title: "Google Business Profile for a business that visits its customers: address, service area and NAP",
+        metaTitle: "Google Business Profile: address and service area | Indexa",
+        description: "How to set up a Google Business Profile when customers are not served at your address: service area, hidden address and NAP details that must match.",
+        dek: "Three profile types, the rules for service areas and the details that must match everywhere.",
+        minutes: 5,
+        tags: ["Local SEO", "Google Business Profile", "NAP", "Service area"],
+        html: `<p>A Google Business Profile comes in three types, and the choice decides what is shown publicly. A business with a premises shows its address. A business that goes to its customers, such as a plumber or a cleaning service, shows a service area. A hybrid business does both. The most common mistake is choosing the wrong type, because Google may then change or remove the business details.</p>
+
+<h2 id="three-types">The three profile types</h2>
+<ul>
+<li><strong>Storefront business:</strong> receives customers at its own address and shows it.</li>
+<li><strong>Service-area business:</strong> by Google's definition, goes to its customers or delivers to them rather than serving them at its own address. It can have only one profile for the whole area it serves.</li>
+<li><strong>Hybrid business:</strong> shows the address of its premises, lists opening hours for when staff are there, and also has a service area.</li>
+</ul>
+<p>If you do not serve customers at your address, Google asks you to remove the address from the profile and enter only the service area. The example in its guidelines is a plumber who runs the business from home: they hide the address in the profile.</p>
+
+<h2 id="service-area">How to set up the service area</h2>
+<ul>
+<li>You can enter up to 20 areas, by city, postal code or other area.</li>
+<li>The area cannot be set as a radius around the business.</li>
+<li>The edges of the whole area should be no further than about two hours' drive from where the business is based. For some kinds of business a larger area can be justified.</li>
+<li>Do not add an entire country.</li>
+<li>Approved changes to the area can take up to 48 hours to appear in the profile.</li>
+</ul>
+<p>It follows that a business based in Belgrade cannot write "we work across all of Serbia" into its profile. In most cases it picks the cities within about two hours' drive. The rest of the country is covered by content on the website, not by the profile.</p>
+
+<h2 id="nap">NAP: name, address, phone</h2>
+<p>Google asks that the business be represented as it is known in the real world, on its sign, letterhead and other materials, and that the address or service area be accurate and precise. A post office box or a mailbox at a remote location is not an acceptable address.</p>
+<p>In practice this means the name, phone and address (or service area) on the website, in the profile and on every other listing should be identical, character for character. A name written three different ways in three places makes it harder to connect all the details to the same business.</p>
+
+<h2 id="directories">Directories and listings</h2>
+<p>People often ask which local directories to sign up to. I do not give a list, because I have not checked any of them reliably enough to recommend it. The rule I recommend: list the business where a customer would realistically look for it, or where the listing is tied to your trade, always with the same details, and do not buy bulk listing packages. Every listing you cannot update becomes, over time, a source of outdated data.</p>
+
+<h2 id="practitioners">Lawyers, doctors and other individual practitioners</h2>
+<p>Google has separate rules for them. Each public-facing practitioner can have their own profile if they can be contacted at a verified location during the stated hours, and support staff do not get profiles. Read those guidelines before opening a profile, because the wrong type causes the most problems here.</p>
+
+<h2 id="beyond-profile">What the profile does not solve</h2>
+<p>The profile is one part of local SEO. Pages on the site by practice area and city, structured data for local business and internal links are the other part, and they decide what the site is shown for at all. I describe that on the <a href="/local-seo">local SEO</a> page. If you want someone to look at how your business is currently presented, send your site for a <a href="/free-diagnosis">free diagnosis</a>.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/9157481" rel="nofollow noopener" target="_blank">Google Business Profile Help: Manage your service areas</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="nofollow noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/2853879" rel="nofollow noopener" target="_blank">Google Business Profile Help: Manage your business address</a></li>
+</ul>
+`,
+      },
       sr: {
         title: "Google Business profil za firmu koja ide kod klijenata: adresa, oblast usluge i NAP",
         metaTitle: "Google Business profil: adresa i oblast usluge | Indexa",
