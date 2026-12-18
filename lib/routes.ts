@@ -232,11 +232,13 @@ export const ROUTES: Record<PageId, RouteDef> = {
     lastModified: '2026-12-07',
   },
   'post-hreflang': {
-    // English only, like international-seo: no Serbian demand for it.
-    path: { en: '/blog/hreflang-spanish-es-es-cl-es-mx' },
+    path: {
+      en: '/blog/hreflang-spanish-es-es-cl-es-mx',
+      sr: '/sr/blog/hreflang-spanski-es-cl-es-mx',
+    },
     priority: 0.6,
     changeFrequency: 'yearly',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-18',
   },
   'post-checklist': {
     path: { en: '/blog/technical-seo-checklist', sr: '/sr/blog/tehnicki-seo-kontrolna-lista' },
@@ -245,15 +247,13 @@ export const ROUTES: Record<PageId, RouteDef> = {
     lastModified: '2026-12-07',
   },
   'post-analysis': {
-    // Serbian only: it targets Serbian queries (seo analiza, seo analiza sajta).
-    path: { sr: '/sr/blog/seo-analiza-sajta' },
+    path: { en: '/blog/website-seo-analysis', sr: '/sr/blog/seo-analiza-sajta' },
     priority: 0.6,
     changeFrequency: 'yearly',
     lastModified: '2026-12-18',
   },
   'post-gbp': {
-    // Serbian only: it targets Serbian queries (lokalni seo, lokalni seo za firme).
-    path: { sr: '/sr/blog/google-business-profil-oblast-usluge' },
+    path: { en: '/blog/google-business-profile-service-area', sr: '/sr/blog/google-business-profil-oblast-usluge' },
     priority: 0.6,
     changeFrequency: 'yearly',
     lastModified: '2026-12-18',

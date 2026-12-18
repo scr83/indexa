@@ -157,6 +157,11 @@ const auditSeo: ServicePage = {
         title: 'SEO consulting',
         blurb: 'When you have people to implement and you need the direction.',
       },
+      {
+        id: 'post-analysis',
+        title: 'Website SEO analysis',
+        blurb: 'What an analysis covers, what a tool cannot see and the order for reading the results.',
+      },
     ],
   },
   ctaPrimaryTo: 'diagnosis',
@@ -313,6 +318,11 @@ const localSeo: ServicePage = {
         id: 'industry-legal',
         title: 'Law firms',
         blurb: 'A regulated category where competitors buy the same clicks.',
+      },
+      {
+        id: 'post-gbp',
+        title: 'Google Business Profile',
+        blurb: 'Address, service area and NAP when customers are not served at your premises.',
       },
     ],
   },

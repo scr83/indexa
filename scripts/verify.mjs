@@ -61,6 +61,8 @@ const ROUTES = [
   ['/blog/site-migration-301-redirect-checklist', 'en'],
   ['/blog/hreflang-spanish-es-es-cl-es-mx', 'en'],
   ['/blog/technical-seo-checklist', 'en'],
+  ['/blog/website-seo-analysis', 'en'],
+  ['/blog/google-business-profile-service-area', 'en'],
   ['/sr', 'sr-Latn'],
   ['/sr/tehnicki-seo', 'sr-Latn'],
   ['/sr/seo-konsultant', 'sr-Latn'],
@@ -89,10 +91,11 @@ const ROUTES = [
   ['/sr/blog/tehnicki-seo-kontrolna-lista', 'sr-Latn'],
   ['/sr/blog/seo-analiza-sajta', 'sr-Latn'],
   ['/sr/blog/google-business-profil-oblast-usluge', 'sr-Latn'],
+  ['/sr/blog/hreflang-spanski-es-cl-es-mx', 'sr-Latn'],
 ];
 
 // pages that must have NO hreflang alternates (single-locale)
-const SINGLE = new Set(['/international-seo', '/programmatic-seo', '/blog/hreflang-spanish-es-es-cl-es-mx', '/sr/blog/seo-analiza-sajta', '/sr/blog/google-business-profil-oblast-usluge']);
+const SINGLE = new Set(['/international-seo', '/programmatic-seo']);
 
 const fail = [];
 const note = (ok, msg) => { if (!ok) fail.push(msg); };
