@@ -19,6 +19,8 @@ export interface PageMeta {
   /** Falls back to `title` with the brand suffix stripped by the caller. */
   ogTitle?: string;
   ogDescription?: string;
+  /** Set on blog posts: switches og:type to article and adds the article:* tags. */
+  article?: { published: string; modified: string; tags: string[]; author: string };
 }
 
 export function buildMetadata(id: PageId, locale: Locale, m: PageMeta): Metadata {
@@ -36,7 +38,15 @@ export function buildMetadata(id: PageId, locale: Locale, m: PageMeta): Metadata
       ...(languages ? { languages } : {}),
     },
     openGraph: {
-      type: 'website',
+      ...(m.article
+        ? {
+            type: 'article' as const,
+            publishedTime: m.article.published,
+            modifiedTime: m.article.modified,
+            authors: [m.article.author],
+            tags: m.article.tags,
+          }
+        : { type: 'website' as const }),
       title: m.ogTitle ?? m.title,
       description: m.ogDescription ?? m.description,
       url: canonical,

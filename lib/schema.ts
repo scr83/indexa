@@ -376,6 +376,12 @@ export function buildPostGraph(c: Content, post: Post, copy: PostCopy, pageId: P
         datePublished: post.published,
         dateModified: post.updated,
         keywords: copy.tags.join(', '),
+        image: {
+          '@type': 'ImageObject',
+          url: url(`/og/blog/${c.locale}/${pageId}`),
+          width: 1200,
+          height: 630,
+        },
         mainEntityOfPage: pageUrl,
         url: pageUrl,
         author: { '@id': PERSON_ID },
