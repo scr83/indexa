@@ -165,7 +165,7 @@ export const POSTS: Post[] = [
       sr: {
         title: "Google Business profil za firmu koja ide kod klijenata: adresa, oblast usluge i NAP",
         metaTitle: "Google Business profil: adresa i oblast usluge | Indexa",
-        description: "Kako podesiti Google Business profil kada klijente ne primate na adresi: oblast usluge, skrivena adresa, NAP podaci i greške zbog kojih Google menja podatke o firmi.",
+        description: "Kako podesiti Google Business profil kada klijente ne primate na adresi: oblast usluge, skrivena adresa i NAP podaci koji moraju svuda da se poklapaju.",
         dek: "Tri oblika profila, pravila za oblast usluge i podaci koji moraju da se poklapaju svuda.",
         minutes: 5,
         tags: ["Lokalni SEO", "Google Business Profile", "NAP", "Oblast usluge"],
