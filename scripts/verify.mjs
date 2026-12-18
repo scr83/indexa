@@ -87,10 +87,12 @@ const ROUTES = [
   ['/sr/blog', 'sr-Latn'],
   ['/sr/blog/migracija-sajta-301-redirekcije', 'sr-Latn'],
   ['/sr/blog/tehnicki-seo-kontrolna-lista', 'sr-Latn'],
+  ['/sr/blog/seo-analiza-sajta', 'sr-Latn'],
+  ['/sr/blog/google-business-profil-oblast-usluge', 'sr-Latn'],
 ];
 
 // pages that must have NO hreflang alternates (single-locale)
-const SINGLE = new Set(['/international-seo', '/programmatic-seo', '/blog/hreflang-spanish-es-es-cl-es-mx']);
+const SINGLE = new Set(['/international-seo', '/programmatic-seo', '/blog/hreflang-spanish-es-es-cl-es-mx', '/sr/blog/seo-analiza-sajta', '/sr/blog/google-business-profil-oblast-usluge']);
 
 const fail = [];
 const note = (ok, msg) => { if (!ok) fail.push(msg); };

@@ -51,6 +51,8 @@ export type PageId =
   | 'post-migration'
   | 'post-hreflang'
   | 'post-checklist'
+  | 'post-analysis'
+  | 'post-gbp'
   // case studies
   | 'results'
   | 'case-saas'
@@ -218,7 +220,7 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { en: '/blog', sr: '/sr/blog' },
     priority: 0.7,
     changeFrequency: 'monthly',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-18',
   },
   'post-migration': {
     path: {
@@ -241,6 +243,20 @@ export const ROUTES: Record<PageId, RouteDef> = {
     priority: 0.6,
     changeFrequency: 'yearly',
     lastModified: '2026-12-07',
+  },
+  'post-analysis': {
+    // Serbian only: it targets Serbian queries (seo analiza, seo analiza sajta).
+    path: { sr: '/sr/blog/seo-analiza-sajta' },
+    priority: 0.6,
+    changeFrequency: 'yearly',
+    lastModified: '2026-12-18',
+  },
+  'post-gbp': {
+    // Serbian only: it targets Serbian queries (lokalni seo, lokalni seo za firme).
+    path: { sr: '/sr/blog/google-business-profil-oblast-usluge' },
+    priority: 0.6,
+    changeFrequency: 'yearly',
+    lastModified: '2026-12-18',
   },
 
   results: {

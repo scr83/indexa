@@ -91,6 +91,127 @@ export const POSTS: Post[] = [
       },
     },
   },
+  {
+    id: "post-analysis",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    copy: {
+      sr: {
+        title: "SEO analiza sajta: šta obuhvata i kako da pročitate rezultat",
+        metaTitle: "SEO analiza sajta: šta obuhvata i kako je čitati | Indexa",
+        description: "Šta SEO analiza sajta zaista obuhvata, šta automatski alat ne vidi i kojim redom se čitaju rezultati: indeksiranje, upiti i tehničke prepreke.",
+        dek: "Tri sloja analize, ono što besplatan alat ne vidi i redosled kojim čitam rezultate.",
+        minutes: 6,
+        tags: ["SEO analiza", "SEO audit", "Search Console", "Indeksiranje"],
+        html: `<p>SEO analiza sajta je pregled onoga što određuje da li se vaše stranice pojavljuju u Google pretrazi i za koje upite. Ima tri sloja: da li Google može da pronađe i indeksira stranice, da li one odgovaraju onome što ljudi zaista traže, i da li postoji nešto što ih sprečava da se rangiraju bolje. Besplatni alati prvi sloj pokrivaju samo delimično, a druga dva uopšte ne. Zato rezultat takvog alata ne zamenjuje analizu, ali je dobra polazna tačka ako znate kako da ga pročitate.</p>
+
+<h2 id="what-it-covers">Šta analiza obuhvata</h2>
+<p>Redom, od onoga što se najlakše proverava do onoga što najviše zavisi od procene:</p>
+<ul>
+<li><strong>Indeksiranje:</strong> da li su stranice koje treba da se pojave u pretrazi zaista u Google indeksu, i zašto neke nisu. U Search Console-u to pokazuje izveštaj o indeksiranju stranica, a alat za pregled URL-a prikazuje Google-ovu indeksiranu verziju jedne konkretne stranice.</li>
+<li><strong>Tehnička osnova:</strong> robots.txt, sitemap, canonical oznake, redirekcije, statusi odgovora, hreflang na višejezičnim sajtovima i strukturirani podaci.</li>
+<li><strong>Brzina i korisničko iskustvo:</strong> Core Web Vitals, to jest vreme učitavanja glavnog sadržaja (LCP), odziv na interakciju (INP) i stabilnost rasporeda (CLS).</li>
+<li><strong>Upiti i sadržaj:</strong> za koje upite se stranice već prikazuju, na kojoj poziciji, i da li stranica odgovara nameri upita. To se čita iz izveštaja o učinku u Search Console-u, ne iz alata koji skenira sajt.</li>
+<li><strong>Interni linkovi i spoljni signali:</strong> koje stranice dobijaju linkove sa ostatka sajta, koje stoje same i odakle sajt dobija linkove.</li>
+</ul>
+
+<h2 id="what-tools-miss">Šta automatska analiza ne vidi</h2>
+<p>Alati koji za minut vrate ocenu od 0 do 100 skeniraju stranice koje im date i primenjuju fiksni skup pravila. To je korisno za hvatanje očiglednih grešaka, ali ima tri granice:</p>
+<ul>
+<li><strong>Ne čitaju vaše podatke iz Search Console-a.</strong> Ne znaju koje stranice Google već indeksira, za koje upite vas prikazuje i gde gubite prikaze.</li>
+<li><strong>Ne razlikuju važno od nevažnog.</strong> Dugačka lista upozorenja često sadrži jednu stvar koja zaista blokira sajt i mnogo njih koje ne menjaju ništa. Ocena ih broji podjednako.</li>
+<li><strong>Ocena nije rezultat.</strong> Sajt sa visokom ocenom može da ima stranice koje Google ne indeksira, a sajt sa niskom može da se rangira dobro.</li>
+</ul>
+
+<h2 id="reading-order">Redosled kojim čitam rezultate</h2>
+<p>Kada dobijem izveštaj, automatski ili ručni, čitam ga ovim redosledom, jer greška pri vrhu liste poništava sve ispod nje:</p>
+<ol>
+<li><strong>Blokade indeksiranja.</strong> Noindex na stranici koja treba da se rangira, robots.txt koji blokira važan deo sajta, canonical oznaka koja pokazuje na pogrešnu stranicu. Ako stranica nije u indeksu, ništa drugo na njoj nije bitno.</li>
+<li><strong>Stranice iz sitemap-a koje Google ne indeksira.</strong> Razlika između onoga što šaljete i onoga što je indeksirano pokazuje gde Google ne može da stigne do stranice ili ne vidi razlog da je pokaže.</li>
+<li><strong>Redirekcije i duplikati.</strong> Lanci redirekcija, više verzija iste stranice, parametri u URL-ovima.</li>
+<li><strong>Upiti sa prikazima, a bez klikova.</strong> Stranice na pozicijama od 8 do 20 sa stvarnim prikazima su najbliže poboljšanju. Stranica na poziciji 50 ili dalje retko se popravi izmenom naslova.</li>
+<li><strong>Brzina i ostale tehničke stavke.</strong> Važne su, ali tek kada su gornje stavke u redu.</li>
+</ol>
+<p>Ovaj redosled je moja procena, a ne pravilo iz Google dokumentacije. Počiva na jednostavnoj logici: prvo da li Google može da vidi stranicu, zatim da li je vredi pokazati, pa tek onda koliko se brzo učitava.</p>
+
+<h2 id="first-hour">Šta radim u prvom satu</h2>
+<ul>
+<li>Izvezem izveštaj o indeksiranju i uporedim ga sa sitemap-om.</li>
+<li>Proverim robots.txt i canonical oznake na glavnim stranicama, ne na svakoj.</li>
+<li>U izveštaju o učinku sortiram upite po prikazima i tražim stranice sa prikazima bez klikova.</li>
+<li>Pogledam Core Web Vitals na stranicama sa najviše prikaza.</li>
+<li>Napravim listu izmena po redosledu iz prethodnog odeljka, sa po jednom promenom po stavci, da se posle može proveriti šta je šta dalo.</li>
+</ul>
+
+<h2 id="when-free-is-enough">Kada je besplatan alat dovoljan</h2>
+<p>Besplatna provera je dovoljna za mali sajt bez vidljivog problema, kada želite da uhvatite očigledne greške: nedostajuće naslove, pokvarene linkove, stranice koje se sporo učitavaju. Nije dovoljna kada se stranice ne pojavljuju u pretrazi, kada se pozicije kreću bez jasnog razloga, kada sajt ima više jezika ili kada se sprema migracija. U tim slučajevima greška je obično u nečemu što skener ne vidi.</p>
+<p>Ako želite da neko pogleda vaš sajt, nudim <a href="/sr/besplatna-dijagnostika">besplatnu dijagnozu</a>. Kada je potrebno ceo posao i sprovesti, to je <a href="/sr/seo-audit">SEO audit</a> koji se završava izmenama, a ne izveštajem. Tehničku stranu detaljnije opisuje <a href="/sr/tehnicki-seo">tehnički SEO</a>.</p>
+
+<h2 id="sources">Izvori</h2>
+<ul>
+<li><a href="https://support.google.com/webmasters/answer/7440203" rel="nofollow noopener" target="_blank">Search Console Help: Page indexing report</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9012289" rel="nofollow noopener" target="_blank">Search Console Help: URL Inspection tool</a></li>
+<li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals" rel="nofollow noopener" target="_blank">Google Search Central: Core Web Vitals</a></li>
+</ul>
+`,
+      },
+    },
+  },
+  {
+    id: "post-gbp",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    copy: {
+      sr: {
+        title: "Google Business profil za firmu koja ide kod klijenata: adresa, oblast usluge i NAP",
+        metaTitle: "Google Business profil: adresa i oblast usluge | Indexa",
+        description: "Kako podesiti Google Business profil kada klijente ne primate na adresi: oblast usluge, skrivena adresa, NAP podaci i greške zbog kojih Google menja podatke o firmi.",
+        dek: "Tri oblika profila, pravila za oblast usluge i podaci koji moraju da se poklapaju svuda.",
+        minutes: 5,
+        tags: ["Lokalni SEO", "Google Business Profile", "NAP", "Oblast usluge"],
+        html: `<p>Google Business profil postoji u tri oblika, a od izbora zavisi šta se javno prikazuje. Firma sa lokalom prikazuje adresu. Firma koja ide kod klijenata, kao vodoinstalater ili služba za čišćenje, prikazuje oblast usluge. Hibridna firma radi i jedno i drugo. Najčešća greška je izabrati pogrešan oblik, jer Google tada može da izmeni ili ukloni podatke o firmi.</p>
+
+<h2 id="three-types">Tri oblika profila</h2>
+<ul>
+<li><strong>Firma sa lokalom:</strong> prima klijente na svojoj adresi i prikazuje je.</li>
+<li><strong>Firma sa oblašću usluge:</strong> prema Google-ovoj definiciji, ide kod klijenata ili im dostavlja, a ne opslužuje ih na svojoj adresi. Može da ima samo jedan profil za celu oblast koju opslužuje.</li>
+<li><strong>Hibridna firma:</strong> prikazuje adresu lokala, navodi radno vreme kada je osoblje tu i ima oblast usluge.</li>
+</ul>
+<p>Ako klijente ne opslužujete na svojoj adresi, Google traži da adresu uklonite iz profila i unesete samo oblast usluge. Primer iz njihovih smernica je vodoinstalater koji posao vodi od kuće: adresu briše iz profila.</p>
+
+<h2 id="service-area">Kako se postavlja oblast usluge</h2>
+<ul>
+<li>Možete uneti do 20 oblasti, po gradovima, poštanskim brojevima ili drugim područjima.</li>
+<li>Oblast se ne može zadati kao radijus oko firme.</li>
+<li>Granice cele oblasti ne bi trebalo da budu dalje od oko dva sata vožnje od mesta gde je firma. Za neke delatnosti veća oblast može biti opravdana.</li>
+<li>Ne dodajte celu državu.</li>
+<li>Odobrene izmene oblasti mogu da se pojave u profilu tek posle do 48 sati.</li>
+</ul>
+<p>Iz toga sledi da firma iz Beograda ne može u profil da upiše „radimo u celoj Srbiji“. U većini slučajeva bira gradove u dometu od oko dva sata vožnje. Ostatak zemlje pokriva sadržaj na sajtu, ne profil.</p>
+
+<h2 id="nap">NAP: naziv, adresa, telefon</h2>
+<p>Google traži da firma bude predstavljena onako kako je prepoznata u stvarnom svetu, na tabli, memorandumu i drugom materijalu, i da adresa ili oblast usluge budu tačne i precizne. Poštanski fah ili sandučić na udaljenoj lokaciji nije prihvatljiva adresa.</p>
+<p>U praksi to znači da naziv, telefon i adresa (ili oblast usluge) na sajtu, u profilu i na svakoj drugoj listi budu identični, znak po znak. Naziv napisan na tri načina na tri mesta otežava da se svi podaci povežu sa istom firmom.</p>
+
+<h2 id="directories">Direktorijumi i liste</h2>
+<p>Često se pita koje domaće direktorijume treba upisati. Ne navodim spisak, jer nijedan nisam proverio dovoljno pouzdano da bih ga preporučio. Pravilo koje preporučujem: upišite firmu tamo gde bi je klijent realno tražio ili gde je lista vezana za vašu delatnost, uvek sa istim podacima, i ne kupujte pakete masovnog upisa. Svaka lista koju ne možete da ažurirate vremenom postaje izvor starih podataka.</p>
+
+<h2 id="practitioners">Advokati, lekari i drugi pojedinačni stručnjaci</h2>
+<p>Za njih Google ima posebna pravila. Svaki stručnjak okrenut javnosti može da ima sopstveni profil ako može da se kontaktira na proverenoj lokaciji u navedeno radno vreme, a pomoćno osoblje ne pravi profile. Pročitajte te smernice pre otvaranja profila, jer pogrešan oblik ovde pravi najviše problema.</p>
+
+<h2 id="beyond-profile">Šta profil ne rešava</h2>
+<p>Profil je jedan deo lokalnog SEO-a. Stranice na sajtu po oblasti prakse i gradu, strukturirani podaci za lokalno poslovanje i interni linkovi su drugi deo i određuju za šta se sajt uopšte prikazuje. To opisujem na stranici o <a href="/sr/lokalni-seo">lokalnom SEO-u</a>. Ako želite da neko pogleda kako je vaša firma trenutno predstavljena, pošaljite sajt za <a href="/sr/besplatna-dijagnostika">besplatnu dijagnozu</a>.</p>
+
+<h2 id="sources">Izvori</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/9157481" rel="nofollow noopener" target="_blank">Google Business Profile Help: Manage your service areas</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="nofollow noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/2853879" rel="nofollow noopener" target="_blank">Google Business Profile Help: Manage your business address</a></li>
+</ul>
+`,
+      },
+    },
+  },
 ];
 
 export const postsFor = (locale: Locale): Post[] => POSTS.filter((p) => p.copy[locale]);
