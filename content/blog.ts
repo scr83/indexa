@@ -185,7 +185,7 @@ export const POSTS: Post[] = [
   {
     id: "post-analysis",
     published: "2026-12-18",
-    updated: "2026-12-18",
+    updated: "2026-12-25",
     copy: {
       en: {
         title: "Website SEO analysis: what it covers and how to read the result",
@@ -237,6 +237,8 @@ export const POSTS: Post[] = [
 <h2 id="when-free-is-enough">When a free tool is enough</h2>
 <p>A free check is enough for a small site with no visible problem, when you want to catch obvious errors: missing titles, broken links, slow pages. It is not enough when pages do not appear in search, when positions move for no clear reason, when the site has several languages or when a migration is being prepared. In those cases the fault is usually in something a scanner does not see.</p>
 <p>If you want someone to look at your site, I offer a <a href="/free-diagnosis">free diagnosis</a>. When the work also has to be carried out, that is the <a href="/seo-audit">SEO audit</a>, which ends in changes rather than a report. The technical side is described in more detail on the <a href="/technical-seo">technical SEO</a> page.</p>
+
+<p>For companies operating in Serbia, this is part of how I work as an <a href="/seo-agency-belgrade">SEO agency in Belgrade</a>.</p>
 
 <h2 id="sources">Sources</h2>
 <ul>
@@ -296,6 +298,8 @@ export const POSTS: Post[] = [
 <h2 id="when-free-is-enough">Kada je besplatan alat dovoljan</h2>
 <p>Besplatna provera je dovoljna za mali sajt bez vidljivog problema, kada želite da uhvatite očigledne greške: nedostajuće naslove, pokvarene linkove, stranice koje se sporo učitavaju. Nije dovoljna kada se stranice ne pojavljuju u pretrazi, kada se pozicije kreću bez jasnog razloga, kada sajt ima više jezika ili kada se sprema migracija. U tim slučajevima greška je obično u nečemu što skener ne vidi.</p>
 <p>Ako želite da neko pogleda vaš sajt, nudim <a href="/sr/besplatna-dijagnostika">besplatnu dijagnozu</a>. Kada je potrebno da se posao i sprovede, to je <a href="/sr/seo-audit">SEO audit</a> koji se završava izmenama, a ne izveštajem. Tehničku stranu detaljnije opisuje <a href="/sr/tehnicki-seo">tehnički SEO</a>.</p>
+
+<p>Za firme koje posluju u Srbiji, ovo je deo onoga što radim kao <a href="/sr/seo-agencija-beograd">SEO agencija u Beogradu</a>.</p>
 
 <h2 id="sources">Izvori</h2>
 <ul>

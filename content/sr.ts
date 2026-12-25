@@ -31,6 +31,7 @@ export const sr: Content = {
         { id: 'audit-seo', title: 'SEO audit', blurb: 'Dijagnoza koja određuje šta se popravlja prvo.' },
         { id: 'technical-seo', title: 'Tehnički SEO', blurb: 'Obilazak sajta, indeksiranje, canonical oznake i Core Web Vitals.' },
         { id: 'local-seo', title: 'Lokalni SEO', blurb: 'Google Business Profile i stranice po gradovima.' },
+        { id: 'seo-agencija-beograd', title: 'SEO agencija u Beogradu', blurb: 'Za firme koje posluju u Srbiji.' },
         { id: 'international-seo', title: 'Međunarodni SEO', blurb: 'hreflang, namera po tržištu i migracije.' },
         { id: 'ai-visibility', title: 'AI vidljivost', blurb: 'Šta Google i asistenti čitaju pre nego što vas citiraju.' },
         { id: 'programmatic-seo', title: 'Programatski SEO', blurb: 'Stranice iz vaših podataka, samo tamo gde postoji potražnja.' },
@@ -114,6 +115,8 @@ export const sr: Content = {
     h2: 'SEO osnove su minimum, a ne ponuda.',
     intro:
       'Svaka agencija na ovom tržištu prodaje prvi blok ispod. Neophodan je, uključen je u svaku saradnju, i ništa u njemu nije razlog da izaberete bilo koga. Dva bloka ispod njega su mesto gde se posao zaista razlikuje.',
+    localNote: 'Poslujete u Srbiji?',
+    localLink: 'Kako radim kao SEO agencija u Beogradu',
     bands: [
       {
         tier: '01 · minimum',

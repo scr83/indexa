@@ -31,6 +31,7 @@ export const en: Content = {
         { id: 'audit-seo', title: 'SEO audit', blurb: 'The diagnosis that sets what gets fixed first.' },
         { id: 'technical-seo', title: 'Technical SEO', blurb: 'Crawling, indexing, canonicals and Core Web Vitals.' },
         { id: 'local-seo', title: 'Local SEO', blurb: 'Google Business Profile and city pages.' },
+        { id: 'seo-agencija-beograd', title: 'SEO agency in Belgrade', blurb: 'For companies operating in Serbia.' },
         { id: 'international-seo', title: 'International SEO', blurb: 'hreflang, intent per market and migrations.' },
         { id: 'ai-visibility', title: 'AI visibility', blurb: 'What Google and the assistants read before they cite you.' },
         { id: 'programmatic-seo', title: 'Programmatic SEO', blurb: 'Pages built from your data, only where there is demand.' },
@@ -107,6 +108,8 @@ export const en: Content = {
     h2: 'The SEO fundamentals are the floor, not the pitch.',
     intro:
       "Every agency in this market sells the first block below. It's necessary, it's included in every engagement, and none of it is a reason to choose anyone. The two blocks under it are where the work actually differs.",
+    localNote: 'A company operating in Serbia?',
+    localLink: 'How I work as an SEO agency in Belgrade',
     bands: [
       {
         tier: '01 · the floor',

@@ -83,7 +83,7 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { en: '/', sr: '/sr' },
     priority: 1,
     changeFrequency: 'monthly',
-    lastModified: '2026-12-12',
+    lastModified: '2026-12-25',
   },
 
   'technical-seo': {
@@ -250,7 +250,7 @@ export const ROUTES: Record<PageId, RouteDef> = {
     path: { en: '/blog/website-seo-analysis', sr: '/sr/blog/seo-analiza-sajta' },
     priority: 0.6,
     changeFrequency: 'yearly',
-    lastModified: '2026-12-18',
+    lastModified: '2026-12-25',
   },
   'post-gbp': {
     path: { en: '/blog/google-business-profile-service-area', sr: '/sr/blog/google-business-profil-oblast-usluge' },
