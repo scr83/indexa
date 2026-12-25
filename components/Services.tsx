@@ -23,6 +23,12 @@ export default function Services({ c }: { c: Content }) {
           <div>
             <h2>{c.services.h2}</h2>
             <p className="sub">{c.services.intro}</p>
+            <p className="sub">
+              {c.services.localNote}{' '}
+              <Link href={pathFor('seo-agencija-beograd', c.locale)!} style={{ color: 'var(--amber-deep)' }}>
+                {c.services.localLink} →
+              </Link>
+            </p>
           </div>
         </div>
 

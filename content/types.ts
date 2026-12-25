@@ -161,7 +161,16 @@ export interface Content {
     rows: [string, string][];
   };
 
-  services: { label: string; h2: string; intro: string; bands: ServiceBand[]; bandCta: string };
+  services: {
+    label: string;
+    h2: string;
+    intro: string;
+    /** Contextual link to the local agency page. */
+    localNote: string;
+    localLink: string;
+    bands: ServiceBand[];
+    bandCta: string;
+  };
 
   multilingual: {
     label: string;
